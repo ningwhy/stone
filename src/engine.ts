@@ -2,6 +2,7 @@ import { cellKey, findPath, nearestFreeCell } from './model.ts';
 import type { MapData, Point } from './model.ts';
 import { stagedStory, cast } from './story.ts';
 import type { ActorId, Action, Move, StoryStep } from './story.ts';
+import { PACING, isSpeed } from './pacing.ts';
 
 export type ActorState = Point & { visible: boolean; moving: boolean; direction: number };
 export type HistoryEntry = {id: string; speaker: string; text: string};
@@ -52,7 +53,7 @@ export class StoryEngine {
   private initial(): StoryState {
     const actors = {} as Record<ActorId, ActorState>;
     for (const id of Object.keys(cast) as ActorId[]) actors[id] = {col:13,row:28,visible:false,moving:false,direction:1};
-    return {sceneId:this.steps[0].scene,effect:null,index:0,status:'moving',paused:false,actors,roofVisible:true,focus:this.steps[0].focus,history:[],readLog:[],error:null,speed:1};
+    return {sceneId:this.steps[0].scene,effect:null,index:0,status:'moving',paused:false,actors,roofVisible:true,focus:this.steps[0].focus,history:[],readLog:[],error:null,speed:PACING.defaultSpeed};
   }
   subscribe = (listener: () => void) => { this.listeners.add(listener); return () => { this.listeners.delete(listener); }; };
   getSnapshot = () => this.state;
@@ -211,7 +212,7 @@ export class StoryEngine {
     try {
       for (const job of this.jobs) {
         const actor=this.state.actors[job.actor];
-        let remaining=Math.min(Math.max(seconds,0),.1)*3.8*this.state.speed;
+        let remaining=Math.min(Math.max(seconds,0),.1)*PACING.walkRate*this.state.speed;
         while (remaining>0 && job.cursor<job.path.length) {
           const to=job.path[job.cursor], dc=to.col-actor.col, dr=to.row-actor.row, length=Math.hypot(dc,dr);
           actor.direction=dc-dr>=0 ? 1 : -1;
@@ -253,7 +254,7 @@ export class StoryEngine {
    *  as a button state. */
   get stagePaused() {return this.userPaused;}
   private updatePause() {this.state.paused=this.userPaused||this.overlayPaused; this.emit();}
-  setSpeed(value: number) {if ([.5,1,2].includes(value)) {this.state.speed=value; this.emit();}}
+  setSpeed(value: number) {if (isSpeed(value)) {this.state.speed=value; this.emit();}}
   seek(nodeId:string) {
     const index=this.steps.findIndex(step=>step.id===nodeId);if(index<0)throw new Error('章节不存在');
     const replay=new StoryEngine(this.maps,this.steps);
@@ -307,7 +308,7 @@ export class StoryEngine {
     if(state.readLog!==undefined&&(!Array.isArray(state.readLog)||state.readLog.some(id=>typeof id!=='string')))throw new Error('存档记录无效');
     const map=this.maps[state.sceneId];
     if(!map || state.sceneId!==this.steps[index].scene || state.effect!==null)throw new Error('存档场景无效');
-    if (!map.anchors[state.focus] || typeof state.roofVisible!=='boolean' || ![.5,1,2].includes(state.speed)) throw new Error('存档场景无效');
+    if (!map.anchors[state.focus] || typeof state.roofVisible!=='boolean' || !isSpeed(state.speed)) throw new Error('存档场景无效');
     state.actors=state.actors??{} as StoryState['actors'];
     for (const id of Object.keys(cast) as ActorId[]) {
       if(legacy&&state.actors&&!state.actors[id]&&['shiyin','fengshi','yinglian','jiaoxing','fengsu','monk','taoist','kongkong','huoqi','oldmonk'].includes(id))state.actors[id]={col:13,row:28,visible:false,moving:false,direction:1};

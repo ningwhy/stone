@@ -28,6 +28,7 @@ import type { CardPreview as CardPreviewData } from './cardPreview.ts';
 import { CardPreview } from './CardPreview.tsx';
 import { artImage } from './art.ts';
 import { cnNumber } from './cnNumber.ts';
+import { PACING } from './pacing.ts';
 
 type Modal = 'history'|'settings'|'source'|'atlas'|'cast'|'toc'|ActorId|null;
 /** 大地图定位转场的开关。只存「off」，缺省即开启，老存档不受影响。 */
@@ -395,7 +396,7 @@ export function App({engine,initialNotice=''}:{engine:StoryEngine;initialNotice?
     if(prev.scene!==worldId && state.index===prev.index+1){const route=travelRoute(prev.scene,worldId);if(route)setTravel({...route,progress:0});}
     else if(prev.index!==state.index)setTravel(null);
   },[worldId,state.index]);
-  useEffect(()=>{if(!travel||state.paused)return;const timer=setInterval(()=>setTravel(t=>t?(t.progress>=1?null:{...t,progress:Math.min(1,t.progress+.025*state.speed)}):null),50);return ()=>clearInterval(timer);},[!!travel,state.paused,state.speed]);
+  useEffect(()=>{if(!travel||state.paused)return;const timer=setInterval(()=>setTravel(t=>t?(t.progress>=1?null:{...t,progress:Math.min(1,t.progress+PACING.travelStep*state.speed)}):null),PACING.tickMs);return ()=>clearInterval(timer);},[!!travel,state.paused,state.speed]);
 
   // ---- 大地图定位转场：换场景或翻开新一回时，先交代「这段戏在哪儿」 ----
   // 与上面的 travel 是两件事：travel 是荣国府内沿路走的演出，只在第 3–6 回、
@@ -448,11 +449,13 @@ export function App({engine,initialNotice=''}:{engine:StoryEngine;initialNotice?
   // 它也把方位示意砍短一半（2 倍速时 2 秒变 1 秒，地名还没读完就没了）。
   // 两拍是交代「这段戏在哪儿」，有自己的节奏，跟走多快无关。
   // 放慢到约 2.1 秒到终点，终点多停一拍；否则第二拍只有 0.7 秒，读不清。
+  // ★ 节奏数值集中在 src/pacing.ts：脚程与转场放在同一张表里，要一起调就一起改；
+  //   但改脚程时不要把速度乘回下面的 locator 推进（那会重现「一闪而过」）。
   useEffect(()=>{
     if(!locator||leaf!==null||state.paused)return;
-    if(locator.progress>=1){const t=setTimeout(()=>setLocator(null),reducedMotion?1100:900);return ()=>clearTimeout(t);}
-    const stepSize=reducedMotion?.12:.024;
-    const t=setInterval(()=>setLocator(l=>l?{...l,progress:Math.min(1,l.progress+stepSize)}:null),50);
+    if(locator.progress>=1){const t=setTimeout(()=>setLocator(null),reducedMotion?PACING.locatorHoldMsReduced:PACING.locatorHoldMs);return ()=>clearTimeout(t);}
+    const stepSize=reducedMotion?PACING.locatorStepReduced:PACING.locatorStep;
+    const t=setInterval(()=>setLocator(l=>l?{...l,progress:Math.min(1,l.progress+stepSize)}:null),PACING.tickMs);
     return ()=>clearInterval(t);
   },[!!locator,(locator?.progress??0)>=1,leaf,state.paused,reducedMotion]);
   const skipLocator=useCallback(()=>{pendingLocator.current=null;setLocator(null);},[]);
