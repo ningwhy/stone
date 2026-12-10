@@ -127,7 +127,8 @@
 - [x] `tests/source-note.mjs`、`tests/browser-smoke.mjs` 断言同步到前三十一回
 - [x] `tests/chapter31.mjs` 定向验收（逐段推进 / 目录搜索「撕扇」/ 封底 / 正文逐字出自底本）
 - [x] 舞台目检：`artifacts/c31-*-stage.png`（画布位图导出，见下「坑 3」）逐段核对人物站位与道具
-- [ ] 部署至 `stone-direct.yan.pub` 并线上验收
+- [x] 部署至 `stone-direct.yan.pub`（2026-12-11，`rsync -az --delete dist/ → /www/wwwroot/stone.new/` → 原子换名，回环 curl 返 200）
+- [x] 线上验收：`test:online`（回目分组含「第三十一回」，31 组）/ `:leaves` / `:album` / `:ledger` / `:batch5` 全通过；`verify-album-title.mjs` 面板标题「前三十一回 · 人物图鉴」；`tests/chapter31.mjs` 直接跑在线上站点全通过（17 段 / 184 节点 / 3 舞台 / 目录搜索 / 封底 / 正文逐字）
 
 ### 本回踩过的坑
 
