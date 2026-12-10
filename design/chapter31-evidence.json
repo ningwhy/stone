@@ -1,0 +1,2916 @@
+{
+ "schemaVersion": 1,
+ "template": false,
+ "chapter": 31,
+ "source": {
+  "edition": "维基文库《紅樓夢》第 031 回（繁体原文页）",
+  "url": "https://zh.wikisource.org/w/index.php?title=紅樓夢/第031回&action=raw",
+  "retrievedAt": "2026-12-11",
+  "localText": "docs/chapter31-source.txt",
+  "processing": "MediaWiki action=raw 取回 wikitext，去模板与导航行，OpenCC 转简体；按维基段落拆行，正文未作增删。"
+ },
+ "paragraphCount": 7,
+ "nodeCount": 184,
+ "sectionCount": 17,
+ "mapCount": 3,
+ "evidence": [
+  {
+   "id": "C31-E001",
+   "classification": "explicit",
+   "paragraphLead": "话说袭人见了自己吐的鲜血在地，",
+   "excerpt": "话说袭人见了自己吐的鲜血在地，也就冷了半截，想著往日常听人说：「少年吐血，年月不保，纵然命长，终是废人了。」想起此言，不觉将素日想著后来争荣夸耀之心尽皆灰了，眼中不觉滴下泪来。宝玉见他哭了，也不觉心酸起来，因问道：",
+   "claim": "话说袭人见了自己吐的鲜血在地",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-001"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E002",
+   "classification": "explicit",
+   "paragraphLead": "“你心里觉的怎么样？”",
+   "excerpt": "「你心里觉的怎么样？」袭人勉强笑道：",
+   "claim": "你心里觉的怎么样",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-002"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E003",
+   "classification": "explicit",
+   "paragraphLead": "“好好的，",
+   "excerpt": "「好好的，觉怎么呢！」宝玉的意思即刻便要叫人烫黄酒，要山羊血黎洞丸来。",
+   "claim": "好好的，觉怎么呢",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-003"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E004",
+   "classification": "explicit",
+   "paragraphLead": "宝玉的意思即刻便要叫人烫黄酒，",
+   "excerpt": "宝玉的意思即刻便要叫人烫黄酒，要山羊血黎洞丸来。袭人拉了他的手，笑道：",
+   "claim": "宝玉的意思即刻便要叫人烫黄酒",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-004"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E005",
+   "classification": "explicit",
+   "paragraphLead": "“你这一闹不打紧，",
+   "excerpt": "「你这一闹不打紧，闹起多少人来，倒抱怨我轻狂。分明人不知道，倒闹的人知道了，你也不好，我也不好。正经明儿你打发小子问问王太医去，弄点子药吃吃就好了。人不知鬼不觉的可不好？」宝玉听了有理，也只得罢了，向案上斟了茶来，给袭人漱了口。",
+   "claim": "你这一闹不打紧",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-005"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E006",
+   "classification": "explicit",
+   "paragraphLead": "宝玉听了有理，",
+   "excerpt": "宝玉听了有理，也只得罢了，向案上斟了茶来，给袭人漱了口。袭人知道宝玉心内是不安稳的，待要不叫他伏侍，他又必不依，二则定要惊动别人，不如由他去罢：因此只在榻上由宝玉去伏侍。一交五更，宝玉也顾不的梳洗，忙穿衣出来，将王济仁叫来，亲自确问。",
+   "claim": "宝玉听了有理",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-006"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E007",
+   "classification": "explicit",
+   "paragraphLead": "一交五更，",
+   "excerpt": "一交五更，宝玉也顾不的梳洗，忙穿衣出来，将王济仁叫来，亲自确问。王济仁问原故，不过是伤损，便说了个丸药的名字，怎么服，怎么敷。",
+   "claim": "一交五更，宝玉也顾不的梳洗",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-007"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E008",
+   "classification": "explicit",
+   "paragraphLead": "王济仁问原故，",
+   "excerpt": "王济仁问原故，不过是伤损，便说了个丸药的名字，怎么服，怎么敷。宝玉记了，回园依方调治。",
+   "claim": "王济仁问原故",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-008"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E009",
+   "classification": "explicit",
+   "paragraphLead": "宝玉记了，",
+   "excerpt": "宝玉记了，回园依方调治。不在话下。",
+   "claim": "宝玉记了，回园依方调治",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-009"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E010",
+   "classification": "explicit",
+   "paragraphLead": "这日正是端阳佳节，",
+   "excerpt": "这日正是端阳佳节，蒲艾簪门，虎符系臂。午间，王夫人治了酒席，请薛家母女等赏午。",
+   "claim": "这日正是端阳佳节",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-010"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E011",
+   "classification": "explicit",
+   "paragraphLead": "王夫人治了酒席，",
+   "excerpt": "王夫人治了酒席，请薛家母女等赏午。宝玉见宝钗淡淡的，也不和他说话，自知是昨儿的原故。王夫人见宝玉没精打彩，也只当是金钏儿昨日之事，他没好意思的，越发不理他。",
+   "claim": "王夫人治了酒席",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-011"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E012",
+   "classification": "explicit",
+   "paragraphLead": "王夫人见宝玉没精打彩，",
+   "excerpt": "王夫人见宝玉没精打彩，也只当是金钏儿昨日之事，他没好意思的，越发不理他。林黛玉见宝玉懒懒的，只当是他因为得罪了宝钗的原故，心中不自在，形容也就懒懒的。",
+   "claim": "王夫人见宝玉没精打彩",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-012"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E013",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉见宝玉懒懒的，",
+   "excerpt": "林黛玉见宝玉懒懒的，只当是他因为得罪了宝钗的原故，心中不自在，形容也就懒懒的。凤姐昨日晚间王夫人就告诉了他宝玉金钏的事，知道王夫人不自在，自己如何敢说笑，也就随著王夫人的气色行事，更觉淡淡的。",
+   "claim": "林黛玉见宝玉懒懒的",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-013"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E014",
+   "classification": "explicit",
+   "paragraphLead": "凤姐昨日晚间王夫人就告诉了他宝玉金钏的事，",
+   "excerpt": "凤姐昨日晚间王夫人就告诉了他宝玉金钏的事，知道王夫人不自在，自己如何敢说笑，也就随著王夫人的气色行事，更觉淡淡的。贾迎春姊妹见众人无意思，也都无意思了。",
+   "claim": "凤姐昨日晚间王夫人就告诉了他",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-014"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E015",
+   "classification": "explicit",
+   "paragraphLead": "贾迎春姊妹见众人无意思，",
+   "excerpt": "贾迎春姊妹见众人无意思，也都无意思了。因此，大家坐了一坐就散了。",
+   "claim": "贾迎春姊妹见众人无意思",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-015"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E016",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉天性喜散不喜聚。",
+   "excerpt": "林黛玉天性喜散不喜聚。他想的也有个道理，他说，」人有聚就有散，聚时欢喜，到散时岂不冷清？既清冷则伤感，所以不如倒是不聚的好。比如那花开时令人爱慕，谢时则增惆怅，所以倒是不开的好。」故此人以为喜之时，他反以为悲。",
+   "claim": "林黛玉天性喜散不喜聚",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-016"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E017",
+   "classification": "explicit",
+   "paragraphLead": "故此人以为喜之时，",
+   "excerpt": "故此人以为喜之时，他反以为悲。那宝玉的情性只愿常聚，生怕一时散了添悲，那花只愿常开，生怕一时谢了没趣；只到筵散花谢，虽有万种悲伤，也就无可如何了。",
+   "claim": "故此人以为喜之时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-017"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E018",
+   "classification": "explicit",
+   "paragraphLead": "那宝玉的情性只愿常聚，",
+   "excerpt": "那宝玉的情性只愿常聚，生怕一时散了添悲，那花只愿常开，生怕一时谢了没趣；只到筵散花谢，虽有万种悲伤，也就无可如何了。因此，今日之筵，大家无兴散了，林黛玉倒不觉得，倒是宝玉心中闷闷不乐，回至自己房中长吁短叹。",
+   "claim": "那宝玉的情性只愿常聚",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-018"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E019",
+   "classification": "explicit",
+   "paragraphLead": "今日之筵，",
+   "excerpt": "今日之筵，大家无兴散了，林黛玉倒不觉得，倒是宝玉心中闷闷不乐，回至自己房中长吁短叹。偏生晴雯上来换衣服，不防又把扇子失了手跌在地下，将股子跌折。",
+   "claim": "今日之筵，大家无兴散了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-019"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E020",
+   "classification": "explicit",
+   "paragraphLead": "偏生晴雯上来换衣服，",
+   "excerpt": "偏生晴雯上来换衣服，不防又把扇子失了手跌在地下，将股子跌折。宝玉因叹道：",
+   "claim": "偏生晴雯上来换衣服",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-020"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E021",
+   "classification": "explicit",
+   "paragraphLead": "宝玉因叹道：",
+   "excerpt": "宝玉因叹道：「蠢才，蠢才！将来怎么样？明日你自己当家立事，难道也是这么顾前不顾后的？」晴雯冷笑道：",
+   "claim": "蠢才，蠢才",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-021"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E022",
+   "classification": "explicit",
+   "paragraphLead": "“二爷近来气大的很，",
+   "excerpt": "「二爷近来气大的很，行动就给脸子瞧。前儿连袭人都打了，今儿又来寻我们的不是。要踢要打凭爷去。就是跌了扇子，也是平常的事。",
+   "claim": "二爷近来气大的很",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-022"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E023",
+   "classification": "explicit",
+   "paragraphLead": "就是跌了扇子，",
+   "excerpt": "就是跌了扇子，也是平常的事。先时连那么样的玻璃缸，玛瑙碗不知弄坏了多少，也没见个大气儿，这会子一把扇子就这么著了。何苦来！要嫌我们就打发我们，再挑好的使。",
+   "claim": "就是跌了扇子，也是平常的事",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-023"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E024",
+   "classification": "explicit",
+   "paragraphLead": "要嫌我们就打发我们，",
+   "excerpt": "要嫌我们就打发我们，再挑好的使。好离好散的，倒不好？」宝玉听了这些话，气的浑身乱战，因说道：",
+   "claim": "要嫌我们就打发我们",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-024"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E025",
+   "classification": "explicit",
+   "paragraphLead": "“你不用忙，",
+   "excerpt": "「你不用忙，将来有散的日子！」",
+   "claim": "你不用忙，将来有散的日子",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-025"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E026",
+   "classification": "explicit",
+   "paragraphLead": "“好好的，",
+   "excerpt": "「好好的，又怎么了？可是我说的『一时我不到，就有事故儿』。」晴雯听了冷笑道：",
+   "claim": "好好的，又怎么了",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-026"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E027",
+   "classification": "explicit",
+   "paragraphLead": "“姐姐既会说，",
+   "excerpt": "「姐姐既会说，就该早来，也省了爷生气。自古以来，就是你一个人伏侍爷的，我们原没伏侍过。因为你伏侍的好，昨日才挨窝心脚，我们不会伏侍的，到明儿还不知是个什么罪呢！」袭人听了这话，又是恼，又是愧，待要说几句话，又见宝玉已经气的黄了脸，少不得自己…",
+   "claim": "姐姐既会说，就该早来",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-027"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E028",
+   "classification": "explicit",
+   "paragraphLead": "袭人听了这话，",
+   "excerpt": "袭人听了这话，又是恼，又是愧，待要说几句话，又见宝玉已经气的黄了脸，少不得自己忍了性子，推晴雯道：",
+   "claim": "袭人听了这话",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-028"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E029",
+   "classification": "explicit",
+   "paragraphLead": "“好妹妹，",
+   "excerpt": "「好妹妹，你出去逛逛，原是我们的不是。」晴雯听他说」我们」两个字，自然是他和宝玉了，不觉又添了酸意，冷笑几声，道：",
+   "claim": "好妹妹，你出去逛逛",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-029"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E030",
+   "classification": "explicit",
+   "paragraphLead": "晴雯听他说”我们”两个字，",
+   "excerpt": "晴雯听他说」我们」两个字，自然是他和宝玉了，不觉又添了酸意，冷笑几声，道：",
+   "claim": "晴雯听他说我们两个字",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-030"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E031",
+   "classification": "explicit",
+   "paragraphLead": "“我倒不知道你们是谁，",
+   "excerpt": "「我倒不知道你们是谁，别教我替你们害臊了！便是你们鬼鬼祟祟干的那事儿，也瞒不过我去，那里就称起『我们』来了。明公正道，连个姑娘还没挣上去呢，也不过和我似的，那里就称上『我们』了！」袭人羞的脸紫胀起来，想一想，原来是自己把话说错了。",
+   "claim": "我倒不知道你们是谁",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-031"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E032",
+   "classification": "explicit",
+   "paragraphLead": "袭人羞的脸紫胀起来，",
+   "excerpt": "袭人羞的脸紫胀起来，想一想，原来是自己把话说错了。宝玉一面说：",
+   "claim": "袭人羞的脸紫胀起来",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-032"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E033",
+   "classification": "explicit",
+   "paragraphLead": "“你们气不忿，",
+   "excerpt": "「你们气不忿，我明儿偏抬举他。」袭人忙拉了宝玉的手道：",
+   "claim": "你们气不忿，我明儿偏抬举他",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-033"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E034",
+   "classification": "explicit",
+   "paragraphLead": "“他一个糊涂人，",
+   "excerpt": "「他一个糊涂人，你和他分证什么？况且你素日又是有担待的，比这大的过去了多少，今儿是怎么了？」晴雯冷笑道：",
+   "claim": "他一个糊涂人",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-034"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E035",
+   "classification": "explicit",
+   "paragraphLead": "“我原是糊涂人，",
+   "excerpt": "「我原是糊涂人，那里配和我说话呢！」袭人听说道：",
+   "claim": "我原是糊涂人",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-035"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E036",
+   "classification": "explicit",
+   "paragraphLead": "“姑娘倒是和我拌嘴呢，",
+   "excerpt": "「姑娘倒是和我拌嘴呢，是和二爷拌嘴呢？要是心里恼我，你只和我说，不犯著当著二爷吵，要是恼二爷，不该这们吵的万人知道。我才也不过为了事，进来劝开了，大家保重。",
+   "claim": "姑娘倒是和我拌嘴呢",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-036"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E037",
+   "classification": "explicit",
+   "paragraphLead": "我才也不过为了事，",
+   "excerpt": "我才也不过为了事，进来劝开了，大家保重。姑娘倒寻上我的晦气。又不象是恼我，又不象是恼二爷，夹枪带棒，终久是个什么主意？我就不多说，让你说去。」说著便往外走。宝玉向晴雯道：",
+   "claim": "我才也不过为了事",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-037"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E038",
+   "classification": "explicit",
+   "paragraphLead": "“你也不用生气，",
+   "excerpt": "「你也不用生气，我也猜著你的心事了。我回太太去，你也大了，打发你出去好不好？」晴雯听了这话，不觉又伤心起来，含泪说道：",
+   "claim": "你也不用生气",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-038"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E039",
+   "classification": "explicit",
+   "paragraphLead": "“为什么我出去？",
+   "excerpt": "「为什么我出去？要嫌我，变著法儿打发我出去，也不能够。」宝玉道：",
+   "claim": "为什么我出去",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-039"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E040",
+   "classification": "explicit",
+   "paragraphLead": "“我何曾经过这个吵闹？",
+   "excerpt": "「我何曾经过这个吵闹？一定是你要出去了。不如回太太，打发你去吧。」说著，站起来就要走。",
+   "claim": "我何曾经过这个吵闹",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-040"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E041",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，站起来就要走。袭人忙回身拦住，笑道：",
+   "claim": "说著，站起来就要走",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-041"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E042",
+   "classification": "explicit",
+   "paragraphLead": "袭人忙回身拦住，",
+   "excerpt": "袭人忙回身拦住，笑道：「往那里去？」宝玉道：",
+   "claim": "往那里去",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-042"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E043",
+   "classification": "explicit",
+   "paragraphLead": "宝玉道：",
+   "excerpt": "宝玉道：「回太太去。」袭人笑道：",
+   "claim": "回太太去",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-043"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E044",
+   "classification": "explicit",
+   "paragraphLead": "袭人笑道：",
+   "excerpt": "袭人笑道：「好没意思！真个的去回，你也不怕臊了？便是他认真的要去，也等把这气下去了，等无事中说话儿回了太太也不迟。这会子急急的当作一件正经事去回，岂不叫太太犯疑？」宝玉道：",
+   "claim": "好没意思",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-044"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E045",
+   "classification": "explicit",
+   "paragraphLead": "“太太必不犯疑，",
+   "excerpt": "「太太必不犯疑，我只明说是他闹著要去的。」晴雯哭道：",
+   "claim": "太太必不犯疑",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-045"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E046",
+   "classification": "explicit",
+   "paragraphLead": "“我多早晚闹著要去了？",
+   "excerpt": "「我多早晚闹著要去了？饶生了气，还拿话压派我。只管去回，我一头碰死了也不出这门儿。」宝玉道：",
+   "claim": "我多早晚闹著要去了",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-046"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E047",
+   "classification": "explicit",
+   "paragraphLead": "宝玉道：",
+   "excerpt": "宝玉道：「这也奇了。你又不去，你又闹些什么？我经不起这吵，不如去了倒干净。」说著一定要去回。袭人见拦不住，只得跪下了。",
+   "claim": "这也奇了",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-047"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E048",
+   "classification": "explicit",
+   "paragraphLead": "袭人见拦不住，",
+   "excerpt": "袭人见拦不住，只得跪下了。碧痕，秋纹，麝月等众丫鬟见吵闹，都鸦雀无闻的在外头听消息，这会子听见袭人跪下央求，便一齐进来都跪下了。宝玉忙把袭人扶起来，叹了一声，在床上坐下，叫众人起去，向袭人道：",
+   "claim": "袭人见拦不住",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-048"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E049",
+   "classification": "explicit",
+   "paragraphLead": "宝玉忙把袭人扶起来，",
+   "excerpt": "宝玉忙把袭人扶起来，叹了一声，在床上坐下，叫众人起去，向袭人道：",
+   "claim": "宝玉忙把袭人扶起来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-049"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E050",
+   "classification": "explicit",
+   "paragraphLead": "“叫我怎么样才好！",
+   "excerpt": "「叫我怎么样才好！这个心使碎了也没人知道。」说著不觉滴下泪来。袭人见宝玉流下泪来，自己也就哭了。",
+   "claim": "叫我怎么样才好",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-050"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E051",
+   "classification": "explicit",
+   "paragraphLead": "袭人见宝玉流下泪来，",
+   "excerpt": "袭人见宝玉流下泪来，自己也就哭了。",
+   "claim": "袭人见宝玉流下泪来",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-051"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E052",
+   "classification": "explicit",
+   "paragraphLead": "晴雯在旁哭著，",
+   "excerpt": "晴雯在旁哭著，方欲说话，只见林黛玉进来，便出去了。林黛玉笑道：",
+   "claim": "晴雯在旁哭著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-052"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E053",
+   "classification": "explicit",
+   "paragraphLead": "“大节下怎么好好的哭起来？",
+   "excerpt": "「大节下怎么好好的哭起来？难道是为争粽子吃争恼了不成？」宝玉和袭人嗤的一笑。",
+   "claim": "大节下怎么好好的哭起来",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-053"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E054",
+   "classification": "explicit",
+   "paragraphLead": "宝玉和袭人嗤的一笑。",
+   "excerpt": "宝玉和袭人嗤的一笑。黛玉道：",
+   "claim": "宝玉和袭人嗤的一笑",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-054"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E055",
+   "classification": "explicit",
+   "paragraphLead": "“二哥哥不告诉我，",
+   "excerpt": "「二哥哥不告诉我，我问你就知道了。」一面说，一面拍著袭人的肩，笑道：",
+   "claim": "二哥哥不告诉我",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-055"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E056",
+   "classification": "explicit",
+   "paragraphLead": "一面说，",
+   "excerpt": "一面说，一面拍著袭人的肩，笑道：",
+   "claim": "一面说，一面拍著袭人的肩",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-056"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E057",
+   "classification": "explicit",
+   "paragraphLead": "“好嫂子，",
+   "excerpt": "「好嫂子，你告诉我。必定是你两个拌了嘴了。告诉妹妹，替你们和劝和劝。」袭人推他道：",
+   "claim": "好嫂子，你告诉我",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-057"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E058",
+   "classification": "explicit",
+   "paragraphLead": "“林姑娘你闹什么？",
+   "excerpt": "「林姑娘你闹什么？我们一个丫头，姑娘只是混说。」黛玉笑道：",
+   "claim": "林姑娘你闹什么",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-058"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E059",
+   "classification": "explicit",
+   "paragraphLead": "“你说你是丫头，",
+   "excerpt": "「你说你是丫头，我只拿你当嫂子待。」宝玉道：",
+   "claim": "你说你是丫头",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-059"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E060",
+   "classification": "explicit",
+   "paragraphLead": "“你何苦来替他招骂名儿。",
+   "excerpt": "「你何苦来替他招骂名儿。饶这么著，还有人说闲话，还搁的住你来说他。」袭人笑道：",
+   "claim": "你何苦来替他招骂名儿",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-060"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E061",
+   "classification": "explicit",
+   "paragraphLead": "“林姑娘，",
+   "excerpt": "「林姑娘，你不知道我的心事，除非一口气不来死了倒也罢了。」林黛玉笑道：",
+   "claim": "林姑娘，你不知道我的心事",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-061"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E062",
+   "classification": "explicit",
+   "paragraphLead": "“你死了，",
+   "excerpt": "「你死了，别人不知怎么样，我先就哭死了。」宝玉笑道：",
+   "claim": "你死了，别人不知怎么样",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-062"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E063",
+   "classification": "explicit",
+   "paragraphLead": "“你死了，",
+   "excerpt": "「你死了，我作和尚去。」袭人笑道：",
+   "claim": "你死了，我作和尚去",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-063"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E064",
+   "classification": "explicit",
+   "paragraphLead": "袭人笑道：",
+   "excerpt": "袭人笑道：「你老实些罢，何苦还说这些话。」林黛玉将两个指头一伸，抿嘴笑道：",
+   "claim": "你老实些罢",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-064"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E065",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉将两个指头一伸，",
+   "excerpt": "林黛玉将两个指头一伸，抿嘴笑道：「作了两个和尚了。我从今以后都记著你作和尚的遭数儿。」宝玉听得，知道是他点前儿的话，自己一笑也就罢了。",
+   "claim": "林黛玉将两个指头一伸",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-065"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E066",
+   "classification": "explicit",
+   "paragraphLead": "宝玉听得，",
+   "excerpt": "宝玉听得，知道是他点前儿的话，自己一笑也就罢了。",
+   "claim": "宝玉听得，知道是他点前儿的话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-066"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E067",
+   "classification": "explicit",
+   "paragraphLead": "一时黛玉去后，",
+   "excerpt": "一时黛玉去后，就有人说「薛大爷请」，宝玉只得去了。原来是吃酒，不能推辞，只得尽席而散。晚间回来，已带了几分酒，踉跄来至自己院内，只见院中早把乘凉枕榻设下，榻上有个人睡著。",
+   "claim": "一时黛玉去后",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-067"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E068",
+   "classification": "explicit",
+   "paragraphLead": "晚间回来，",
+   "excerpt": "晚间回来，已带了几分酒，踉跄来至自己院内，只见院中早把乘凉枕榻设下，榻上有个人睡著。宝玉只当是袭人，一面在榻沿上坐下，一面推他，问道：",
+   "claim": "晚间回来，已带了几分酒",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-068"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E069",
+   "classification": "explicit",
+   "paragraphLead": "宝玉只当是袭人，",
+   "excerpt": "宝玉只当是袭人，一面在榻沿上坐下，一面推他，问道：「疼的好些了？」只见那人翻身起来说：",
+   "claim": "疼的好些了",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-069"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E070",
+   "classification": "explicit",
+   "paragraphLead": "“何苦来，",
+   "excerpt": "「何苦来，又招我！」宝玉一看，原来不是袭人，却是晴雯。",
+   "claim": "何苦来，又招我",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-070"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E071",
+   "classification": "explicit",
+   "paragraphLead": "宝玉一看，",
+   "excerpt": "宝玉一看，原来不是袭人，却是晴雯。宝玉将他一拉，拉在身旁坐下，笑道：",
+   "claim": "宝玉一看，原来不是袭人",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-071"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E072",
+   "classification": "explicit",
+   "paragraphLead": "“你的性子越发惯娇了。",
+   "excerpt": "「你的性子越发惯娇了。早起就是跌了扇子，我不过说了那两句，你就说上那些话。说我也罢了，袭人好意来劝，你又括上他，你自己想想，该不该？」晴雯道：",
+   "claim": "你的性子越发惯娇了",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-072"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E073",
+   "classification": "explicit",
+   "paragraphLead": "“怪热的，",
+   "excerpt": "「怪热的，拉拉扯扯作什么！叫人来看见象什么！我这身子也不配坐在这里。」宝玉笑道：",
+   "claim": "怪热的，拉拉扯扯作什么",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-073"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E074",
+   "classification": "explicit",
+   "paragraphLead": "“你既知道不配，",
+   "excerpt": "「你既知道不配，为什么睡著呢？」晴雯没的话，嗤的又笑了，说：",
+   "claim": "你既知道不配",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-074"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E075",
+   "classification": "explicit",
+   "paragraphLead": "“你不来便使得，",
+   "excerpt": "「你不来便使得，你来了就不配了。起来，让我洗澡去。袭人麝月都洗了澡。我叫了他们来。」宝玉笑道：",
+   "claim": "你不来便使得",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-075"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E076",
+   "classification": "explicit",
+   "paragraphLead": "“我才又吃了好些酒，",
+   "excerpt": "「我才又吃了好些酒，还得洗一洗。你既没有洗，拿了水来咱们两个洗。」晴雯摇手笑道：",
+   "claim": "我才又吃了好些酒",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-076"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E077",
+   "classification": "explicit",
+   "paragraphLead": "“罢，",
+   "excerpt": "「罢，罢，我不敢惹爷。还记得碧痕打发你洗澡，足有两三个时辰，也不知道作什么呢。我们也不好进去的。后来洗完了，进去瞧瞧，地下的水淹著床腿，连席子上都汪著水，也不知是怎么洗了，笑了几天。",
+   "claim": "罢，罢，我不敢惹爷",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-077"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E078",
+   "classification": "explicit",
+   "paragraphLead": "后来洗完了，",
+   "excerpt": "后来洗完了，进去瞧瞧，地下的水淹著床腿，连席子上都汪著水，也不知是怎么洗了，笑了几天。我也没那工夫收拾，也不用同我洗去。今儿也凉快，那会子洗了，可以不用再洗。",
+   "claim": "后来洗完了",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-078"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E079",
+   "classification": "explicit",
+   "paragraphLead": "今儿也凉快，",
+   "excerpt": "今儿也凉快，那会子洗了，可以不用再洗。我倒舀一盆水来，你洗洗脸通通头。才刚鸳鸯送了好些果子来，都湃在那水晶缸里呢，叫他们打发你吃。」宝玉笑道：",
+   "claim": "今儿也凉快",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-079"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E080",
+   "classification": "explicit",
+   "paragraphLead": "“既这么著，",
+   "excerpt": "「既这么著，你也不许洗去，只洗洗手来拿果子来吃罢。」晴雯笑道：",
+   "claim": "既这么著，你也不许洗去",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-080"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E081",
+   "classification": "explicit",
+   "paragraphLead": "晴雯笑道：",
+   "excerpt": "晴雯笑道：「我慌张的很，连扇子还跌折了，那里还配打发吃果子。倘或再打破了盘子，还更了不得呢。」宝玉笑道：",
+   "claim": "我慌张的很",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-081"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E082",
+   "classification": "explicit",
+   "paragraphLead": "宝玉笑道：",
+   "excerpt": "宝玉笑道：「你爱打就打，这些东西原不过是借人所用，你爱这样，我爱那样，各自性情不同。比如那扇子原是扇的，你要撕著玩也可以使得，只是不可生气时拿他出气。就如杯盘，原是盛东西的，你喜听那一声响，就故意的碎了也可以使得，只是别在生气时拿他出气。这…",
+   "claim": "你爱打就打",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-082"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E083",
+   "classification": "explicit",
+   "paragraphLead": "“既这么说，",
+   "excerpt": "「既这么说，你就拿了扇子来我撕。我最喜欢撕的。」宝玉听了，便笑著递与他。晴雯果然接过来，嗤的一声，撕了两半，接著嗤嗤又听几声。",
+   "claim": "既这么说，你就拿了扇子来我撕",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-083"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E084",
+   "classification": "explicit",
+   "paragraphLead": "晴雯果然接过来，",
+   "excerpt": "晴雯果然接过来，嗤的一声，撕了两半，接著嗤嗤又听几声。宝玉在旁笑著说：「响的好，再撕响些！」正说著，只见麝月走过来，笑道：",
+   "claim": "晴雯果然接过来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-084"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E085",
+   "classification": "explicit",
+   "paragraphLead": "正说著，",
+   "excerpt": "正说著，只见麝月走过来，笑道：「少作些孽罢。」宝玉赶上来，一把将他手里的扇子也夺了递与晴雯。晴雯接了，也撕了几半子，二人都大笑。",
+   "claim": "正说著，只见麝月走过来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-085"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E086",
+   "classification": "explicit",
+   "paragraphLead": "晴雯接了，",
+   "excerpt": "晴雯接了，也撕了几半子，二人都大笑。麝月道：「这是怎么说，拿我的东西开心儿？」宝玉笑道：",
+   "claim": "晴雯接了，也撕了几半子",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-086"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E087",
+   "classification": "explicit",
+   "paragraphLead": "“打开扇子匣子你拣去，",
+   "excerpt": "「打开扇子匣子你拣去，什么好东西！」麝月道：「既这么说，就把匣子搬了出来，让他尽力的撕，岂不好？」宝玉笑道：",
+   "claim": "打开扇子匣子你拣去",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-087"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E088",
+   "classification": "explicit",
+   "paragraphLead": "宝玉笑道：",
+   "excerpt": "宝玉笑道：「你就搬去。」麝月道：「我可不造这孽。他也没折了手，叫他自己搬去。」晴雯笑著，倚在床上说道：",
+   "claim": "你就搬去",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-088"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E089",
+   "classification": "explicit",
+   "paragraphLead": "“我也乏了，",
+   "excerpt": "「我也乏了，明儿再撕罢。」宝玉笑道：",
+   "claim": "我也乏了，明儿再撕罢",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C31-089"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E090",
+   "classification": "explicit",
+   "paragraphLead": "“古人云，",
+   "excerpt": "「古人云，『千金难买一笑』，几把扇子能值几何！」一面说著，一面叫袭人。袭人才换了衣服走出来，小丫头佳蕙过来拾去破扇，大家乘凉，不消细说。",
+   "claim": "古人云，千金难买一笑",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-090"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E091",
+   "classification": "explicit",
+   "paragraphLead": "袭人才换了衣服走出来，",
+   "excerpt": "袭人才换了衣服走出来，小丫头佳蕙过来拾去破扇，大家乘凉，不消细说。至次日午间，王夫人，薛宝钗，林黛玉众姊妹正在贾母房内坐著，就有人回：",
+   "claim": "袭人才换了衣服走出来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-091"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E092",
+   "classification": "explicit",
+   "paragraphLead": "至次日午间，",
+   "excerpt": "至次日午间，王夫人，薛宝钗，林黛玉众姊妹正在贾母房内坐著，就有人回：「史大姑娘来了。」一时果见史湘云带领众多丫鬟媳妇走进院来。宝钗，黛玉等忙迎至阶下相见。",
+   "claim": "至次日午间",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-092"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E093",
+   "classification": "explicit",
+   "paragraphLead": "宝钗，",
+   "excerpt": "宝钗，黛玉等忙迎至阶下相见。青年姊妹间经月不见，一旦相逢，其亲密自不必细说。一时进入房中，请安问好，都见过了。贾母因说：",
+   "claim": "宝钗，黛玉等忙迎至阶下相见",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-093"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E094",
+   "classification": "explicit",
+   "paragraphLead": "“天热，",
+   "excerpt": "「天热，把外头的衣服脱脱罢。」史湘云忙起身宽衣。王夫人因笑道：",
+   "claim": "天热，把外头的衣服脱脱罢",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C31-094"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E095",
+   "classification": "explicit",
+   "paragraphLead": "“也没见穿上这些作什么？”",
+   "excerpt": "「也没见穿上这些作什么？」史湘云笑道：",
+   "claim": "也没见穿上这些作什么",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C31-095"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E096",
+   "classification": "explicit",
+   "paragraphLead": "“都是二婶婶叫穿的，",
+   "excerpt": "「都是二婶婶叫穿的，谁愿意穿这些。」宝钗一旁笑道：",
+   "claim": "都是二婶婶叫穿的",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-096"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E097",
+   "classification": "explicit",
+   "paragraphLead": "宝钗一旁笑道：",
+   "excerpt": "宝钗一旁笑道：「姨娘不知道，他穿衣裳还更爱穿别人的衣裳。可记得旧年三四月里，他在这里住著，把宝兄弟的袍子穿上，靴子也穿上，额子也勒上，猛一瞧倒象是宝兄弟，就是多两个坠子。他站在那椅子后边，哄的老太太只是叫『宝玉，你过来，仔细那上头挂的灯穗子…",
+   "claim": "姨娘不知道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C31-097"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E098",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉道：",
+   "excerpt": "林黛玉道：「这算什么。惟有前年正月里接了他来，住了没两日就下起雪来，老太太和舅母那日想是才拜了影回来，老太太的一个新新的大红猩猩毡斗篷放在那里，谁知眼错不见他就披了，又大又长，他就拿了个汗巾子拦腰系上，和丫头们在后院子扑雪人儿去，一跤栽到沟…",
+   "claim": "这算什么",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-098"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E099",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，大家想著前情，都笑了。宝钗笑向那周奶妈道：",
+   "claim": "说著，大家想著前情，都笑了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-099"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E100",
+   "classification": "explicit",
+   "paragraphLead": "“周妈，",
+   "excerpt": "「周妈，你们姑娘还是那么淘气不淘气了？」周奶娘也笑了。迎春笑道：",
+   "claim": "周妈，你们姑娘还是那么淘气不淘气了",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C31-100"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E101",
+   "classification": "explicit",
+   "paragraphLead": "迎春笑道：",
+   "excerpt": "迎春笑道：「淘气也罢了，我就嫌他爱说话。也没见睡在那里还是咭咭呱呱，笑一阵，说一阵，也不知那里来的那些话。」王夫人道：",
+   "claim": "淘气也罢了",
+   "narrativeLayer": "present",
+   "speaker": "yingchun",
+   "appliesTo": [
+    "C31-101"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E102",
+   "classification": "explicit",
+   "paragraphLead": "“只怕如今好了。",
+   "excerpt": "「只怕如今好了。前日有人家来相看，眼见有婆婆家了，还是那们著。」贾母因问：",
+   "claim": "只怕如今好了",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C31-102"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E103",
+   "classification": "explicit",
+   "paragraphLead": "“今儿还是住著，",
+   "excerpt": "「今儿还是住著，还是家去呢？」周奶娘笑道：",
+   "claim": "今儿还是住著，还是家去呢",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C31-103"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E104",
+   "classification": "explicit",
+   "paragraphLead": "周奶娘笑道：",
+   "excerpt": "周奶娘笑道：「老太太没有看见衣服都带了来，可不住两天？」史湘云问道：",
+   "claim": "周奶娘笑道",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-104"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E105",
+   "classification": "explicit",
+   "paragraphLead": "“宝玉哥哥不在家么？”",
+   "excerpt": "「宝玉哥哥不在家么？」宝钗笑道：",
+   "claim": "宝玉哥哥不在家么",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-105"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E106",
+   "classification": "explicit",
+   "paragraphLead": "“他再不想著别人，",
+   "excerpt": "「他再不想著别人，只想宝兄弟，两个人好憨的。这可见还没改了淘气。」贾母道：",
+   "claim": "他再不想著别人，只想宝兄弟",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C31-106"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E107",
+   "classification": "explicit",
+   "paragraphLead": "“如今你们大了，",
+   "excerpt": "「如今你们大了，别提小名儿了。」刚只说著，只见宝玉来了，笑道：",
+   "claim": "如今你们大了，别提小名儿了",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C31-107"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E108",
+   "classification": "explicit",
+   "paragraphLead": "刚只说著，",
+   "excerpt": "刚只说著，只见宝玉来了，笑道：「云妹妹来了。怎么前儿打发人接你去，怎么不来？」王夫人道：",
+   "claim": "云妹妹来了",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-108"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E109",
+   "classification": "explicit",
+   "paragraphLead": "“这里老太太才说这一个，",
+   "excerpt": "「这里老太太才说这一个，他又来提名道姓的了。」林黛玉道：",
+   "claim": "这里老太太才说这一个",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C31-109"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E110",
+   "classification": "explicit",
+   "paragraphLead": "“你哥哥得了好东西，",
+   "excerpt": "「你哥哥得了好东西，等著你呢。」史湘云道：",
+   "claim": "你哥哥得了好东西",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-110"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E111",
+   "classification": "explicit",
+   "paragraphLead": "史湘云道：",
+   "excerpt": "史湘云道：「什么好东西？」宝玉笑道：",
+   "claim": "什么好东西",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-111"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E112",
+   "classification": "explicit",
+   "paragraphLead": "宝玉笑道：",
+   "excerpt": "宝玉笑道：「你信他呢！几日不见，越发高了。」湘云笑道：",
+   "claim": "你信他呢",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-112"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E113",
+   "classification": "explicit",
+   "paragraphLead": "湘云笑道：",
+   "excerpt": "湘云笑道：「袭人姐姐好？」宝玉道：",
+   "claim": "袭人姐姐好",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-113"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E114",
+   "classification": "explicit",
+   "paragraphLead": "宝玉道：",
+   "excerpt": "宝玉道：「多谢你记挂。」湘云道：",
+   "claim": "多谢你记挂",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-114"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E115",
+   "classification": "explicit",
+   "paragraphLead": "“我给他带了好东西来了。”",
+   "excerpt": "「我给他带了好东西来了。」说著，拿出手帕子来，挽著一个疙瘩。宝玉道：",
+   "claim": "我给他带了好东西来了",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-115"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E116",
+   "classification": "explicit",
+   "paragraphLead": "宝玉道：",
+   "excerpt": "宝玉道：「什么好的？你倒不如把前儿送来的那种绛纹石的戒指儿带两个给他。」湘云笑道：",
+   "claim": "什么好的",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-116"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E117",
+   "classification": "explicit",
+   "paragraphLead": "湘云笑道：",
+   "excerpt": "湘云笑道：「这是什么？」说著便打开。众人看时，果然就是上次送来的那绛纹戒指，一包四个。",
+   "claim": "这是什么",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-117"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E118",
+   "classification": "explicit",
+   "paragraphLead": "众人看时，",
+   "excerpt": "众人看时，果然就是上次送来的那绛纹戒指，一包四个。林黛玉笑道：",
+   "claim": "众人看时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-118"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E119",
+   "classification": "explicit",
+   "paragraphLead": "“你们瞧瞧他这主意。",
+   "excerpt": "「你们瞧瞧他这主意。前儿一般的打发人给我们送了来，你就把他的带来岂不省事？今儿巴巴的自己带了来，我当又是什么新奇东西，原来还是他。真真你是糊涂人。」史湘云笑道：",
+   "claim": "你们瞧瞧他这主意",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-119"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E120",
+   "classification": "explicit",
+   "paragraphLead": "史湘云笑道：",
+   "excerpt": "史湘云笑道：「你才糊涂呢！我把这理说出来，大家评一评谁糊涂。给你们送东西，就是使来的不用说话，拿进来一看，自然就知是送姑娘们的了，若带他们的东西，这得我先告诉来人，这是那一个丫头的，那是那一个丫头的，那使来的人明白还好，再糊涂些，丫头的名字…",
+   "claim": "你才糊涂呢",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-120"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E121",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，把四个戒指放下，说道：",
+   "claim": "说著，把四个戒指放下",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-121"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E122",
+   "classification": "explicit",
+   "paragraphLead": "“袭人姐姐一个，",
+   "excerpt": "「袭人姐姐一个，鸳鸯姐姐一个，金钏儿姐姐一个，平儿姐姐一个：这倒是四个人的，难道小子们也记得这们清白？」众人听了都笑道：",
+   "claim": "袭人姐姐一个",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-122"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E123",
+   "classification": "explicit",
+   "paragraphLead": "众人听了都笑道：",
+   "excerpt": "众人听了都笑道：「果然明白。」宝玉笑道：",
+   "claim": "众人听了都笑道",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-123"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E124",
+   "classification": "explicit",
+   "paragraphLead": "“还是这么会说话，",
+   "excerpt": "「还是这么会说话，不让人。」林黛玉听了，冷笑道：",
+   "claim": "还是这么会说话，不让人",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-124"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E125",
+   "classification": "explicit",
+   "paragraphLead": "“他不会说话，",
+   "excerpt": "「他不会说话，他的金麒麟会说话。」一面说著，便起身走了。幸而诸人都不曾听见，只有薛宝钗抿嘴一笑。",
+   "claim": "他不会说话，他的金麒麟会说话",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C31-125"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E126",
+   "classification": "explicit",
+   "paragraphLead": "幸而诸人都不曾听见，",
+   "excerpt": "幸而诸人都不曾听见，只有薛宝钗抿嘴一笑。宝玉听见了，倒自己后悔又说错了话，忽见宝钗一笑，由不得也笑了。",
+   "claim": "幸而诸人都不曾听见",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-126"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E127",
+   "classification": "explicit",
+   "paragraphLead": "忽见宝钗一笑，",
+   "excerpt": "忽见宝钗一笑，由不得也笑了。宝钗见宝玉笑了，忙起身走开，找了林黛玉去说话。",
+   "claim": "忽见宝钗一笑",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-127"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E128",
+   "classification": "explicit",
+   "paragraphLead": "“吃了茶歇一歇，",
+   "excerpt": "「吃了茶歇一歇，瞧瞧你的嫂子们去。园里也凉快，同你姐姐们去逛逛。」湘云答应了，将三个戒指儿包上，歇了一歇，便起身要瞧凤姐等人去。",
+   "claim": "吃了茶歇一歇",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C31-128"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E129",
+   "classification": "explicit",
+   "paragraphLead": "湘云答应了，",
+   "excerpt": "湘云答应了，将三个戒指儿包上，歇了一歇，便起身要瞧凤姐等人去。众奶娘丫头跟著，到了凤姐那里，说笑了一回，出来便往大观园来，见过了李宫裁，少坐片时，便往怡红院来找袭人。",
+   "claim": "湘云答应了，将三个戒指儿包上",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-129"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E130",
+   "classification": "explicit",
+   "paragraphLead": "众奶娘丫头跟著，",
+   "excerpt": "众奶娘丫头跟著，到了凤姐那里，说笑了一回，出来便往大观园来，见过了李宫裁，少坐片时，便往怡红院来找袭人。因回头说道：",
+   "claim": "众奶娘丫头跟著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-130"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E131",
+   "classification": "explicit",
+   "paragraphLead": "“你们不必跟著，",
+   "excerpt": "「你们不必跟著，只管瞧你们的朋友亲戚去，留下翠缕伏侍就是了。」众人听了，自去寻姑觅嫂，早剩下湘云翠缕两个人。",
+   "claim": "你们不必跟著",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-131"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E132",
+   "classification": "explicit",
+   "paragraphLead": "众人听了，",
+   "excerpt": "众人听了，自去寻姑觅嫂，早剩下湘云翠缕两个人。翠缕道：",
+   "claim": "众人听了，自去寻姑觅嫂",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-132"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E133",
+   "classification": "explicit",
+   "paragraphLead": "“这荷花怎么还不开？”",
+   "excerpt": "「这荷花怎么还不开？」史湘云道：",
+   "claim": "这荷花怎么还不开",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-133"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E134",
+   "classification": "explicit",
+   "paragraphLead": "史湘云道：",
+   "excerpt": "史湘云道：「时侯没到。」翠缕道：",
+   "claim": "时侯没到",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-134"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E135",
+   "classification": "explicit",
+   "paragraphLead": "“这也和咱们家池子里的一样，",
+   "excerpt": "「这也和咱们家池子里的一样，也是楼子花？」湘云道：",
+   "claim": "这也和咱们家池子里的一样",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-135"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E136",
+   "classification": "explicit",
+   "paragraphLead": "“他们这个还不如咱们的。”",
+   "excerpt": "「他们这个还不如咱们的。」翠缕道：",
+   "claim": "他们这个还不如咱们的",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-136"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E137",
+   "classification": "explicit",
+   "paragraphLead": "“他们那边有棵石榴，",
+   "excerpt": "「他们那边有棵石榴，接连四五枝，真是楼子上起楼子，这也难为他长。」史湘云道：",
+   "claim": "他们那边有棵石榴",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-137"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E138",
+   "classification": "explicit",
+   "paragraphLead": "“花草也是同人一样，",
+   "excerpt": "「花草也是同人一样，气脉充足，长的就好。」翠缕把脸一扭，说道：",
+   "claim": "花草也是同人一样",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-138"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E139",
+   "classification": "explicit",
+   "paragraphLead": "翠缕把脸一扭，",
+   "excerpt": "翠缕把脸一扭，说道：「我不信这话。若说同人一样，我怎么不见头上又长出一个头来的人？」湘云听了由不得一笑，说道：",
+   "claim": "我不信这话",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-139"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E140",
+   "classification": "explicit",
+   "paragraphLead": "“我说你不用说话，",
+   "excerpt": "「我说你不用说话，你偏好说。这叫人怎么好答言？天地间都赋阴阳二气所生，或正或邪，或奇或怪，千变万化，都是阴阳顺逆。多少一生出来，人罕见的就奇，究竟理还是一样。」翠缕道：",
+   "claim": "我说你不用说话，你偏好说",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-140"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E141",
+   "classification": "explicit",
+   "paragraphLead": "“这么说起来，",
+   "excerpt": "「这么说起来，从古至今，开天辟地，都是阴阳了？」湘云笑道：",
+   "claim": "这么说起来，从古至今",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-141"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E142",
+   "classification": "explicit",
+   "paragraphLead": "“糊涂东西，",
+   "excerpt": "「糊涂东西，越说越放屁。什么『都是些阴阳』，难道还有个阴阳不成！『阴』『阳』两个字还只是一字，阳尽了就成阴，阴尽了就成阳，不是阴尽了又有个阳生出来，阳尽了又有个阴生出来。」翠缕道：",
+   "claim": "糊涂东西，越说越放屁",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-142"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E143",
+   "classification": "explicit",
+   "paragraphLead": "“这糊涂死了我！",
+   "excerpt": "「这糊涂死了我！什么是个阴阳，没影没形的。我只问姑娘，这阴阳是怎么个样儿？」湘云道：",
+   "claim": "这糊涂死了我",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-143"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E144",
+   "classification": "explicit",
+   "paragraphLead": "“阴阳可有什么样儿，",
+   "excerpt": "「阴阳可有什么样儿，不过是个气，器物赋了成形。比如天是阳，地就是阴，水是阴，火就是阳，日是阳，月就是阴。」翠缕听了，笑道：",
+   "claim": "阴阳可有什么样儿",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-144"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E145",
+   "classification": "explicit",
+   "paragraphLead": "翠缕听了，",
+   "excerpt": "翠缕听了，笑道：「是了，是了，我今儿可明白了。怪道人都管著日头叫『太阳』呢，算命的管著月亮叫什么『太阴星』，就是这个理了。」湘云笑道：",
+   "claim": "是了，是了",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-145"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E146",
+   "classification": "explicit",
+   "paragraphLead": "湘云笑道：",
+   "excerpt": "湘云笑道：「阿弥陀佛！刚刚的明白了。」翠缕道：",
+   "claim": "阿弥陀佛",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-146"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E147",
+   "classification": "explicit",
+   "paragraphLead": "“这些大东西有阴阳也罢了，",
+   "excerpt": "「这些大东西有阴阳也罢了，难道那些蚊子，虼蚤，蠓虫儿，花儿，草儿，瓦片儿，砖头儿也有阴阳不成？」湘云道：",
+   "claim": "这些大东西有阴阳也罢了",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-147"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E148",
+   "classification": "explicit",
+   "paragraphLead": "“怎么有没阴阳的呢？",
+   "excerpt": "「怎么有没阴阳的呢？比如那一个树叶儿还分阴阳呢，那边向上朝阳的便是阳，这边背阴覆下的便是阴。」翠缕听了，点头笑道：",
+   "claim": "怎么有没阴阳的呢",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-148"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E149",
+   "classification": "explicit",
+   "paragraphLead": "“原来这样，",
+   "excerpt": "「原来这样，我可明白了。只是咱们这手里的扇子，怎么是阳，怎么是阴呢？」湘云道：",
+   "claim": "原来这样，我可明白了",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-149"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E150",
+   "classification": "explicit",
+   "paragraphLead": "“这边正面就是阳，",
+   "excerpt": "「这边正面就是阳，那边反面就为阴。」翠缕又点头笑了，还要拿几件东西问，因想不起个什么来，猛低头就看见湘云宫绦上系的金麒麟，便提起来问道：",
+   "claim": "这边正面就是阳",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-150"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E151",
+   "classification": "explicit",
+   "paragraphLead": "“姑娘，",
+   "excerpt": "「姑娘，这个难道也有阴阳？」湘云道：",
+   "claim": "姑娘，这个难道也有阴阳",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-151"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E152",
+   "classification": "explicit",
+   "paragraphLead": "“走兽飞禽，",
+   "excerpt": "「走兽飞禽，雄为阳，雌为阴，牝为阴，牡为阳。怎么没有呢！」翠缕道：",
+   "claim": "走兽飞禽，雄为阳",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-152"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E153",
+   "classification": "explicit",
+   "paragraphLead": "“这是公的，",
+   "excerpt": "「这是公的，到底是母的呢？」湘云道：",
+   "claim": "这是公的，到底是母的呢",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-153"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E154",
+   "classification": "explicit",
+   "paragraphLead": "“这连我也不知道。”",
+   "excerpt": "「这连我也不知道。」翠缕道：「这也罢了，怎么东西都有阴阳，咱们人倒没有阴阳呢？」",
+   "claim": "这连我也不知道",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-154"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E155",
+   "classification": "explicit",
+   "paragraphLead": "怎么东西都有阴阳，",
+   "excerpt": "怎么东西都有阴阳，咱们人倒没有阴阳呢？」湘云照脸啐了一口道「下流东西，好生走罢！",
+   "claim": "怎么东西都有阴阳",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-155"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E156",
+   "classification": "explicit",
+   "paragraphLead": "湘云照脸啐了一口道“下流东西，",
+   "excerpt": "湘云照脸啐了一口道「下流东西，好生走罢！越问越问出好的来了！」翠缕笑道：",
+   "claim": "下流东西，好生走罢",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-156"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E157",
+   "classification": "explicit",
+   "paragraphLead": "“这有什么不告诉我的呢？",
+   "excerpt": "「这有什么不告诉我的呢？我也知道了，不用难我。」湘云笑道：",
+   "claim": "这有什么不告诉我的呢",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-157"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E158",
+   "classification": "explicit",
+   "paragraphLead": "湘云笑道：",
+   "excerpt": "湘云笑道：「你知道什么？」翠缕道：",
+   "claim": "你知道什么",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-158"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E159",
+   "classification": "explicit",
+   "paragraphLead": "“姑娘是阳，",
+   "excerpt": "「姑娘是阳，我就是阴。」说著，湘云拿手帕子握著嘴，呵呵的笑起来。",
+   "claim": "姑娘是阳，我就是阴",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-159"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E160",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，湘云拿手帕子握著嘴，呵呵的笑起来。翠缕道：",
+   "claim": "说著，湘云拿手帕子握著嘴",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-160"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E161",
+   "classification": "explicit",
+   "paragraphLead": "“说是了，",
+   "excerpt": "「说是了，就笑的这样了。」湘云道：",
+   "claim": "说是了，就笑的这样了",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-161"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E162",
+   "classification": "explicit",
+   "paragraphLead": "湘云道：",
+   "excerpt": "湘云道：「很是，很是。」翠缕道：",
+   "claim": "很是，很是",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-162"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E163",
+   "classification": "explicit",
+   "paragraphLead": "“人规矩主子为阳，",
+   "excerpt": "「人规矩主子为阳，奴才为阴。我连这个大道理也不懂得？」湘云笑道：",
+   "claim": "人规矩主子为阳，奴才为阴",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-163"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E164",
+   "classification": "explicit",
+   "paragraphLead": "湘云笑道：",
+   "excerpt": "湘云笑道：「你很懂得。」一面说，一面走，刚到蔷薇架下，湘云道：",
+   "claim": "你很懂得",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-164"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E165",
+   "classification": "explicit",
+   "paragraphLead": "“你瞧那是谁掉的首饰，",
+   "excerpt": "「你瞧那是谁掉的首饰，金晃晃在那里。」翠缕听了，忙赶上拾在手里攥著，笑道：",
+   "claim": "你瞧那是谁掉的首饰",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-165"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E166",
+   "classification": "explicit",
+   "paragraphLead": "“可分出阴阳来了。”",
+   "excerpt": "「可分出阴阳来了。」说著，先拿史湘云的麒麟瞧。湘云要他拣的瞧，翠缕只管不放手，笑道：",
+   "claim": "可分出阴阳来了",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-166"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E167",
+   "classification": "explicit",
+   "paragraphLead": "“是件宝贝，",
+   "excerpt": "「是件宝贝，姑娘瞧不得。这是从那里来的？好奇怪！我从来在这里没见有人有这个。」湘云笑道：",
+   "claim": "是件宝贝，姑娘瞧不得",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-167"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E168",
+   "classification": "explicit",
+   "paragraphLead": "湘云笑道：",
+   "excerpt": "湘云笑道：「拿来我看。」翠缕将手一撒，笑道：",
+   "claim": "拿来我看",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-168"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E169",
+   "classification": "explicit",
+   "paragraphLead": "翠缕将手一撒，",
+   "excerpt": "翠缕将手一撒，笑道：「请看。」湘云举目一验，却是文彩辉煌的一个金麒麟，比自己佩的又大又有文彩。",
+   "claim": "请看",
+   "narrativeLayer": "present",
+   "speaker": "cui_lv",
+   "appliesTo": [
+    "C31-169"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E170",
+   "classification": "explicit",
+   "paragraphLead": "湘云举目一验，",
+   "excerpt": "湘云举目一验，却是文彩辉煌的一个金麒麟，比自己佩的又大又有文彩。湘云伸手擎在掌上，只是默默不语，正自出神，忽见宝玉从那边来了，笑问道：",
+   "claim": "湘云举目一验",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-170"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E171",
+   "classification": "explicit",
+   "paragraphLead": "“你两个在这日头底下作什么呢？",
+   "excerpt": "「你两个在这日头底下作什么呢？怎么不找袭人去？」湘云连忙将那麒麟藏起道：",
+   "claim": "你两个在这日头底下作什么呢",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-171"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E172",
+   "classification": "explicit",
+   "paragraphLead": "“正要去呢。",
+   "excerpt": "「正要去呢。咱们一处走。」说著，大家进入怡红院来。",
+   "claim": "正要去呢，咱们一处走",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-172"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E173",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，大家进入怡红院来。袭人正在阶下倚槛追风，忽见湘云来了，连忙迎下来，携手笑说一向久别情况。一时进来归坐，宝玉因笑道：",
+   "claim": "说著，大家进入怡红院来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-173"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E174",
+   "classification": "explicit",
+   "paragraphLead": "一时进来归坐，",
+   "excerpt": "一时进来归坐，宝玉因笑道：「你该早来，我得了一件好东西，专等你呢。」说著，一面在身上摸掏，掏了半天，呵呀了一声，便问袭人「那个东西你收起来了么？」",
+   "claim": "你该早来",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-174"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E175",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，一面在身上摸掏，掏了半天，呵呀了一声，便问袭人「那个东西你收起来了么？」袭人道：",
+   "claim": "说著，一面在身上摸掏",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-175"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E176",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「什么东西？」宝玉道：",
+   "claim": "什么东西",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-176"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E177",
+   "classification": "explicit",
+   "paragraphLead": "“前儿得的麒麟。”",
+   "excerpt": "「前儿得的麒麟。」袭人道：",
+   "claim": "前儿得的麒麟",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-177"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E178",
+   "classification": "explicit",
+   "paragraphLead": "“你天天带在身上的，",
+   "excerpt": "「你天天带在身上的，怎么问我？」宝玉听了，将手一拍说道：",
+   "claim": "你天天带在身上的",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C31-178"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E179",
+   "classification": "explicit",
+   "paragraphLead": "“这可丢了，",
+   "excerpt": "「这可丢了，往那里找去！」就要起身自己寻去。湘云听了，方知是他遗落的，便笑问道：",
+   "claim": "这可丢了，往那里找去",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-179"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E180",
+   "classification": "explicit",
+   "paragraphLead": "“你几时又有了麒麟了？”",
+   "excerpt": "「你几时又有了麒麟了？」宝玉道：",
+   "claim": "你几时又有了麒麟了",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-180"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E181",
+   "classification": "explicit",
+   "paragraphLead": "“前儿好容易得的呢，",
+   "excerpt": "「前儿好容易得的呢，不知多早晚丢了，我也糊涂了。」湘云笑道：",
+   "claim": "前儿好容易得的呢",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C31-181"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E182",
+   "classification": "explicit",
+   "paragraphLead": "“幸而是顽的东西，",
+   "excerpt": "「幸而是顽的东西，还是这么慌张。」说著，将手一撒，",
+   "claim": "幸而是顽的东西",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-182"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E183",
+   "classification": "explicit",
+   "paragraphLead": "“你瞧瞧，",
+   "excerpt": "「你瞧瞧，是这个不是？」宝玉一见由不得欢喜非常，因说道……不知是如何，且听下回分解。",
+   "claim": "你瞧瞧，是这个不是",
+   "narrativeLayer": "present",
+   "speaker": "shi_xiangyun",
+   "appliesTo": [
+    "C31-183"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-E184",
+   "classification": "explicit",
+   "paragraphLead": "宝玉一见由不得欢喜非常，",
+   "excerpt": "宝玉一见由不得欢喜非常，因说道……不知是如何，且听下回分解。",
+   "claim": "宝玉一见由不得欢喜非常",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-184"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C31-D1",
+   "classification": "design",
+   "paragraphLead": "话说袭人见了自己吐的鲜血在地，",
+   "excerpt": null,
+   "claim": "袭人吐血、问药、五更请医三段都在 `yihong`（怡红院里间）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-001",
+    "C31-002",
+    "C31-003"
+   ],
+   "designDecision": "用 `xiren_kang`（袭人卧榻）、`baoyu_kang`（宝玉榻），不新开图。",
+   "uncertainty": "底本段 1「因此只在榻上由宝玉去伏侍」「一交五更……将王济仁叫来，亲自确问」，与第 30 回「夜间秉灯照见地下口鲜血」同一处所；第 30 回已用 `yihong` 演怡红院。"
+  },
+  {
+   "id": "C31-D2",
+   "classification": "design",
+   "paragraphLead": "这日正是端阳佳节，",
+   "excerpt": null,
+   "claim": "端阳赏午用 `dinner`（贾母院 · 后房与晚膳）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-010",
+    "C31-011",
+    "C31-012",
+    "C31-013",
+    "C31-014",
+    "C31-015"
+   ],
+   "designDecision": "六人照底本点名入席；贾母本回未出席，不 show。",
+   "uncertainty": "底本段 2「午间，王夫人治了酒席，请薛家母女等赏午」；席上有王夫人、宝钗、宝玉、黛玉、凤姐、迎春，正好落在 `dinner` 的 wang_place/tea_place/baoyu_greet/daiyu_place/feng_place/yingchun_place。"
+  },
+  {
+   "id": "C31-D3",
+   "classification": "design",
+   "paragraphLead": "这日正是端阳佳节，",
+   "excerpt": null,
+   "claim": "薛姨妈本回在席，但无动作无台词，不上台（设计推定）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-010",
+    "C31-011",
+    "C31-012",
+    "C31-013",
+    "C31-014",
+    "C31-015"
+   ],
+   "designDecision": "叙述保留「薛家母女」，薛姨妈不 show、不另立节点。",
+   "uncertainty": "底本只说「请薛家母女等赏午」，此后全回再无一字写她；按本项目「只被提及的人物不凭空加入当下场景」的先例处理。"
+  },
+  {
+   "id": "C31-D4",
+   "classification": "design",
+   "paragraphLead": "“好好的，",
+   "excerpt": null,
+   "claim": "周奶娘不入 cast，她的台词归旁白（沿用第 30 回靛儿先例）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-026",
+    "C31-027",
+    "C31-028",
+    "C31-029",
+    "C31-030",
+    "C31-031",
+    "C31-032"
+   ],
+   "designDecision": "speaker 用 narrator；宝钗那一句仍用 `baochai`。",
+   "uncertainty": "底本段 6 写「宝钗笑向那周奶妈道……周奶娘笑道」，周奶娘只是奶妈身份的一次应答，本回无外貌、无动作描写。"
+  },
+  {
+   "id": "C31-D5",
+   "classification": "design",
+   "paragraphLead": "“你们气不忿，",
+   "excerpt": null,
+   "claim": "宝玉要撵晴雯一段在 `yihong`，碧痕、秋纹、麝月随众丫头进屋跪求",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-033",
+    "C31-034",
+    "C31-035",
+    "C31-036",
+    "C31-037",
+    "C31-038",
+    "C31-039",
+    "C31-040",
+    "C31-041",
+    "C31-042",
+    "C31-043",
+    "C31-044",
+    "C31-045",
+    "C31-046",
+    "C31-047"
+   ],
+   "designDecision": "用 `mirror_place`/`zijun_place`/`baochai_place` 三处外间站位（锚点名为旧回遗留，读者界面只显示「外间」，不显示锚点名）。",
+   "uncertainty": "底本段 4「碧痕，秋纹，麝月等众丫鬟……便一齐进来都跪下了」；三人皆已在 cast（第 24 回起有立绘），照录并 show。"
+  },
+  {
+   "id": "C31-D6",
+   "classification": "design",
+   "paragraphLead": "宝玉只当是袭人，",
+   "excerpt": null,
+   "claim": "撕扇一段在怡红院**院中**乘凉枕榻，不是里间",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-069",
+    "C31-070",
+    "C31-071",
+    "C31-072",
+    "C31-073",
+    "C31-074",
+    "C31-075",
+    "C31-076",
+    "C31-077",
+    "C31-078",
+    "C31-079",
+    "C31-080",
+    "C31-081",
+    "C31-082",
+    "C31-083",
+    "C31-084",
+    "C31-085",
+    "C31-086",
+    "C31-087",
+    "C31-088",
+    "C31-089",
+    "C31-090",
+    "C31-091"
+   ],
+   "designDecision": "用 `yard`（晴雯）与 `baoyu_outer`（宝玉）两处相邻站位。**「院中乘凉枕榻」这个道具本身本项目没有**：`yihong` 的床榻 `plain-kang` 在里间（INNER），院中只有 `qin-room`/`tea-table`/`round-stool`/`lamp-stand` 一套夏日外间陈设；故此把撕扇排在 OUTER 区（外间），人站在 `yard`/`baoyu_outer`，有人进区则屋面掀开（`zoneOccupied` 判定），读作敞着通风的夏夜。「院中」二字与底本原文有出入，属设计推定。",
+   "uncertainty": "底本段 6「晚间回来……只见院中早把乘凉枕榻设下，榻上有个人睡著」，后文「袭人麝月都洗了澡」「大家乘凉」也在院中。"
+  },
+  {
+   "id": "C31-D7",
+   "classification": "design",
+   "paragraphLead": "宝玉只当是袭人，",
+   "excerpt": null,
+   "claim": "麝月的扇子被宝玉夺去给晴雯撕，麝月只出一次声，不另起冲突",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-069",
+    "C31-070",
+    "C31-071",
+    "C31-072",
+    "C31-073",
+    "C31-074",
+    "C31-075",
+    "C31-076",
+    "C31-077",
+    "C31-078",
+    "C31-079",
+    "C31-080",
+    "C31-081",
+    "C31-082",
+    "C31-083",
+    "C31-084",
+    "C31-085",
+    "C31-086",
+    "C31-087",
+    "C31-088",
+    "C31-089",
+    "C31-090",
+    "C31-091"
+   ],
+   "designDecision": "麝月 `she_yue` 照录台词并 show；不把她写成争风吃醋。",
+   "uncertainty": "底本段 6「一把将他手里的扇子也夺了递与晴雯」「这是怎么说，拿我的东西开心儿？」"
+  },
+  {
+   "id": "C31-D8",
+   "classification": "design",
+   "paragraphLead": "众奶娘丫头跟著，",
+   "excerpt": null,
+   "claim": "论阴阳一段复用 `qiangwei`（蔷薇花架），不新建大观园园路图",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-130",
+    "C31-131",
+    "C31-132",
+    "C31-133",
+    "C31-134",
+    "C31-135",
+    "C31-136",
+    "C31-137",
+    "C31-138",
+    "C31-139",
+    "C31-140",
+    "C31-141",
+    "C31-142",
+    "C31-143",
+    "C31-144",
+    "C31-145",
+    "C31-146",
+    "C31-147",
+    "C31-148",
+    "C31-149",
+    "C31-150",
+    "C31-151",
+    "C31-152",
+    "C31-153",
+    "C31-154",
+    "C31-155",
+    "C31-156",
+    "C31-157",
+    "C31-158",
+    "C31-159",
+    "C31-160",
+    "C31-161",
+    "C31-162",
+    "C31-163",
+    "C31-164"
+   ],
+   "designDecision": "用 `garden_path`→`fence_hole`→`outside_trellis`→`under_trellis`→`rose_bush`；荷花与石榴是园中别处的景致，底本未指名地点，不另设图。",
+   "uncertainty": "底本段 7 写「出来便往大观园来……便往怡红院来找袭人」「一面走，一面走，刚到蔷薇架下」；论阴阳发生在往蔷薇架走的园路上，捡麒麟发生在架下。第 30 回已建 `qiangwei`（园路/篱笆洞儿/架外/架下/蔷薇丛），正好覆盖这段动线。"
+  },
+  {
+   "id": "C31-D9",
+   "classification": "design",
+   "paragraphLead": "“你瞧那是谁掉的首饰，",
+   "excerpt": null,
+   "claim": "宝玉丢的麒麟正是第 29 回从贾母处揣走的那一只",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-165",
+    "C31-166",
+    "C31-167",
+    "C31-168",
+    "C31-169",
+    "C31-170",
+    "C31-171",
+    "C31-172"
+   ],
+   "designDecision": "本回只演底本写到的「遗落—拾得—相认」，不追写后文回目。",
+   "uncertainty": "第 29 回底本：贾母「看见有个赤金点翠的麒麟」，宝玉「将那麒麟忙拿起来揣在怀里」；本回底本说宝玉「前儿得的麒麟」丢了，翠缕在蔷薇架下拾得「比自己佩的又大又有文彩」的金麒麟，正与湘云宫绦上的那一枚相对。"
+  },
+  {
+   "id": "C31-D10",
+   "classification": "design",
+   "paragraphLead": "林黛玉天性喜散不喜聚。",
+   "excerpt": null,
+   "claim": "底本引号不配对处照录不改（设计推定之外的事实记录）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-016",
+    "C31-017",
+    "C31-018",
+    "C31-019"
+   ],
+   "designDecision": "正文与 lead 逐字取自底本，只做「弯引号→直角引号」的排版替换。",
+   "uncertainty": "维基文库本回段 3 作「他说，”人有聚就有散……所以倒是不开的好。”」，开引用成了闭引号；第 24、29 回底本也有同类写法，本项目一律照录不改字。"
+  },
+  {
+   "id": "C31-D11",
+   "classification": "design",
+   "paragraphLead": "“周妈，",
+   "excerpt": null,
+   "claim": "鸳鸯、金钏儿、平儿只在湘云报戒指名单时被点名，不登台",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-100",
+    "C31-101",
+    "C31-102",
+    "C31-103",
+    "C31-104",
+    "C31-105",
+    "C31-106",
+    "C31-107",
+    "C31-108",
+    "C31-109",
+    "C31-110",
+    "C31-111",
+    "C31-112",
+    "C31-113",
+    "C31-114",
+    "C31-115",
+    "C31-116",
+    "C31-117",
+    "C31-118",
+    "C31-119",
+    "C31-120",
+    "C31-121",
+    "C31-122",
+    "C31-123",
+    "C31-124",
+    "C31-125",
+    "C31-126",
+    "C31-127"
+   ],
+   "designDecision": "只保留叙述与名单文字，不 show。",
+   "uncertainty": "底本段 6 湘云说「袭人姐姐一个，鸳鸯姐姐一个，金钏儿姐姐一个，平儿姐姐一个」；这四人此刻都不在场（湘云在贾母房，不在怡红院）。"
+  },
+  {
+   "id": "C31-D12",
+   "classification": "design",
+   "paragraphLead": "“你瞧那是谁掉的首饰，",
+   "excerpt": null,
+   "claim": "捡麒麟一段的走位：湘云先到架下，翠缕拾得后送回，二人再与宝玉会合",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C31-165",
+    "C31-166",
+    "C31-167",
+    "C31-168",
+    "C31-169",
+    "C31-170",
+    "C31-171",
+    "C31-172"
+   ],
+   "designDecision": "锚点：`outside_trellis`（架外）→ `under_trellis`（架下）→ `rose_bush`（蔷薇丛）。湘云 C31-165 移到 `under_trellis`；翠缕 C31-166 走到 `rose_bush` 拾物，C31-169 送回 `under_trellis`；C31-172 二人同往 `fence_hole` 与宝玉会合。**这样排是因为镜头跟着 focus 走**：focus 落在 `rose_bush` 时，留在 `outside_trellis` 的湘云会整个掉出画面。同一锚点两人同到时由引擎的 `resolveDestinations` 自动分到相邻空格。",
+   "uncertainty": "底本段 7「一面走，一面走，刚到蔷薇架下，湘云道：你瞧那是谁掉的首饰」——湘云说这句话时已在架下；翠缕随后跑去拾起，再「拿来我看」「请看」交到湘云手里。"
+  }
+ ]
+}

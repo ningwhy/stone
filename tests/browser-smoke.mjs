@@ -365,7 +365,7 @@ try{
  await page.getByRole('button',{name:'设置',exact:true}).click();await page.getByRole('checkbox',{name:'显示地图上的引导路线'}).check();assert.equal(await page.locator('dialog h2').textContent(),'阅读设置');await page.locator('dialog').getByRole('combobox').selectOption('2');await page.getByRole('checkbox',{name:'显示地图上的引导路线'}).uncheck();await page.keyboard.press('Escape');
 
  // 「原文与改编」是读者看的「这本书改了什么」。它从前只写到前十九回，
- // 第 20-30 回的十一段是后补的；补写时凭记忆写的一版里有好几处引文在底本里
+ // 第 20-31 回的十二段是后补的；补写时凭记忆写的一版里有好几处引文在底本里
  // 查不到（黛玉的灯谜其实不是「更香」，「青埂峰下，别来无恙」也不是底本原话）。
  // 所以这里把说明里的每一处引文都拿到底本里逐字核一遍——写错一个就红。
  await page.getByRole('button',{name:'设置',exact:true}).click();
@@ -374,8 +374,8 @@ try{
  const sourceNote=await page.locator('.source-body').textContent();
  assert.ok(sourceNote.length>3000,`来源说明应有实质内容，实际长度 ${sourceNote.length}`);
  assert.ok(!sourceNote.includes('前十九回'),'来源说明仍写着「前十九回」，口径未更新');
- assert.ok(sourceNote.includes('前三十回'),'来源说明未声明覆盖前三十回');
- for(const cn of ['二十','二十一','二十二','二十三','二十四','二十五','二十六','二十七','二十八','二十九','三十'])
+ assert.ok(sourceNote.includes('前三十一回'),'来源说明未声明覆盖前三十一回');
+ for(const cn of ['二十','二十一','二十二','二十三','二十四','二十五','二十六','二十七','二十八','二十九','三十','三十一'])
    assert.ok(sourceNote.includes(`第${cn}回`),`来源说明缺少第${cn}回的段落`);
  const sourceQuotes=[...sourceNote.matchAll(/「([^」]{2,60})」/g)].map(m=>m[1]);
  assert.ok(sourceQuotes.length>=20,`来源说明里的引文太少（${sourceQuotes.length}）`);

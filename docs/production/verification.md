@@ -67,6 +67,31 @@ python3 scripts/verify_character_identities.py
 
 不能为了通过测试而把“必须有废墟建筑”改成任意占位；也不能把每张图都必须有两个道具当成美术质量标准。测试应验证实际语义与不变量。截图用于人工判断，新运行成功证据与旧基线截图分别记录。
 
+### ★ 舞台截图：`page.screenshot()` 不能当舞台画面的证据
+
+本项目的 Phaser 用 **Canvas 渲染器**（`Phaser v3.90.0 (Canvas | Web Audio)`）。在这台机器的无头 Chrome 上，
+`page.screenshot()` 会把画布**冲淡**：同一坐标，画布像素是 `(192,182,150)`（角色身上的衣色），
+页面截图却是 `(244,240,221)`（背景）。于是「人物一个都没画出来」「场景空无一物」这类假象会出现——
+第 31 回验收时曾据此误判贾母院场景整个坏掉，差点去改本来正常的渲染代码。
+
+**要看舞台就导画布**：
+
+```js
+const dataUrl = await page.evaluate(() => window.__mapScene.game.canvas.toDataURL('image/png'));
+```
+
+它与 `ctx.getImageData` 一致，是当前帧的真实画面。`tests/chapter31.mjs` 的 `stageShot()` 就是这么做的，
+产物 `artifacts/c31-*-stage.png` 才是舞台证据；`page.screenshot()` 的产物只留 UI 外壳（顶栏、对话框、立绘）。
+
+配套的两条纪律：
+
+1. **跳段后取景会失真**。`seek` 会从章首重放（`engine.seek` 内部逐节点 `skip()+advance()`），
+   但测试里 `seekSection` 之后再走两步，拍到的仍是「该段的 show 动作已在上一节点触发」的状态；
+   要拍「读者真正看到的画面」，得从段首走进两三步再取。
+2. **低分辨率截图上的中文标签会被人（或 VLM）编造**。第 31 回那张截图里读出过「凝晖堂」「迎探惜处」
+   「梨香院边门」等地名，项目里一个都不存在。核对标签要靠画布位图或直接读运行时状态
+   （`window.__mapScene.actorViews` / `engine.getSnapshot().actors`），不要靠截图上的字。
+
 ## 人工目检清单
 
 - 原文：事件覆盖、称谓身份、原文起句、实际出现与转述、未见面人物、年龄。
