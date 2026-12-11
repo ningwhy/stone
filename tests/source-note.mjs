@@ -1,13 +1,13 @@
 /** 「原文与改编」弹窗的覆盖度验收。
  *
- *  这段说明是给读者看的「这本书改了什么」：从前十九回写到前三十一回，
- *  第 20-31 回的十二段是 2026-11-25 之后才补上的。补写时凭记忆写的一版里，
+ *  这段说明是给读者看的「这本书改了什么」：从前十九回写到前三十二回，
+ *  第 20-32 回的十三段是 2026-11-25 之后才补上的。补写时凭记忆写的一版里，
  *  有好几处引文在底本里查不到（黛玉的灯谜其实不是「更香」，「青埂峰下，
  *  别来无恙」也不是底本原话）。所以这条测试把说明里的每一处引文
  *  都拿到底本里逐字核一遍 —— 写错一个就红。
  *
  *  另外钉住两件事：说明里不许出现「前十九回」这种过期口径；
- *  第 20 至 31 回每一回都要有自己的段落。
+ *  第 20 至 32 回每一回都要有自己的段落。
  */
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
@@ -43,10 +43,10 @@ assert.ok(body.length > 3000, `来源说明应有实质内容，实际长度 ${b
 
 // 口径不许停留在十九回
 assert.ok(!body.includes('前十九回'), '来源说明仍写着「前十九回」，口径未更新');
-assert.ok(body.includes('前三十一回'), '来源说明未声明覆盖前三十一回');
+assert.ok(body.includes('前三十二回'), '来源说明未声明覆盖前三十二回');
 
-// 第 20 至 31 回每一回都要有自己的段落
-const CN = ['二十', '二十一', '二十二', '二十三', '二十四', '二十五', '二十六', '二十七', '二十八', '二十九', '三十', '三十一'];
+// 第 20 至 32 回每一回都要有自己的段落
+const CN = ['二十', '二十一', '二十二', '二十三', '二十四', '二十五', '二十六', '二十七', '二十八', '二十九', '三十', '三十一', '三十二'];
 for (const cn of CN) {
   assert.ok(body.includes(`第${cn}回`), `来源说明缺少第${cn}回的段落`);
 }
@@ -60,7 +60,7 @@ const normalize = (s) => s.replace(/\s+/g, '')
   .replace(/『/g, '「').replace(/』/g, '」');
 
 const sources = [];
-for (let n = 20; n <= 31; n++) {
+for (let n = 20; n <= 32; n++) {
   sources.push(normalize(readFileSync(`docs/chapter${String(n).padStart(2, '0')}-source.txt`, 'utf8')));
 }
 const all = sources.join('');
@@ -81,9 +81,9 @@ assert.deepEqual(missing, [],
   `以下引文在底本里查不到（可能是凭记忆写的转述）：${missing.join(' | ')}`);
 
 // 底本版本说明也要跟上
-assert.ok(body.includes('第二十五至三十一回'), '来源说明未交代第 25-31 回的底本版本');
+assert.ok(body.includes('第二十五至三十二回'), '来源说明未交代第 25-32 回的底本版本');
 
 assert.deepEqual(errors, [], `浏览器不应报错：${errors.join(' | ')}`);
-console.log(`OK 来源说明：${body.length} 字，覆盖第 20-31 回全部段落；`
+console.log(`OK 来源说明：${body.length} 字，覆盖第 20-32 回全部段落；`
   + `${quotes.length} 处引文全部在底本中逐字可查`);
 await browser.close();
