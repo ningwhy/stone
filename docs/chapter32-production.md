@@ -145,7 +145,7 @@
 - [x] `tests/chapter32.mjs` 定向验收 —— `Passed: chapter 32 — 15 sections walked, 110 nodes, 2 stages, TOC search, back cover correct, all node text verbatim.`
 - [x] 舞台目检：`artifacts/c32-*-stage.png`（**画布位图导出**，不用 `page.screenshot()`）
 - [x] **零出画探针**：`tests/probe-ch32-layout.mjs` —— 110 个取样点全覆盖，可见角色落在镜头外的 **0 个**
-- [x] 部署至 `stone-direct.yan.pub` —— `rsync -az --delete dist/ lighthouse:/www/wwwroot/stone.new/` + 原子换名；**回环 `curl -sk -H 'Host: stone-direct.yan.pub' https://127.0.0.1/` 返回 200**
+- [x] 部署至 `stone-direct.yan.pub` —— `rsync -az --delete dist/ lighthouse:/www/wwwroot/stone.new/` + 原子换名 + **`chown -R www:www /www/wwwroot/stone`**（rsync 以 root 上传，不 chown 会让目录属主变成 uid 501）；**回环 `curl -sk -H 'Host: stone-direct.yan.pub' https://127.0.0.1/` 返回 200**
 - [x] 线上字节级核验：四个 JS bundle（`index-CQPFr2xG.js` / `rolldown-runtime-WkwZ5CU-.js` / `react-B5ifsiyZ.js` / `phaser-dj674HQk.js`）线上 md5 与本地 `dist/` **逐个一致**
 - [x] 线上 bundle 内容核对：`第三十二回`×2、`诉肺腑心迷活宝玉`×2、`含耻辱情烈死金钏`×2、`c32-qilin`×6、`c32-toujing`×7、`c32-yige`×3、`睡里梦里也忘不了你`×2、`金钏儿姑娘好好的投井死了`×2、`再看下回便知`×2、`前三十二回`×1
 - [x] 线上验收：`test:online`（32 个回目分组全在，含「第三十二回」）/ `:leaves` / `:album` / `:ledger` / `:batch5` 全通过；`verify-album-title.mjs` 面板标题「**前三十二回 · 人物图鉴**」
