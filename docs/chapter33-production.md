@@ -243,7 +243,7 @@
 - [x] `tests/chapter33.mjs` 定向验收（12 段 89 节点逐段推进、零出画、在场名单、逐字底本、目录搜索、封底）
 - [x] 舞台目检：`artifacts/c33-*-stage.png`（画布位图导出）；另用探针核对了 C33-029/044/063/072 四张的在场者可见性（**不是**只凭断言通过）
 - [x] 部署至 `stone-direct.yan.pub` 并线上验收（2026-12-31）—— `rsync -az --delete dist/ lighthouse:/www/wwwroot/stone.new/` → `rm -rf stone.prev && mv stone stone.prev && mv stone.new stone && chown -R www:www stone`；回环 `curl -sk -H 'Host: stone-direct.yan.pub' https://127.0.0.1/` 返 **200**；四个 bundle + index.html 的 md5 线上与本地 `dist/` **逐个一致**；`test:online` / `:leaves` / `:album` / `:ledger` / `:batch5` / `verify-album-title.mjs`（`面板标题: 前三十三回 · 人物图鉴`、`图鉴人数: 105`）全通过
-- [ ] `git push`
+- [x] `git push` —— `6a04a25`（第33回上线），`82ef40e..6a04a25 main -> main`
 
 ### 验收实跑记录（2026-12-31，最终数据）
 
