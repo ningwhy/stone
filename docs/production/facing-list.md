@@ -5,9 +5,9 @@
 
 ## 总览
 
-- 位图总数 **225**（立绘 102、Q版 102、表情变体 21）
-- 朝左 **34**，朝右 **191**
-- 依据：实测 **141**、目视裁决 **76**
+- 位图总数 **233**（立绘 106、Q版 106、表情变体 21）
+- 朝左 **34**，朝右 **199**
+- 依据：实测 **147**、目视裁决 **78**
 
 「朝左 / 朝右」指的是**原图**里脸偏向画面的哪一侧——不是角色在剧情里该朝哪边。
 运行时用它决定该用原图还是左右镜像：要求显示的一侧与原图不符时才镜像。
@@ -28,6 +28,8 @@
 | `cai_xia-portrait` | cai_xia | 立绘 | **朝左** | 目视 |
 | `caiyun-chibi` | caiyun | Q版 | **朝右** | 目视 |
 | `caiyun-portrait` | caiyun | 立绘 | **朝右** | 实测·3票 |
+| `changshi-chibi` | changshi | Q版 | **朝右** | 实测·5票 |
+| `changshi-portrait` | changshi | 立绘 | **朝右** | 实测·3票 |
 | `cui_lv-chibi` | cui_lv | Q版 | **朝右** | 目视 |
 | `cui_lv-portrait` | cui_lv | 立绘 | **朝右** | 实测·3票 |
 | `dai_quan-chibi` | dai_quan | Q版 | **朝右** | 实测·3票 |
@@ -74,6 +76,12 @@
 | `jinyuan-portrait` | jinyuan | 立绘 | **朝左** | 实测·3票 |
 | `lai_sheng-chibi` | lai_sheng | Q版 | **朝右** | 目视 |
 | `lai_sheng-portrait` | lai_sheng | 立绘 | **朝左** | 目视 |
+| `lai_xing-chibi` | lai_xing | Q版 | **朝右** | 目视 |
+| `lai_xing-portrait` | lai_xing | 立绘 | **朝右** | 实测·3票 |
+| `laida-chibi` | laida | Q版 | **朝右** | 实测·7票 |
+| `laida-portrait` | laida | 立绘 | **朝右** | 实测·3票 |
+| `laomumu-chibi` | laomumu | Q版 | **朝右** | 实测·6票 |
+| `laomumu-portrait` | laomumu | 立绘 | **朝右** | 目视 |
 | `li_gui-chibi` | li_gui | Q版 | **朝左** | default-unmeasured |
 | `li_gui-portrait` | li_gui | 立绘 | **朝左** | default-unmeasured |
 | `lingguan-chibi` | lingguan | Q版 | **朝右** | 目视 |

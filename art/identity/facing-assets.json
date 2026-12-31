@@ -183,6 +183,125 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "bihen-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 4,
+  "voteDetail": [
+   "tight:right",
+   "wide:right",
+   "head:conflict",
+   "low:right",
+   "lower:right"
+  ],
+  "noseOffset": 0.5402,
+  "mouthOffset": 0.7287,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "bihen-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.3494,
+  "mouthOffset": 0.2459,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "bu_shi_ren-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 4,
+  "voteDetail": [
+   "tight:right",
+   "head:right",
+   "low:right",
+   "lower:right"
+  ],
+  "noseOffset": 0.1716,
+  "mouthOffset": 0.0802,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "bu_shi_ren-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.4384,
+  "mouthOffset": 0.3206,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "caiyun-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.2216,
+  "mouthOffset": 0.2823,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "changshi-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 5,
+  "voteDetail": [
+   "tight:misidentified",
+   "wide:right",
+   "wider:conflict",
+   "head:right",
+   "low:right",
+   "lower:right",
+   "whole:right"
+  ],
+  "noseOffset": 0.1734,
+  "mouthOffset": 0.0797,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "changshi-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.3239,
+  "mouthOffset": 0.0671,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "cui_lv-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "tight:right",
+   "wide:right",
+   "wider:right"
+  ],
+  "method": "vision-landmark-geometry",
+  "noseOffset": 0.0866,
+  "mouthOffset": 0.0593
+ },
+ {
   "asset": "dai_quan-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -396,6 +515,18 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "feng_ziying-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.1296,
+  "mouthOffset": 0.1264,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "fengshi-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -598,6 +729,18 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "jia_huan-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 33,
+  "voteDetail": [
+   "multi-crop:33 ok-readings, nose and mouth both positive in every one"
+  ],
+  "noseOffset": 0.4463,
+  "mouthOffset": 0.5173,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "jia_huan-portrait",
   "kind": "portrait",
   "facing": "right",
@@ -609,6 +752,29 @@
   ],
   "noseOffset": 0.3357,
   "mouthOffset": 0.3191,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jia_lan-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 2,
+  "voteDetail": [
+   "wide:right",
+   "tight:right (sign flipped: the crop mirrored the head)"
+  ],
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jia_lan-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "tight:right",
+   "wide:right",
+   "wider:right"
+  ],
   "method": "vision-landmark-geometry"
  },
  {
@@ -651,6 +817,20 @@
   ],
   "noseOffset": 0.3705,
   "mouthOffset": 0.1473,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jia_qin-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.1341,
+  "mouthOffset": 0.1923,
   "method": "vision-landmark-geometry"
  },
  {
@@ -708,6 +888,35 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "jia_yun-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 4,
+  "voteDetail": [
+   "wide:right",
+   "head:right",
+   "low:right",
+   "lower:right"
+  ],
+  "noseOffset": 0.4152,
+  "mouthOffset": 0.54,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jia_yun-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.1217,
+  "mouthOffset": 0.0885,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "jia_zhen-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -732,6 +941,32 @@
   ],
   "noseOffset": 0.4146,
   "mouthOffset": 0.1999,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jiang_yuhan-chibi",
+  "kind": "chibi",
+  "facing": "left",
+  "votes": 1,
+  "voteDetail": [
+   "wide:left"
+  ],
+  "noseOffset": -0.0329,
+  "mouthOffset": -0.1624,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jiang_yuhan-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.4493,
+  "mouthOffset": 0.3379,
   "method": "vision-landmark-geometry"
  },
  {
@@ -840,6 +1075,34 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "jinyuan-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 1,
+  "voteDetail": [
+   "wider:right",
+   "low:misidentified",
+   "lower:misidentified"
+  ],
+  "noseOffset": 0.1658,
+  "mouthOffset": 0.0739,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "jinyuan-portrait",
+  "kind": "portrait",
+  "facing": "left",
+  "votes": 3,
+  "voteDetail": [
+   "whole:left",
+   "tight:left",
+   "wide:left"
+  ],
+  "noseOffset": -0.0244,
+  "mouthOffset": -0.1924,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "kongkong-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -881,6 +1144,69 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "lai_xing-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.4854,
+  "mouthOffset": 0.193,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "laida-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 7,
+  "voteDetail": [
+   "tight:right",
+   "wide:right",
+   "wider:right",
+   "head:right",
+   "low:right",
+   "lower:right",
+   "whole:right"
+  ],
+  "noseOffset": 0.2372,
+  "mouthOffset": 0.114,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "laida-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.3935,
+  "mouthOffset": 0.1882,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "laomumu-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 6,
+  "voteDetail": [
+   "wide:right",
+   "wider:right",
+   "head:right",
+   "low:right",
+   "lower:right",
+   "whole:right"
+  ],
+  "noseOffset": 0.1665,
+  "mouthOffset": 0.0845,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "leng-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -896,6 +1222,18 @@
   ],
   "noseOffset": 0.3279,
   "mouthOffset": 0.1388,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "lingguan-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.1459,
+  "mouthOffset": 0.2646,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1057,6 +1395,38 @@
   ],
   "noseOffset": -0.0746,
   "mouthOffset": -0.1232,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "ni_er-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 4,
+  "voteDetail": [
+   "tight:conflict",
+   "wide:right",
+   "wider:right",
+   "head:right",
+   "low:misidentified",
+   "lower:conflict",
+   "whole:right"
+  ],
+  "noseOffset": 0.2021,
+  "mouthOffset": 0.0139,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "ni_er-portrait",
+  "kind": "portrait",
+  "facing": "left",
+  "votes": 3,
+  "voteDetail": [
+   "whole:left",
+   "tight:left",
+   "wide:left"
+  ],
+  "noseOffset": -0.0698,
+  "mouthOffset": -0.2723,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1235,6 +1605,56 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "qingwen-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.169,
+  "mouthOffset": 0.124,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "qingwen-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.1879,
+  "mouthOffset": 0.2685,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "qiuwen-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.3437,
+  "mouthOffset": 0.1654,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "qixian-portrait",
+  "kind": "portrait",
+  "facing": "left",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:left"
+  ],
+  "noseOffset": -0.0516,
+  "mouthOffset": -0.1633,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "ruhai-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -1261,6 +1681,18 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "she_yue-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "multi-crop:3 swapped-readings, nose and mouth both negative in every one"
+  ],
+  "noseOffset": -0.8781,
+  "mouthOffset": -0.8891,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "she_yue-portrait",
   "kind": "portrait",
   "facing": "right",
@@ -1272,6 +1704,18 @@
   ],
   "noseOffset": 0.1608,
   "mouthOffset": 0.2083,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "shi_xiangyun-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 24,
+  "voteDetail": [
+   "multi-crop:24 swapped-readings, nose and mouth both negative in every one"
+  ],
+  "noseOffset": -0.4565,
+  "mouthOffset": -0.4117,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1354,6 +1798,44 @@
   ],
   "noseOffset": 0.2831,
   "mouthOffset": 0.0327,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "si_er-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 1,
+  "voteDetail": [
+   "tight:right"
+  ],
+  "method": "vision-landmark-geometry",
+  "noseOffset": 0.4343,
+  "mouthOffset": 0.3792
+ },
+ {
+  "asset": "si_er-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "tight:right",
+   "wide:right",
+   "wider:right"
+  ],
+  "method": "vision-landmark-geometry",
+  "noseOffset": 0.2246,
+  "mouthOffset": 0.2339
+ },
+ {
+  "asset": "siqi-portrait",
+  "kind": "portrait",
+  "facing": "left",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:left"
+  ],
+  "noseOffset": -0.005,
+  "mouthOffset": -0.0739,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1445,6 +1927,34 @@
   ],
   "noseOffset": 0.5162,
   "mouthOffset": 0.3642,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "xiangling-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.1882,
+  "mouthOffset": 0.2001,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "xiaohong-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.4469,
+  "mouthOffset": 0.3068,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1725,6 +2235,34 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "yuan_yang-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 2,
+  "voteDetail": [
+   "wide:conflict",
+   "wider:right",
+   "low:right"
+  ],
+  "noseOffset": 0.1514,
+  "mouthOffset": 0.1807,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "yuan_yang-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "whole:right",
+   "tight:right",
+   "wide:right"
+  ],
+  "noseOffset": 0.1382,
+  "mouthOffset": 0.1276,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "yuanchun-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -1778,6 +2316,30 @@
   "method": "vision-landmark-geometry"
  },
  {
+  "asset": "yun_er-chibi",
+  "kind": "chibi",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.11,
+  "mouthOffset": 0.0012,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "yun_er-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.5909,
+  "mouthOffset": 0.4625,
+  "method": "vision-landmark-geometry"
+ },
+ {
   "asset": "zhang-chibi",
   "kind": "chibi",
   "facing": "right",
@@ -1803,6 +2365,18 @@
   ],
   "noseOffset": 0.0898,
   "mouthOffset": 0.097,
+  "method": "vision-landmark-geometry"
+ },
+ {
+  "asset": "zhang_daoshi-portrait",
+  "kind": "portrait",
+  "facing": "right",
+  "votes": 3,
+  "voteDetail": [
+   "head-crop:right"
+  ],
+  "noseOffset": 0.4258,
+  "mouthOffset": 0.2997,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1945,39 +2519,13 @@
   "method": "vision-landmark-geometry"
  },
  {
-  "asset": "jia_huan-chibi",
+  "asset": "zijun-chibi",
   "kind": "chibi",
   "facing": "right",
-  "votes": 33,
+  "votes": 1,
   "voteDetail": [
-   "multi-crop:33 ok-readings, nose and mouth both positive in every one"
+   "wider:right"
   ],
-  "noseOffset": 0.4463,
-  "mouthOffset": 0.5173,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "she_yue-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "multi-crop:3 swapped-readings, nose and mouth both negative in every one"
-  ],
-  "noseOffset": -0.8781,
-  "mouthOffset": -0.8891,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "shi_xiangyun-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 24,
-  "voteDetail": [
-   "multi-crop:24 swapped-readings, nose and mouth both negative in every one"
-  ],
-  "noseOffset": -0.4565,
-  "mouthOffset": -0.4117,
   "method": "vision-landmark-geometry"
  },
  {
@@ -1993,458 +2541,5 @@
   "method": "vision-landmark-geometry",
   "noseOffset": 0.1933,
   "mouthOffset": 0.1769
- },
- {
-  "asset": "zijun-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 1,
-  "voteDetail": [
-   "wider:right"
-  ],
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "cui_lv-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "tight:right",
-   "wide:right",
-   "wider:right"
-  ],
-  "method": "vision-landmark-geometry",
-  "noseOffset": 0.0866,
-  "mouthOffset": 0.0593
- },
- {
-  "asset": "si_er-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "tight:right",
-   "wide:right",
-   "wider:right"
-  ],
-  "method": "vision-landmark-geometry",
-  "noseOffset": 0.2246,
-  "mouthOffset": 0.2339
- },
- {
-  "asset": "si_er-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 1,
-  "voteDetail": [
-   "tight:right"
-  ],
-  "method": "vision-landmark-geometry",
-  "noseOffset": 0.4343,
-  "mouthOffset": 0.3792
- },
- {
-  "asset": "jia_lan-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "tight:right",
-   "wide:right",
-   "wider:right"
-  ],
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jia_lan-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 2,
-  "voteDetail": [
-   "wide:right",
-   "tight:right (sign flipped: the crop mirrored the head)"
-  ],
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "caiyun-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.2216,
-  "mouthOffset": 0.2823,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jia_qin-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.1341,
-  "mouthOffset": 0.1923,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jinyuan-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 1,
-  "voteDetail": [
-   "wider:right",
-   "low:misidentified",
-   "lower:misidentified"
-  ],
-  "noseOffset": 0.1658,
-  "mouthOffset": 0.0739,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jinyuan-portrait",
-  "kind": "portrait",
-  "facing": "left",
-  "votes": 3,
-  "voteDetail": [
-   "whole:left",
-   "tight:left",
-   "wide:left"
-  ],
-  "noseOffset": -0.0244,
-  "mouthOffset": -0.1924,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "bihen-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 4,
-  "voteDetail": [
-   "tight:right",
-   "wide:right",
-   "head:conflict",
-   "low:right",
-   "lower:right"
-  ],
-  "noseOffset": 0.5402,
-  "mouthOffset": 0.7287,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "bihen-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.3494,
-  "mouthOffset": 0.2459,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "bu_shi_ren-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 4,
-  "voteDetail": [
-   "tight:right",
-   "head:right",
-   "low:right",
-   "lower:right"
-  ],
-  "noseOffset": 0.1716,
-  "mouthOffset": 0.0802,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "bu_shi_ren-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.4384,
-  "mouthOffset": 0.3206,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jia_yun-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 4,
-  "voteDetail": [
-   "wide:right",
-   "head:right",
-   "low:right",
-   "lower:right"
-  ],
-  "noseOffset": 0.4152,
-  "mouthOffset": 0.54,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jia_yun-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.1217,
-  "mouthOffset": 0.0885,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "ni_er-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 4,
-  "voteDetail": [
-   "tight:conflict",
-   "wide:right",
-   "wider:right",
-   "head:right",
-   "low:misidentified",
-   "lower:conflict",
-   "whole:right"
-  ],
-  "noseOffset": 0.2021,
-  "mouthOffset": 0.0139,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "ni_er-portrait",
-  "kind": "portrait",
-  "facing": "left",
-  "votes": 3,
-  "voteDetail": [
-   "whole:left",
-   "tight:left",
-   "wide:left"
-  ],
-  "noseOffset": -0.0698,
-  "mouthOffset": -0.2723,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "qiuwen-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.3437,
-  "mouthOffset": 0.1654,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "xiangling-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.1882,
-  "mouthOffset": 0.2001,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "xiaohong-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.4469,
-  "mouthOffset": 0.3068,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "yuan_yang-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 2,
-  "voteDetail": [
-   "wide:conflict",
-   "wider:right",
-   "low:right"
-  ],
-  "noseOffset": 0.1514,
-  "mouthOffset": 0.1807,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "yuan_yang-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.1382,
-  "mouthOffset": 0.1276,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "qingwen-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.1879,
-  "mouthOffset": 0.2685,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "qingwen-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.169,
-  "mouthOffset": 0.124,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "qixian-portrait",
-  "kind": "portrait",
-  "facing": "left",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:left"
-  ],
-  "noseOffset": -0.0516,
-  "mouthOffset": -0.1633,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "siqi-portrait",
-  "kind": "portrait",
-  "facing": "left",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:left"
-  ],
-  "noseOffset": -0.005,
-  "mouthOffset": -0.0739,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "feng_ziying-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.1296,
-  "mouthOffset": 0.1264,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jiang_yuhan-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "whole:right",
-   "tight:right",
-   "wide:right"
-  ],
-  "noseOffset": 0.4493,
-  "mouthOffset": 0.3379,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "jiang_yuhan-chibi",
-  "kind": "chibi",
-  "facing": "left",
-  "votes": 1,
-  "voteDetail": [
-   "wide:left"
-  ],
-  "noseOffset": -0.0329,
-  "mouthOffset": -0.1624,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "yun_er-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.5909,
-  "mouthOffset": 0.4625,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "yun_er-chibi",
-  "kind": "chibi",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.11,
-  "mouthOffset": 0.0012,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "zhang_daoshi-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.4258,
-  "mouthOffset": 0.2997,
-  "method": "vision-landmark-geometry"
- },
- {
-  "asset": "lingguan-portrait",
-  "kind": "portrait",
-  "facing": "right",
-  "votes": 3,
-  "voteDetail": [
-   "head-crop:right"
-  ],
-  "noseOffset": 0.1459,
-  "mouthOffset": 0.2646,
-  "method": "vision-landmark-geometry"
  }
 ]

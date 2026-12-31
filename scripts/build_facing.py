@@ -364,6 +364,17 @@ REVIEWED = {
                                   'three confirmed right-facing chibis (baochai, daiyu, '
                                   'jing_xu), the head is near frontal and leans slightly '
                                   'left, so the head turns left'),
+    # 第三十三回四个新角色。立绘与 Q 版共八张，Vision 测出六张（全朝右）；
+    # 老姆姆立绘与来兴 Q 版读不出脸，改目视 + 放大的脸部裁切：
+    #   * laomumu-portrait：3/4 侧脸明显，鼻梁与嘴都偏向画面右，头转向右。
+    #   * lai_xing-chibi：近乎正对，鼻尖与嘴略落在眼中点右侧，与 cui_lv 同型，记为朝右。
+    'laomumu-portrait': ('right', 'detector reads no face in any crop; painted head read '
+                                  'by eye on an enlarged face crop, the three-quarter face '
+                                  'turns towards the image right'),
+    'lai_xing-chibi': ('right', 'detector reads no face in any crop; painted head read '
+                                'by eye on an enlarged face crop, near frontal with the nose '
+                                'and mouth sitting just right of the eye midpoint, so the '
+                                'head turns right'),
 }
 
 # Vehicles are cast members but not a single face: the sedan is carried by four

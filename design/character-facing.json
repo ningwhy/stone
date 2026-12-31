@@ -1667,6 +1667,74 @@
     }
    },
    "chibi": "right"
+  },
+  "changshi": {
+   "portrait": "right",
+   "evidence": {
+    "portrait": {
+     "noseOffset": 0.3239,
+     "mouthOffset": 0.0671,
+     "votes": 3,
+     "method": "vision-landmark-geometry"
+    },
+    "chibi": {
+     "noseOffset": 0.1734,
+     "mouthOffset": 0.0797,
+     "votes": 5,
+     "method": "vision-landmark-geometry"
+    }
+   },
+   "chibi": "right"
+  },
+  "laomumu": {
+   "portrait": "right",
+   "evidence": {
+    "portrait": {
+     "method": "visual-review",
+     "reason": "detector reads no face in any crop; painted head read by eye on an enlarged face crop, the three-quarter face turns towards the image right"
+    },
+    "chibi": {
+     "noseOffset": 0.1665,
+     "mouthOffset": 0.0845,
+     "votes": 6,
+     "method": "vision-landmark-geometry"
+    }
+   },
+   "chibi": "right"
+  },
+  "laida": {
+   "portrait": "right",
+   "evidence": {
+    "portrait": {
+     "noseOffset": 0.3935,
+     "mouthOffset": 0.1882,
+     "votes": 3,
+     "method": "vision-landmark-geometry"
+    },
+    "chibi": {
+     "noseOffset": 0.2372,
+     "mouthOffset": 0.114,
+     "votes": 7,
+     "method": "vision-landmark-geometry"
+    }
+   },
+   "chibi": "right"
+  },
+  "lai_xing": {
+   "portrait": "right",
+   "evidence": {
+    "portrait": {
+     "noseOffset": 0.4854,
+     "mouthOffset": 0.193,
+     "votes": 3,
+     "method": "vision-landmark-geometry"
+    },
+    "chibi": {
+     "method": "visual-review",
+     "reason": "detector reads no face in any crop; painted head read by eye on an enlarged face crop, near frontal with the nose and mouth sitting just right of the eye midpoint, so the head turns right"
+    }
+   },
+   "chibi": "right"
   }
  },
  "variants": {

@@ -1,0 +1,940 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "orientation": "isometric",
+  "renderorder": "right-down",
+  "width": 40,
+  "height": 40,
+  "tilewidth": 128,
+  "tileheight": 64,
+  "infinite": false,
+  "layers": [
+    {
+      "id": 1,
+      "name": "PlanZones",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": false,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 1,
+          "name": "A1 荣国府 · 贾政外书房",
+          "x": 960,
+          "y": 1728,
+          "width": 704,
+          "height": 448,
+          "rotation": 0,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "name": "A2 荣国府 · 贾政外书房",
+          "x": 896,
+          "y": 1216,
+          "width": 832,
+          "height": 512,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "indoor",
+              "value": true,
+              "type": "bool"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "A3 荣国府 · 贾政外书房",
+          "x": 896,
+          "y": 576,
+          "width": 832,
+          "height": 640,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "indoor",
+              "value": true,
+              "type": "bool"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "PlanBlockers",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": false,
+      "draworder": "topdown",
+      "objects": []
+    },
+    {
+      "id": 3,
+      "name": "Anchors",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": false,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 4,
+          "name": "court_gate",
+          "x": 1248.0,
+          "y": 2080.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 5,
+          "name": "court_yard",
+          "x": 1312.0,
+          "y": 1952.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 6,
+          "name": "wang_arrive",
+          "x": 1120.0,
+          "y": 1888.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 7,
+          "name": "grandmother_arrive",
+          "x": 1440.0,
+          "y": 1888.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 8,
+          "name": "feng_arrive",
+          "x": 1056.0,
+          "y": 1824.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 9,
+          "name": "yingchun_arrive",
+          "x": 1184.0,
+          "y": 1824.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 10,
+          "name": "liwan_arrive",
+          "x": 1312.0,
+          "y": 1888.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 11,
+          "name": "hall_step",
+          "x": 1312.0,
+          "y": 1696.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 12,
+          "name": "screen_gate",
+          "x": 1312.0,
+          "y": 1568.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 13,
+          "name": "hall_center",
+          "x": 1248.0,
+          "y": 1440.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 14,
+          "name": "hall_door",
+          "x": 1120.0,
+          "y": 1376.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 15,
+          "name": "bench",
+          "x": 1440.0,
+          "y": 1056.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 16,
+          "name": "keeper",
+          "x": 1056.0,
+          "y": 1568.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 17,
+          "name": "onlooker",
+          "x": 1440.0,
+          "y": 1632.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 18,
+          "name": "study_entry",
+          "x": 1312.0,
+          "y": 1184.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 19,
+          "name": "study_host",
+          "x": 1248.0,
+          "y": 992.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 20,
+          "name": "study_guest",
+          "x": 1504.0,
+          "y": 1056.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 21,
+          "name": "study_center",
+          "x": 1312.0,
+          "y": 864.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 22,
+          "name": "study_window",
+          "x": 1056.0,
+          "y": 736.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Routes",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": false,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 23,
+          "name": "动线 court",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "route_id",
+              "value": "court",
+              "type": "string"
+            },
+            {
+              "name": "anchor_ids",
+              "value": "court_gate,court_yard,wang_arrive,feng_arrive,yingchun_arrive,liwan_arrive,grandmother_arrive,hall_step",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "动线 hall",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "route_id",
+              "value": "hall",
+              "type": "string"
+            },
+            {
+              "name": "anchor_ids",
+              "value": "hall_step,screen_gate,hall_center,bench,keeper,onlooker,hall_door,study_entry,study_host,study_guest,study_center,study_window",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Art",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": true,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 25,
+          "name": "main-hall",
+          "x": 1422.72124,
+          "y": 1282.19116,
+          "width": 462.0,
+          "height": 372.96,
+          "rotation": 0,
+          "visible": true,
+          "gid": 4,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "main-hall",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "exterior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "main-hall",
+          "x": 1422.72124,
+          "y": 1794.19116,
+          "width": 462.0,
+          "height": 372.96,
+          "rotation": 0,
+          "visible": true,
+          "gid": 4,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "main-hall",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "exterior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A2",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "writing-desk",
+          "x": 1248.5895,
+          "y": 1056.5895,
+          "width": 162.0,
+          "height": 132.3,
+          "rotation": 0,
+          "visible": true,
+          "gid": 112,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "writing-desk",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "name": "bookshelf",
+          "x": 1120.45225,
+          "y": 863.54775,
+          "width": 175.5,
+          "height": 308.7,
+          "rotation": 0,
+          "visible": true,
+          "gid": 181,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "bookshelf",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "bookshelf",
+          "x": 1568.45225,
+          "y": 799.54775,
+          "width": 175.5,
+          "height": 308.7,
+          "rotation": 0,
+          "visible": true,
+          "gid": 181,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "bookshelf",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "name": "lamp-stand",
+          "x": 1440.0,
+          "y": 736.0,
+          "width": 506.79999999999995,
+          "height": 302.4,
+          "rotation": 0,
+          "visible": true,
+          "gid": 187,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "lamp-stand",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "name": "vase-stand",
+          "x": 1056.3924,
+          "y": 1056.3924,
+          "width": 99.0,
+          "height": 146.70000000000002,
+          "rotation": 0,
+          "visible": true,
+          "gid": 118,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "vase-stand",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "name": "wood-screen",
+          "x": 1312.468,
+          "y": 1632.468,
+          "width": 171.0,
+          "height": 154.8,
+          "rotation": 0,
+          "visible": true,
+          "gid": 39,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "wood-screen",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A2",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "name": "writing-desk",
+          "x": 1056.55675,
+          "y": 1504.55675,
+          "width": 153.0,
+          "height": 124.95,
+          "rotation": 0,
+          "visible": true,
+          "gid": 112,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "writing-desk",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A2",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "official-chair",
+          "x": 1184.3996,
+          "y": 1504.3996,
+          "width": 90.0,
+          "height": 124.2,
+          "rotation": 0,
+          "visible": true,
+          "gid": 113,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "official-chair",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A2",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "name": "round-stool",
+          "x": 1504.3771,
+          "y": 1632.3771,
+          "width": 63.0,
+          "height": 83.7,
+          "rotation": 0,
+          "visible": true,
+          "gid": 114,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "round-stool",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A2",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "name": "brazier",
+          "x": 992.4716000000001,
+          "y": 1696.4716,
+          "width": 81.0,
+          "height": 104.4,
+          "rotation": 0,
+          "visible": true,
+          "gid": 117,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "brazier",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "interior",
+              "type": "string"
+            },
+            {
+              "name": "interiorZone",
+              "value": "A2",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "name": "garden-tree",
+          "x": 1061.8387500000001,
+          "y": 2023.17165,
+          "width": 261.0,
+          "height": 226.8,
+          "rotation": 0,
+          "visible": true,
+          "gid": 3,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "garden-tree",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "always",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "name": "garden-tree",
+          "x": 1637.8387500000001,
+          "y": 2023.17165,
+          "width": 261.0,
+          "height": 226.8,
+          "rotation": 0,
+          "visible": true,
+          "gid": 3,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "garden-tree",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "always",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "name": "garden-rock",
+          "x": 1574.9466499999999,
+          "y": 1833.52155,
+          "width": 171.0,
+          "height": 188.1,
+          "rotation": 0,
+          "visible": true,
+          "gid": 5,
+          "type": "art",
+          "properties": [
+            {
+              "name": "asset",
+              "value": "garden-rock",
+              "type": "string"
+            },
+            {
+              "name": "visibility",
+              "value": "always",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "ArtFootprints",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": false,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 28,
+          "name": "writing-desk",
+          "x": 1216,
+          "y": 1024,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "visible": true,
+          "type": "collision"
+        },
+        {
+          "id": 34,
+          "name": "wood-screen",
+          "x": 1280,
+          "y": 1600,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "visible": true,
+          "type": "collision"
+        },
+        {
+          "id": 36,
+          "name": "writing-desk",
+          "x": 1024,
+          "y": 1472,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "visible": true,
+          "type": "collision"
+        },
+        {
+          "id": 43,
+          "name": "garden-rock",
+          "x": 1536,
+          "y": 1792,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "visible": true,
+          "type": "collision"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Labels",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": false,
+      "objects": [
+        {
+          "id": 44,
+          "name": "外院",
+          "x": 1312.0,
+          "y": 2144.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 45,
+          "name": "贾政外书房 · 厅",
+          "x": 1312.0,
+          "y": 1760.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 46,
+          "name": "屏门",
+          "x": 1312.0,
+          "y": 1632.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        },
+        {
+          "id": 47,
+          "name": "书房",
+          "x": 1312.0,
+          "y": 672.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "point": true
+        }
+      ]
+    }
+  ],
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "rongguo-art.tsj"
+    }
+  ],
+  "nextlayerid": 8,
+  "nextobjectid": 48,
+  "properties": [
+    {
+      "name": "sceneId",
+      "type": "string",
+      "value": "jiazheng_study"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "value": "荣国府 · 贾政外书房"
+    },
+    {
+      "name": "theme",
+      "type": "string",
+      "value": "interior"
+    },
+    {
+      "name": "terraces",
+      "type": "string",
+      "value": "15,27,11,7,path"
+    },
+    {
+      "name": "walls",
+      "type": "string",
+      "value": "11,7,29,7;11,7,11,35;29,7,29,35;11,35,18,35;21,35,29,35"
+    },
+    {
+      "name": "flowerbeds",
+      "type": "bool",
+      "value": false
+    }
+  ]
+}

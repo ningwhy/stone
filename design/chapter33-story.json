@@ -1,0 +1,2264 @@
+[
+ {
+  "id": "C33-001",
+  "chapter": "c33-kuiyin",
+  "scene": "wang",
+  "title": "却说王夫人唤他母亲上来",
+  "place": "王夫人院",
+  "focus": "wang_host",
+  "speaker": "narrator",
+  "text": "却说王夫人唤他母亲上来，拿几件簪环当面赏与，又吩咐请几众僧人念经超度。他母亲磕头谢了出去。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "wang",
+    "at": "wang_host"
+   },
+   {
+    "type": "show",
+    "actor": "baoyu",
+    "at": "guest_seat"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "却说王夫人唤他母亲上来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-002",
+  "chapter": "c33-kuiyin",
+  "scene": "wang",
+  "title": "原来宝玉会过雨村回来听见了",
+  "place": "王夫人院",
+  "focus": "wang_host",
+  "speaker": "narrator",
+  "text": "原来宝玉会过雨村回来听见了，便知金钏儿含羞赌气自尽，心中早又五内摧伤，进来被王夫人数落教训，也无可回说。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "rest",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "原来宝玉会过雨村回来听见了，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-003",
+  "chapter": "c33-kuiyin",
+  "scene": "wang",
+  "title": "见宝钗进来",
+  "place": "王夫人院",
+  "focus": "tea_seat",
+  "speaker": "narrator",
+  "text": "见宝钗进来，方得便出来，茫然不知何往，背著手，低头一面感叹，一面慢慢的走著，信步来至厅上。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "baochai",
+    "at": "tea_seat"
+   },
+   {
+    "type": "hide",
+    "actor": "baoyu"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "见宝钗进来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-004",
+  "chapter": "c33-zhuangjian",
+  "scene": "jiazheng_study",
+  "title": "刚转过屏门",
+  "place": "贾政外书房",
+  "focus": "hall_step",
+  "speaker": "narrator",
+  "text": "刚转过屏门，不想对面来了一人正往里走，可巧儿撞了个满怀。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "baoyu",
+    "at": "hall_step"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "刚转过屏门，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-005",
+  "chapter": "c33-zhuangjian",
+  "scene": "jiazheng_study",
+  "title": "只听那人喝了一声",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "只听那人喝了一声「站住！」宝玉唬了一跳，抬头一看，不是别人，却是他父亲，不觉的倒抽了一口气，只得垂手一旁站了。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "zheng",
+    "at": "hall_center"
+   },
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "只听那人喝了一声“站住！”",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-006",
+  "chapter": "c33-zhuangjian",
+  "scene": "jiazheng_study",
+  "title": "好端端的",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "贾政道：「好端端的，你垂头丧气嗐些什么？方才雨村来了要见你，叫你那半天你才出来，既出来了，全无一点慷慨挥洒谈吐，仍是葳葳蕤蕤。我看你脸上一团思欲愁闷气色，这会子又咳声叹气。你那些还不足，还不自在？无故这样，却是为何？」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政道：",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-007",
+  "chapter": "c33-zhuangjian",
+  "scene": "jiazheng_study",
+  "title": "宝玉素日虽是口角伶俐",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "宝玉素日虽是口角伶俐，只是此时一心总为金钏儿感伤，恨不得此时也身亡命殒，跟了金钏儿去。如今见了他父亲说这些话，究竟不曾听见，只是怔呵呵的站著。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "宝玉素日虽是口角伶俐，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-008",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "贾政见他惶悚",
+  "place": "贾政外书房",
+  "focus": "study_host",
+  "speaker": "narrator",
+  "text": "贾政见他惶悚，应对不似往日，原本无气的，这一来倒生了三分气。方欲说话，忽有回事人来回：",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "baoyu"
+   },
+   {
+    "type": "move",
+    "actor": "zheng",
+    "via": [
+     "hall_center",
+     "study_host"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政见他惶悚，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-009",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "忠顺亲王府里有人来",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "messenger",
+  "text": "「忠顺亲王府里有人来，要见老爷。」贾政听了，心下疑惑，暗暗思忖道：「素日并不和忠顺府来往，为什么今日打发人来？」",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "messenger",
+    "at": "study_entry"
+   },
+   {
+    "type": "effect",
+    "actor": "messenger",
+    "kind": "greet",
+    "duration": 1.4
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“忠顺亲王府里有人来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-010",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "一面想一面令",
+  "place": "贾政外书房",
+  "focus": "study_guest",
+  "speaker": "narrator",
+  "text": "一面想一面令「快请」，急走出来看时，却是忠顺府长史官，忙接进厅上坐了献茶。",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "messenger"
+   },
+   {
+    "type": "show",
+    "actor": "changshi",
+    "at": "study_guest"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "一面想一面令“快请”，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-011",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "下官此来",
+  "place": "贾政外书房",
+  "focus": "study_guest",
+  "speaker": "changshi",
+  "text": "未及叙谈，那长史官先就说道：「下官此来，并非擅造潭府，皆因奉王命而来，有一件事相求。看王爷面上，敢烦老大人作主，不但王爷知情，且连下官辈亦感谢不尽。」贾政听了这话，抓不住头脑，忙陪笑起身问道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "changshi",
+    "kind": "greet",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "未及叙谈，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-012",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "大人既奉王命而来",
+  "place": "贾政外书房",
+  "focus": "study_guest",
+  "speaker": "zheng",
+  "text": "「大人既奉王命而来，不知有何见谕，望大人宣明，学生好遵谕承办。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 1.6
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“大人既奉王命而来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-013",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "也不必承办",
+  "place": "贾政外书房",
+  "focus": "study_guest",
+  "speaker": "changshi",
+  "text": "那长史官便冷笑道：「也不必承办，只用大人一句话就完了。我们府里有一个做小旦的琪官，一向好好在府里，如今竟三五日不见回去，各处去找，又摸不著他的道路，因此各处访察。这一城内，十停人倒有八停人都说，他近日和衔玉的那位令郎相与甚厚。下官辈等听了，尊府不比别家，可以擅入索取，因此启明王爷。王爷亦云：『若是别的戏子呢，一百个也罢了，只是这琪官随机应答，谨慎老诚，甚合我老人家的心，竟断断少不得此人。』",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "changshi",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "那长史官便冷笑道：",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-014",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "故此求老大人转谕令郎",
+  "place": "贾政外书房",
+  "focus": "study_guest",
+  "speaker": "changshi",
+  "text": "故此求老大人转谕令郎，请将琪官放回，一则可慰王爷谆谆奉恳，二则下官辈也可免操劳求觅之苦。」说毕，忙打一躬。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "changshi",
+    "kind": "greet",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "故此求老大人转谕令郎，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-015",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "贾政听了这话",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "narrator",
+  "text": "贾政听了这话，又惊又气，即命唤宝玉来。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "baoyu",
+    "at": "study_center"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政听了这话，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-016",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "该死的奴才",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "zheng",
+  "text": "宝玉也不知是何原故，忙赶来时，贾政便问：「该死的奴才！你在家不读书也罢了，怎么又做出这些无法无天的事来！那琪官现是忠顺王爷驾前承奉的人，你是何等草芥，无故引逗他出来，如今祸及于我。」宝玉听了唬了一跳，忙回道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "宝玉也不知是何原故，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-017",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "实在不知此事",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "baoyu",
+  "text": "「实在不知此事。究竟连『琪官』两个字不知为何物，岂更又加『引逗』二字！」说著便哭了。贾政未及开言，只见那长史官冷笑道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“实在不知此事。",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-018",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "公子也不必掩饰",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "changshi",
+  "text": "「公子也不必掩饰。或隐藏在家，或知其下落，早说了出来，我们也少受些辛苦，岂不念公子之德？」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "changshi",
+    "kind": "anger",
+    "duration": 1.6
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“公子也不必掩饰。",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-019",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "恐是讹传",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "baoyu",
+  "text": "宝玉连说不知，「恐是讹传，也未见得。」那长史官冷笑道：「现有据证，何必还赖？必定当著老大人说了出来，公子岂不吃亏？",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "rest",
+    "duration": 1.4
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "宝玉连说不知，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-020",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "既云不知此人",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "changshi",
+  "text": "既云不知此人，那红汗巾子怎么到了公子腰里？」宝玉听了这话，不觉轰去魂魄，目瞪口呆，心下自思：「这话他如何得知！他既连这样机密事都知道了，大约别的瞒他不过，不如打发他去了，免的再说出别的事来。」因说道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "changshi",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "既云不知此人，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-021",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "大人既知他的底细",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "baoyu",
+  "text": "「大人既知他的底细，如何连他置买房舍这样大事倒不晓得了？听得说他如今在东郊离城二十里有个什么紫檀堡，他在那里置了几亩田地几间房舍。想是在那里也未可知。」那长史官听了，笑道：「这样说，一定是在那里。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“大人既知他的底细，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-022",
+  "chapter": "c33-qiguan",
+  "scene": "jiazheng_study",
+  "title": "我且去找一回",
+  "place": "贾政外书房",
+  "focus": "study_center",
+  "speaker": "changshi",
+  "text": "我且去找一回，若有了便罢，若没有，还要来请教。」说著，便忙忙的走了。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "changshi",
+    "kind": "greet",
+    "duration": 1.6
+   },
+   {
+    "type": "hide",
+    "actor": "changshi"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "我且去找一回，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-023",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "贾政此时气的目“Saya\"",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "贾政此时气的目瞪口歪，一面送那长史官，一面回头命宝玉「不许动！回来有话问你！」一直送那官员去了。",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "zheng",
+    "via": [
+     "study_host",
+     "study_entry",
+     "hall_center"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政此时气的目瞪口歪，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-024",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "才回身",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "才回身，忽见贾环带著几个小厮一阵乱跑。贾政喝令小厮「快打，快打！」贾环见了他父亲，唬的骨软筋酥，忙低头站住。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "jia_huan",
+    "at": "hall_step"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "才回身，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-025",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "你跑什么",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "贾政便问：「你跑什么？带著你的那些人都不管你，不知往那里逛去，由你野马一般！」喝令叫跟上学的人来。贾环见他父亲盛怒，便乘机说道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政便问：",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-026",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "方才原不曾跑",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "jia_huan",
+  "text": "「方才原不曾跑，只因从那井边一过，那井里淹死了一个丫头，我看见人头这样大，身子这样粗，泡的实在可怕，所以才赶著跑了过来。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "jia_huan",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“方才原不曾跑，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-027",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "好端端的",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "贾政听了惊疑，问道：「好端端的，谁去跳井？我家从无这样事情，自祖宗以来，皆是宽柔以待下人。——大约我近年于家务疏懒，自然执事人操克夺之权，致使生出这暴殄轻生的祸患。若外人知道，祖宗颜面何在！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政听了惊疑，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-028",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "喝令快叫贾琏",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "喝令快叫贾琏、赖大、来兴。小厮们答应了一声，方欲叫去，贾环忙上前拉住贾政的袍襟，贴膝跪下道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 1.4
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "喝令快叫贾琏、",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-029",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "父亲不用生气",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "jia_huan",
+  "text": "「父亲不用生气。此事除太太房里的人，别人一点也不知道。我听见我母亲说……」说到这里，便回头四顾一看。贾政知意，将眼一看众小厮，小厮们明白，都往两边后面退去。贾环便悄悄说道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "jia_huan",
+    "kind": "rest",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“父亲不用生气。",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-030",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "我母亲告诉我说",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "jia_huan",
+  "text": "「我母亲告诉我说，宝玉哥哥前日在太太屋里，拉著太太的丫头金钏儿强奸不遂，打了一顿。那金钏儿便赌气投井死了。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "jia_huan",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“我母亲告诉我说，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-031",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "快拿宝玉来",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "话未说完，把个贾政气的面如金纸，大喝」快拿宝玉来！」一面说一面便往里边书房里去，喝令「今日再有人劝我，我把这冠带家私一应交与他与宝玉过去！我免不得做个罪人，把这几根烦恼鬓毛剃去，寻个干净去处自了，也免得上辱先人下生逆子之罪。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "话未说完，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-032",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "众门客仆从见贾政这个形景",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "众门客仆从见贾政这个形景，便知又是为宝玉了，一个个都是啖指咬舌，连忙退出。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "众门客仆从见贾政这个形景，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-033",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "拿宝玉",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "那贾政喘吁吁直挺挺坐在椅子上，满面泪痕，一叠声「拿宝玉！拿大棍！拿索子捆上！把各门都关上！有人传信往里头去，立刻打死！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "那贾政喘吁吁直挺挺坐在椅子上，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-034",
+  "chapter": "c33-jiahuan",
+  "scene": "jiazheng_study",
+  "title": "众小厮们只得齐声答应",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "众小厮们只得齐声答应，有几个来找宝玉。",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "jia_huan"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "众小厮们只得齐声答应，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-035",
+  "chapter": "c33-liumu",
+  "scene": "jiazheng_study",
+  "title": "那宝玉听见贾政吩咐他",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "那宝玉听见贾政吩咐他「不许动」，早知多凶少吉，那里承望贾环又添了许多的话。正在厅上干转，怎得个人来往里头去捎信，偏生没个人，连焙茗也不知在那里。",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "zheng"
+   },
+   {
+    "type": "move",
+    "actor": "baoyu",
+    "via": [
+     "study_center",
+     "study_entry",
+     "hall_center"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "那宝玉听见贾政吩咐他“不许动”，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-036",
+  "chapter": "c33-liumu",
+  "scene": "jiazheng_study",
+  "title": "正盼望时",
+  "place": "贾政外书房",
+  "focus": "hall_step",
+  "speaker": "narrator",
+  "text": "正盼望时，只见一个老姆姆出来。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "laomumu",
+    "at": "hall_step"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "正盼望时，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-037",
+  "chapter": "c33-liumu",
+  "scene": "jiazheng_study",
+  "title": "快进去告诉",
+  "place": "贾政外书房",
+  "focus": "hall_step",
+  "speaker": "baoyu",
+  "text": "宝玉如得了珍宝，便赶上来拉他，说道：「快进去告诉：老爷要打我呢！快去，快去！要紧，要紧！」宝玉一则急了，说话不明白，二则老婆子偏生又聋，竟不曾听见是什么话，把「要紧」二字只听作「跳井」二字，便笑道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "宝玉如得了珍宝，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-038",
+  "chapter": "c33-liumu",
+  "scene": "jiazheng_study",
+  "title": "跳井让他跳去",
+  "place": "贾政外书房",
+  "focus": "hall_step",
+  "speaker": "laomumu",
+  "text": "「跳井让他跳去，二爷怕什么？」宝玉见是个聋子，便著急道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "laomumu",
+    "kind": "greet",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“跳井让他跳去，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-039",
+  "chapter": "c33-liumu",
+  "scene": "jiazheng_study",
+  "title": "你出去叫我的小厮来罢",
+  "place": "贾政外书房",
+  "focus": "hall_step",
+  "speaker": "baoyu",
+  "text": "「你出去叫我的小厮来罢。」那婆子道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "baoyu",
+    "kind": "anger",
+    "duration": 1.4
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你出去叫我的小厮来罢。”",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-040",
+  "chapter": "c33-liumu",
+  "scene": "jiazheng_study",
+  "title": "有什么不了的事",
+  "place": "贾政外书房",
+  "focus": "hall_step",
+  "speaker": "laomumu",
+  "text": "「有什么不了的事？老早的完了。太太又赏了衣服，又赏了银子，怎么不了事的！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "laomumu",
+    "kind": "greet",
+    "duration": 1.6
+   },
+   {
+    "type": "hide",
+    "actor": "laomumu"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“有什么不了的事？",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-041",
+  "chapter": "c33-dafu",
+  "scene": "jiazheng_study",
+  "title": "宝玉急的跺脚",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "narrator",
+  "text": "宝玉急的跺脚，正没抓寻处，只见贾政的小厮走来，逼著他出去了。",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "baoyu",
+    "via": [
+     "hall_center",
+     "study_entry"
+    ]
+   },
+   {
+    "type": "show",
+    "actor": "zheng",
+    "at": "study_host"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "宝玉急的跺脚，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-042",
+  "chapter": "c33-dafu",
+  "scene": "jiazheng_study",
+  "title": "堵起嘴来",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "zheng",
+  "text": "贾政一见，眼都红紫了，也不暇问他在外流荡优伶、表赠私物，在家荒疏学业、淫辱母婢等语，只喝令「堵起嘴来，著实打死！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政一见，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-043",
+  "chapter": "c33-dafu",
+  "scene": "jiazheng_study",
+  "title": "小厮们不敢违拗",
+  "place": "贾政外书房",
+  "focus": "bench",
+  "speaker": "narrator",
+  "text": "小厮们不敢违拗，只得将宝玉按在凳上，举起大板打了十来下。",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "baoyu",
+    "via": [
+     "study_entry",
+     "bench"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "小厮们不敢违拗，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-044",
+  "chapter": "c33-dafu",
+  "scene": "jiazheng_study",
+  "title": "贾政犹嫌打轻了",
+  "place": "贾政外书房",
+  "focus": "bench",
+  "speaker": "narrator",
+  "text": "贾政犹嫌打轻了，一脚踢开掌板的，自己夺过来，咬著牙狠命盖了三四十下。众门客见打的不祥了，忙上前夺劝。贾政那里肯听，说道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政犹嫌打轻了，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-045",
+  "chapter": "c33-dafu",
+  "scene": "jiazheng_study",
+  "title": "你们问问他干的勾当可饶不可饶",
+  "place": "贾政外书房",
+  "focus": "bench",
+  "speaker": "zheng",
+  "text": "「你们问问他干的勾当可饶不可饶！素日皆是你们这些人把他酿坏了，到这步田地还来解劝。明日酿到他弑君杀父，你们才不劝不成！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你们问问他干的勾当可饶不可饶！",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-046",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "众人听这话不好听",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "narrator",
+  "text": "众人听这话不好听，知道气急了，忙又退出，只得觅人进去给信。王夫人不敢先回贾母，只得忙穿衣出来，也不顾有人没人，忙忙赶往书房中来，慌的众门客小厮等避之不及。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "wang",
+    "at": "court_gate"
+   },
+   {
+    "type": "move",
+    "actor": "wang",
+    "via": [
+     "court_gate",
+     "court_yard",
+     "hall_step",
+     "study_entry"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "众人听这话不好听，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-047",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "王夫人一进房来",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "narrator",
+  "text": "王夫人一进房来，贾政更如火上浇油一般，那板子越发下去的又狠又快。按宝玉的两个小厮忙松了手走开，宝玉早已动弹不得了。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "王夫人一进房来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-048",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "罢了",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "zheng",
+  "text": "贾政还欲打时，早被王夫人抱住板子。贾政道：「罢了，罢了！今日必定要气死我才罢！」王夫人哭道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政还欲打时，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-049",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "宝玉虽然该打",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "wang",
+  "text": "「宝玉虽然该打，老爷也要自重。况且炎天暑日的，老太太身上也不大好，打死宝玉事小，倘或老太太一时不自在了，岂不事大！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“宝玉虽然该打，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-050",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "倒休提这话",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "zheng",
+  "text": "贾政冷笑道：「倒休提这话。我养了这不肖的孽障，已不孝，教训他一番，又有众人护持，不如趁今日一发勒死了，以绝将来之患！」说著，便要绳索来勒死。王夫人连忙抱住哭道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政冷笑道：",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-051",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "老爷虽然应当管教儿子",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "wang",
+  "text": "「老爷虽然应当管教儿子，也要看夫妻分上。我如今已将五十岁的人，只有这个孽障，必定苦苦的以他为法，我也不敢深劝。今日越发要他死，岂不是有意绝我。既要勒死他，快拿绳子来先勒死我，再勒死他。我们娘儿们不敢含怨，到底在阴司里得个依靠。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“老爷虽然应当管教儿子，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-052",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "说毕",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "narrator",
+  "text": "说毕，爬在宝玉身上大哭起来。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "说毕，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-053",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "贾政听了此话",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "narrator",
+  "text": "贾政听了此话，不觉长叹一声，向椅上坐了，泪如雨下。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政听了此话，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-054",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "苦命的儿吓",
+  "place": "贾政外书房",
+  "focus": "study_entry",
+  "speaker": "wang",
+  "text": "王夫人抱著宝玉，只见他面白气弱，底下穿著一条绿纱小衣皆是血渍，禁不住解下汗巾看，由臀至胫，或青或紫，或整或破，竟无一点好处，不觉失声大哭起来，「苦命的儿吓！」因哭出」苦命儿」来，忽又想起贾珠来，便叫著「贾珠」哭道：「若有你活著，便死一百个我也不管了。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "王夫人抱著宝玉，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-055",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "此时里面的人闻得王夫人出来",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "此时里面的人闻得王夫人出来，那李宫裁王熙凤与迎春姊妹早已出来了。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "feng",
+    "at": "feng_arrive"
+   },
+   {
+    "type": "show",
+    "actor": "yingchun",
+    "at": "yingchun_arrive"
+   },
+   {
+    "type": "show",
+    "actor": "liwan",
+    "at": "liwan_arrive"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "此时里面的人闻得王夫人出来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-056",
+  "chapter": "c33-wangfu-lai",
+  "scene": "jiazheng_study",
+  "title": "王夫人哭著贾珠的名字",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "王夫人哭著贾珠的名字，别人还可，惟有宫裁禁不住也放声哭了。贾政听了，那泪珠更似滚瓜一般滚了下来。正没开交处，",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "liwan",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "王夫人哭著贾珠的名字，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-057",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "老太太来了",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "maid",
+  "text": "忽听丫鬟来说：「老太太来了。」",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "maid",
+    "at": "hall_step"
+   },
+   {
+    "type": "effect",
+    "actor": "maid",
+    "kind": "greet",
+    "duration": 1.2
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "忽听丫鬟来说：",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-058",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "先打死我",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "grandmother",
+  "text": "一句话未了，只听窗外颤巍巍的声气说道：「先打死我，再打死他，岂不干净了！」",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "maid"
+   },
+   {
+    "type": "show",
+    "actor": "grandmother",
+    "at": "grandmother_arrive"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "一句话未了，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-060",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "贾政见他母亲来了",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "贾政见他母亲来了，又急又痛，连忙迎接出来，只见贾母扶著丫头，喘吁吁的走来。贾政上前躬身陪笑道：「大暑热天，母亲有何生气亲自走来？有话只该叫了儿子进去吩咐。」贾母听说，便止住步喘息一回，厉声说道：",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "grandmother",
+    "via": [
+     "grandmother_arrive",
+     "court_yard",
+     "hall_step",
+     "study_entry"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政见他母亲来了，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-061",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "你原来是和我说话",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "grandmother",
+  "text": "「你原来是和我说话！我倒有话吩咐，只是可怜我一生没养个好儿子，却教我和谁说去！」贾政听这话不象，忙跪下含泪说道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "grandmother",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你原来是和我说话！",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-062",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "为儿的教训儿子",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "「为儿的教训儿子，也为的是光宗耀祖。母亲这话，我做儿的如何禁得起？」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“为儿的教训儿子，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-063",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "我说一句话",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "grandmother",
+  "text": "贾母听说，便啐了一口，说道：「我说一句话，你就禁不起，你那样下死手的板子，难道宝玉就禁得起了？你说教训儿子是光宗耀祖，当初你父亲怎么教训你来！」说著，不觉就滚下泪来。贾政又陪笑道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "grandmother",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾母听说，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-064",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "母亲也不必伤感",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "「母亲也不必伤感，皆是作儿的一时性起，从此以后再不打他了。」贾母便冷笑道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 1.4
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“母亲也不必伤感，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-065",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "你也不必和我使性子赌气的",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "grandmother",
+  "text": "「你也不必和我使性子赌气的。你的儿子，我也不该管你打不打。我猜著你也厌烦我们娘儿们。不如我们赶早儿离了你，大家干净！」说著便令人去看轿马，",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "grandmother",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你也不必和我使性子赌气的。",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-066",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "我和你太太宝玉立刻回南京去",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "grandmother",
+  "text": "「我和你太太宝玉立刻回南京去！」家下人只得干答应著。贾母又叫王夫人道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "grandmother",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“我和你太太宝玉立刻回南京去！”",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-067",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "你也不必哭了",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "wang",
+  "text": "「你也不必哭了。如今宝玉年纪小，你疼他，他将来长大成人，为官作宰的，也未必想著你是他母亲了。你如今倒不要疼他，只怕将来还少生一口气呢。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你也不必哭了。",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-068",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "母亲如此说",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "zheng",
+  "text": "贾政听说，忙叩头哭道：「母亲如此说，贾政无立足之地。」贾母冷笑道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政听说，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-069",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "你分明使我无立足之地",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "grandmother",
+  "text": "「你分明使我无立足之地，你反说起你来！只是我们回去了，你心里干净，看有谁来许你打。」一面说，一面只令快打点行李车轿回去。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "grandmother",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你分明使我无立足之地，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-070",
+  "chapter": "c33-jiamu-lai",
+  "scene": "jiazheng_study",
+  "title": "贾政苦苦叩求认罪",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "贾政苦苦叩求认罪。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政苦苦叩求认罪。",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-071",
+  "chapter": "c33-tai-deng",
+  "scene": "jiazheng_study",
+  "title": "贾母一面说话",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "贾母一面说话，一面又记挂宝玉，忙进来看时，只见今日这顿打不比往日，又是心疼，又是生气，也抱著哭个不了。",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "grandmother",
+    "via": [
+     "study_entry",
+     "study_center"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾母一面说话，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-072",
+  "chapter": "c33-tai-deng",
+  "scene": "jiazheng_study",
+  "title": "王夫人与凤姐等解劝了一会",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "narrator",
+  "text": "王夫人与凤姐等解劝了一会，方渐渐的止住。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "王夫人与凤姐等解劝了一会，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-073",
+  "chapter": "c33-tai-deng",
+  "scene": "jiazheng_study",
+  "title": "糊涂东西",
+  "place": "贾政外书房",
+  "focus": "hall_center",
+  "speaker": "feng",
+  "text": "早有丫鬟媳妇等上来，要搀宝玉，凤姐便骂道：「糊涂东西，也不睁开眼瞧瞧！打的这么个样儿，还要搀著走！还不快进去把那藤屉子春凳抬出来呢。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "feng",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "早有丫鬟媳妇等上来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-074",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "众人听说连忙进去",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "narrator",
+  "text": "众人听说连忙进去，果然抬出春凳来，将宝玉抬放凳上，随著贾母王夫人等进去，送至贾母房中。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "messenger",
+    "at": "back_door"
+   },
+   {
+    "type": "show",
+    "actor": "grandmother",
+    "at": "grandmother_place"
+   },
+   {
+    "type": "show",
+    "actor": "wang",
+    "at": "wang_place"
+   },
+   {
+    "type": "show",
+    "actor": "baoyu",
+    "at": "liwan_place"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "众人听说连忙进去，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-075",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "彼时贾政见贾母气未全消",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "narrator",
+  "text": "彼时贾政见贾母气未全消，不敢自便，也跟了进去。看看宝玉，果然打重了。再看看王夫人，「儿」一声，「肉」一声，",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "zheng",
+    "at": "back_door"
+   },
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "彼时贾政见贾母气未全消，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-076",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "你替珠儿早死了",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "wang",
+  "text": "「你替珠儿早死了，留著珠儿，免你父亲生气，我也不白操这半世的心了。这会子你倘或有个好歹，丢下我，叫我靠那一个！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“你替珠儿早死了，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-077",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "数落一场",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "narrator",
+  "text": "数落一场，又哭「不争气的儿」。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "wang",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "数落一场，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-078",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "贾政听了",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "narrator",
+  "text": "贾政听了，也就灰心，自悔不该下毒手打到如此地步。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "zheng",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政听了，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-079",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "你不出去",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "grandmother",
+  "text": "先劝贾母，贾母含泪说道：「你不出去，还在这里做什么！难道于心不足，还要眼看著他死了才去不成！」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "grandmother",
+    "kind": "anger",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "先劝贾母，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-080",
+  "chapter": "c33-jiamu-fang",
+  "scene": "dinner",
+  "title": "贾政听说",
+  "place": "贾母院",
+  "focus": "grandmother_place",
+  "speaker": "narrator",
+  "text": "贾政听说，方退了出来。",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "zheng"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "贾政听说，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-081",
+  "chapter": "c33-xiiren",
+  "scene": "dinner",
+  "title": "此时薛姨妈同宝钗",
+  "place": "贾母院",
+  "focus": "grandmother_greet",
+  "speaker": "narrator",
+  "text": "此时薛姨妈同宝钗、香菱、袭人、史湘云也都在这里。",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "xueyima",
+    "at": "grandmother_greet"
+   },
+   {
+    "type": "show",
+    "actor": "baochai",
+    "at": "baoyu_greet"
+   },
+   {
+    "type": "show",
+    "actor": "xiangling",
+    "at": "daiyu_place"
+   },
+   {
+    "type": "show",
+    "actor": "xiren",
+    "at": "tea_place"
+   },
+   {
+    "type": "show",
+    "actor": "shi_xiangyun",
+    "at": "yingchun_place"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "此时薛姨妈同宝钗、",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-082",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "袭人满心委屈",
+  "place": "怡红院",
+  "focus": "gate_step",
+  "speaker": "narrator",
+  "text": "袭人满心委屈，只不好十分使出来，见众人围著，灌水的灌水，打扇的打扇，自己插不下手去，便越性走出来到二门前，令小厮们找了焙茗来细问：",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "xiren",
+    "at": "gate_step"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "袭人满心委屈，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-083",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "方才好端端的",
+  "place": "怡红院",
+  "focus": "gate",
+  "speaker": "xiren",
+  "text": "「方才好端端的，为什么打起来？你也不早来透个信儿！」焙茗急的说：",
+  "actions": [
+   {
+    "type": "show",
+    "actor": "ming_yan",
+    "at": "gate"
+   },
+   {
+    "type": "effect",
+    "actor": "xiren",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“方才好端端的，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-084",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "偏生我没在跟前",
+  "place": "怡红院",
+  "focus": "gate",
+  "speaker": "ming_yan",
+  "text": "「偏生我没在跟前，打到半中间我才听见了。忙打听原故，却是为琪官金钏姐姐的事。」袭人道：",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "ming_yan",
+    "kind": "rest",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“偏生我没在跟前，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-085",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "老爷怎么得知道的",
+  "place": "怡红院",
+  "focus": "gate",
+  "speaker": "xiren",
+  "text": "「老爷怎么得知道的？」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "xiren",
+    "kind": "greet",
+    "duration": 1.4
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "“老爷怎么得知道的？”",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-086",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "那琪官的事",
+  "place": "怡红院",
+  "focus": "gate",
+  "speaker": "ming_yan",
+  "text": "焙茗道：「那琪官的事，多半是薛大爷素日吃醋，没法儿出气，不知在外头唆挑了谁来，在老爷跟前下的火。那金钏儿的事是三爷说的，我也是听见老爷的人说的。」",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "ming_yan",
+    "kind": "anger",
+    "duration": 1.8
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "焙茗道：",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-087",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "袭人听了这两件事都对景",
+  "place": "怡红院",
+  "focus": "gate",
+  "speaker": "narrator",
+  "text": "袭人听了这两件事都对景，心中也就信了八九分。",
+  "actions": [
+   {
+    "type": "hide",
+    "actor": "ming_yan"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "袭人听了这两件事都对景，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-088",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "然后回来",
+  "place": "怡红院",
+  "focus": "curtain",
+  "speaker": "narrator",
+  "text": "然后回来，只见众人都替宝玉疗治。调停完备，贾母令「好生抬到他房内去」。",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "xiren",
+    "via": [
+     "gate_step",
+     "outer_room"
+    ]
+   },
+   {
+    "type": "show",
+    "actor": "baoyu",
+    "at": "kang"
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "然后回来，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-089",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "众人答应",
+  "place": "怡红院",
+  "focus": "curtain",
+  "speaker": "narrator",
+  "text": "众人答应，七手八脚，忙把宝玉送入怡红院内自己床上卧好。",
+  "actions": [
+   {
+    "type": "move",
+    "actor": "baoyu",
+    "via": [
+     "kang",
+     "xiren_kang"
+    ]
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "众人答应，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ },
+ {
+  "id": "C33-090",
+  "chapter": "c33-xiiren-men",
+  "scene": "yihong",
+  "title": "又乱了半日",
+  "place": "怡红院",
+  "focus": "curtain",
+  "speaker": "narrator",
+  "text": "又乱了半日，众人渐渐散去，袭人方进前来经心服侍，问他端的。且听下回分解。",
+  "actions": [
+   {
+    "type": "effect",
+    "actor": "xiren",
+    "kind": "rest",
+    "duration": 2.0
+   }
+  ],
+  "source": {
+   "chapter": 33,
+   "paragraphLead": "又乱了半日，",
+   "textKind": "verbatim",
+   "layer": "present"
+  }
+ }
+]

@@ -4493,6 +4493,206 @@
     "split": 392,
     "factor": 0.64
    }
+  },
+  {
+   "id": "changshi-portrait",
+   "seed": 10233110,
+   "height": 600,
+   "anchor": [
+    329,
+    1125
+   ],
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1152
+    ],
+    [
+     760,
+     0,
+     768,
+     1152
+    ]
+   ]
+  },
+  {
+   "id": "changshi-chibi",
+   "seed": 10233111,
+   "height": 116,
+   "anchor": [
+    470,
+    957
+   ],
+   "bodyCompress": {
+    "split": 402,
+    "factor": 0.64
+   },
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1024
+    ],
+    [
+     760,
+     0,
+     768,
+     1024
+    ]
+   ]
+  },
+  {
+   "id": "laomumu-portrait",
+   "seed": 10233120,
+   "height": 600,
+   "anchor": [
+    356,
+    1129
+   ],
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1152
+    ],
+    [
+     760,
+     0,
+     768,
+     1152
+    ]
+   ]
+  },
+  {
+   "id": "laomumu-chibi",
+   "seed": 10233121,
+   "height": 116,
+   "anchor": [
+    418,
+    954
+   ],
+   "bodyCompress": {
+    "split": 401,
+    "factor": 0.64
+   },
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1024
+    ],
+    [
+     760,
+     0,
+     768,
+     1024
+    ]
+   ]
+  },
+  {
+   "id": "laida-portrait",
+   "seed": 10233130,
+   "height": 600,
+   "anchor": [
+    434,
+    1136
+   ],
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1152
+    ],
+    [
+     760,
+     0,
+     768,
+     1152
+    ]
+   ]
+  },
+  {
+   "id": "laida-chibi",
+   "seed": 10233131,
+   "height": 116,
+   "anchor": [
+    295,
+    945
+   ],
+   "bodyCompress": {
+    "split": 397,
+    "factor": 0.64
+   },
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1024
+    ],
+    [
+     760,
+     0,
+     768,
+     1024
+    ]
+   ]
+  },
+  {
+   "id": "lai_xing-portrait",
+   "seed": 10233140,
+   "height": 600,
+   "anchor": [
+    337,
+    1107
+   ],
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1152
+    ],
+    [
+     760,
+     0,
+     768,
+     1152
+    ]
+   ]
+  },
+  {
+   "id": "lai_xing-chibi",
+   "seed": 10233141,
+   "height": 116,
+   "anchor": [
+    469,
+    970
+   ],
+   "bodyCompress": {
+    "split": 407,
+    "factor": 0.64
+   },
+   "clearRectangles": [
+    [
+     0,
+     0,
+     8,
+     1024
+    ],
+    [
+     760,
+     0,
+     768,
+     1024
+    ]
+   ]
   }
  ],
  "placements": [

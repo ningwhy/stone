@@ -1,0 +1,1673 @@
+{
+ "schemaVersion": 1,
+ "template": false,
+ "chapter": 32,
+ "source": {
+  "edition": "维基文库《紅樓夢》第 032 回（繁体原文页）",
+  "url": "https://zh.wikisource.org/w/index.php?title=紅樓夢/第032回&action=raw",
+  "retrievedAt": "2026-12-11",
+  "localText": "docs/chapter32-source.txt",
+  "processing": "MediaWiki action=raw 取回 wikitext，去模板与导航行，OpenCC 转简体；按维基段落拆行，正文未作增删（含 `-{云}-` 显示标记原样保留）。"
+ },
+ "paragraphCount": 11,
+ "nodeCount": 89,
+ "sectionCount": 12,
+ "mapCount": 4,
+ "evidence": [
+  {
+   "id": "C33-001",
+   "classification": "explicit",
+   "paragraphLead": "却说王夫人唤他母亲上来，",
+   "excerpt": "却说王夫人唤他母亲上来，拿几件簪环当面赏与，又吩咐请几众僧人念经超度。他母亲磕头谢了出去。",
+   "claim": "却说王夫人唤他母亲上来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-001"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-002",
+   "classification": "explicit",
+   "paragraphLead": "原来宝玉会过雨村回来听见了，",
+   "excerpt": "原来宝玉会过雨村回来听见了，便知金钏儿含羞赌气自尽，心中早又五内摧伤，进来被王夫人数落教训，也无可回说。",
+   "claim": "原来宝玉会过雨村回来听见了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-002"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-003",
+   "classification": "explicit",
+   "paragraphLead": "见宝钗进来，",
+   "excerpt": "见宝钗进来，方得便出来，茫然不知何往，背著手，低头一面感叹，一面慢慢的走著，信步来至厅上。",
+   "claim": "见宝钗进来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-003"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-004",
+   "classification": "explicit",
+   "paragraphLead": "刚转过屏门，",
+   "excerpt": "刚转过屏门，不想对面来了一人正往里走，可巧儿撞了个满怀。",
+   "claim": "刚转过屏门",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-004"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-005",
+   "classification": "explicit",
+   "paragraphLead": "只听那人喝了一声“站住！”",
+   "excerpt": "只听那人喝了一声「站住！」宝玉唬了一跳，抬头一看，不是别人，却是他父亲，不觉的倒抽了一口气，只得垂手一旁站了。",
+   "claim": "只听那人喝了一声",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-005"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-006",
+   "classification": "explicit",
+   "paragraphLead": "贾政道：",
+   "excerpt": "贾政道：「好端端的，你垂头丧气嗐些什么？方才雨村来了要见你，叫你那半天你才出来，既出来了，全无一点慷慨挥洒谈吐，仍是葳葳蕤蕤。我看你脸上一团思欲愁闷气色，这会子又咳声叹气。你那些还不足，还不自在？无故这样，却是为何？」",
+   "claim": "好端端的",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-006"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-007",
+   "classification": "explicit",
+   "paragraphLead": "宝玉素日虽是口角伶俐，",
+   "excerpt": "宝玉素日虽是口角伶俐，只是此时一心总为金钏儿感伤，恨不得此时也身亡命殒，跟了金钏儿去。如今见了他父亲说这些话，究竟不曾听见，只是怔呵呵的站著。",
+   "claim": "宝玉素日虽是口角伶俐",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-007"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-008",
+   "classification": "explicit",
+   "paragraphLead": "贾政见他惶悚，",
+   "excerpt": "贾政见他惶悚，应对不似往日，原本无气的，这一来倒生了三分气。方欲说话，忽有回事人来回：",
+   "claim": "贾政见他惶悚",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-008"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-009",
+   "classification": "explicit",
+   "paragraphLead": "“忠顺亲王府里有人来，",
+   "excerpt": "「忠顺亲王府里有人来，要见老爷。」贾政听了，心下疑惑，暗暗思忖道：「素日并不和忠顺府来往，为什么今日打发人来？」",
+   "claim": "忠顺亲王府里有人来",
+   "narrativeLayer": "present",
+   "speaker": "messenger",
+   "appliesTo": [
+    "C33-009"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-010",
+   "classification": "explicit",
+   "paragraphLead": "一面想一面令“快请”，",
+   "excerpt": "一面想一面令「快请」，急走出来看时，却是忠顺府长史官，忙接进厅上坐了献茶。",
+   "claim": "一面想一面令",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-010"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-011",
+   "classification": "explicit",
+   "paragraphLead": "未及叙谈，",
+   "excerpt": "未及叙谈，那长史官先就说道：「下官此来，并非擅造潭府，皆因奉王命而来，有一件事相求。看王爷面上，敢烦老大人作主，不但王爷知情，且连下官辈亦感谢不尽。」贾政听了这话，抓不住头脑，忙陪笑起身问道：",
+   "claim": "下官此来",
+   "narrativeLayer": "present",
+   "speaker": "changshi",
+   "appliesTo": [
+    "C33-011"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-012",
+   "classification": "explicit",
+   "paragraphLead": "“大人既奉王命而来，",
+   "excerpt": "「大人既奉王命而来，不知有何见谕，望大人宣明，学生好遵谕承办。」",
+   "claim": "大人既奉王命而来",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-012"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-013",
+   "classification": "explicit",
+   "paragraphLead": "那长史官便冷笑道：",
+   "excerpt": "那长史官便冷笑道：「也不必承办，只用大人一句话就完了。我们府里有一个做小旦的琪官，一向好好在府里，如今竟三五日不见回去，各处去找，又摸不著他的道路，因此各处访察。这一城内，十停人倒有八停人都说，他近日和衔玉的那位令郎相与甚厚。下官辈等听了，…",
+   "claim": "也不必承办",
+   "narrativeLayer": "present",
+   "speaker": "changshi",
+   "appliesTo": [
+    "C33-013"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-014",
+   "classification": "explicit",
+   "paragraphLead": "故此求老大人转谕令郎，",
+   "excerpt": "故此求老大人转谕令郎，请将琪官放回，一则可慰王爷谆谆奉恳，二则下官辈也可免操劳求觅之苦。」说毕，忙打一躬。",
+   "claim": "故此求老大人转谕令郎",
+   "narrativeLayer": "present",
+   "speaker": "changshi",
+   "appliesTo": [
+    "C33-014"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-015",
+   "classification": "explicit",
+   "paragraphLead": "贾政听了这话，",
+   "excerpt": "贾政听了这话，又惊又气，即命唤宝玉来。",
+   "claim": "贾政听了这话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-015"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-016",
+   "classification": "explicit",
+   "paragraphLead": "宝玉也不知是何原故，",
+   "excerpt": "宝玉也不知是何原故，忙赶来时，贾政便问：「该死的奴才！你在家不读书也罢了，怎么又做出这些无法无天的事来！那琪官现是忠顺王爷驾前承奉的人，你是何等草芥，无故引逗他出来，如今祸及于我。」宝玉听了唬了一跳，忙回道：",
+   "claim": "该死的奴才",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-016"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-017",
+   "classification": "explicit",
+   "paragraphLead": "“实在不知此事。",
+   "excerpt": "「实在不知此事。究竟连『琪官』两个字不知为何物，岂更又加『引逗』二字！」说著便哭了。贾政未及开言，只见那长史官冷笑道：",
+   "claim": "实在不知此事",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C33-017"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-018",
+   "classification": "explicit",
+   "paragraphLead": "“公子也不必掩饰。",
+   "excerpt": "「公子也不必掩饰。或隐藏在家，或知其下落，早说了出来，我们也少受些辛苦，岂不念公子之德？」",
+   "claim": "公子也不必掩饰",
+   "narrativeLayer": "present",
+   "speaker": "changshi",
+   "appliesTo": [
+    "C33-018"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-019",
+   "classification": "explicit",
+   "paragraphLead": "宝玉连说不知，",
+   "excerpt": "宝玉连说不知，「恐是讹传，也未见得。」那长史官冷笑道：「现有据证，何必还赖？必定当著老大人说了出来，公子岂不吃亏？",
+   "claim": "恐是讹传",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C33-019"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-020",
+   "classification": "explicit",
+   "paragraphLead": "既云不知此人，",
+   "excerpt": "既云不知此人，那红汗巾子怎么到了公子腰里？」宝玉听了这话，不觉轰去魂魄，目瞪口呆，心下自思：「这话他如何得知！他既连这样机密事都知道了，大约别的瞒他不过，不如打发他去了，免的再说出别的事来。」因说道：",
+   "claim": "既云不知此人",
+   "narrativeLayer": "present",
+   "speaker": "changshi",
+   "appliesTo": [
+    "C33-020"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-021",
+   "classification": "explicit",
+   "paragraphLead": "“大人既知他的底细，",
+   "excerpt": "「大人既知他的底细，如何连他置买房舍这样大事倒不晓得了？听得说他如今在东郊离城二十里有个什么紫檀堡，他在那里置了几亩田地几间房舍。想是在那里也未可知。」那长史官听了，笑道：「这样说，一定是在那里。",
+   "claim": "大人既知他的底细",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C33-021"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-022",
+   "classification": "explicit",
+   "paragraphLead": "我且去找一回，",
+   "excerpt": "我且去找一回，若有了便罢，若没有，还要来请教。」说著，便忙忙的走了。",
+   "claim": "我且去找一回",
+   "narrativeLayer": "present",
+   "speaker": "changshi",
+   "appliesTo": [
+    "C33-022"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-023",
+   "classification": "explicit",
+   "paragraphLead": "贾政此时气的目瞪口歪，",
+   "excerpt": "贾政此时气的目瞪口歪，一面送那长史官，一面回头命宝玉「不许动！回来有话问你！」一直送那官员去了。",
+   "claim": "贾政此时气的目“Saya\"",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-023"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-024",
+   "classification": "explicit",
+   "paragraphLead": "才回身，",
+   "excerpt": "才回身，忽见贾环带著几个小厮一阵乱跑。贾政喝令小厮「快打，快打！」贾环见了他父亲，唬的骨软筋酥，忙低头站住。",
+   "claim": "才回身",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-024"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-025",
+   "classification": "explicit",
+   "paragraphLead": "贾政便问：",
+   "excerpt": "贾政便问：「你跑什么？带著你的那些人都不管你，不知往那里逛去，由你野马一般！」喝令叫跟上学的人来。贾环见他父亲盛怒，便乘机说道：",
+   "claim": "你跑什么",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-025"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-026",
+   "classification": "explicit",
+   "paragraphLead": "“方才原不曾跑，",
+   "excerpt": "「方才原不曾跑，只因从那井边一过，那井里淹死了一个丫头，我看见人头这样大，身子这样粗，泡的实在可怕，所以才赶著跑了过来。」",
+   "claim": "方才原不曾跑",
+   "narrativeLayer": "present",
+   "speaker": "jia_huan",
+   "appliesTo": [
+    "C33-026"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-027",
+   "classification": "explicit",
+   "paragraphLead": "贾政听了惊疑，",
+   "excerpt": "贾政听了惊疑，问道：「好端端的，谁去跳井？我家从无这样事情，自祖宗以来，皆是宽柔以待下人。——大约我近年于家务疏懒，自然执事人操克夺之权，致使生出这暴殄轻生的祸患。若外人知道，祖宗颜面何在！」",
+   "claim": "好端端的",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-027"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-028",
+   "classification": "explicit",
+   "paragraphLead": "喝令快叫贾琏、",
+   "excerpt": "喝令快叫贾琏、赖大、来兴。小厮们答应了一声，方欲叫去，贾环忙上前拉住贾政的袍襟，贴膝跪下道：",
+   "claim": "喝令快叫贾琏",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-028"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-029",
+   "classification": "explicit",
+   "paragraphLead": "“父亲不用生气。",
+   "excerpt": "「父亲不用生气。此事除太太房里的人，别人一点也不知道。我听见我母亲说……」说到这里，便回头四顾一看。贾政知意，将眼一看众小厮，小厮们明白，都往两边后面退去。贾环便悄悄说道：",
+   "claim": "父亲不用生气",
+   "narrativeLayer": "present",
+   "speaker": "jia_huan",
+   "appliesTo": [
+    "C33-029"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-030",
+   "classification": "explicit",
+   "paragraphLead": "“我母亲告诉我说，",
+   "excerpt": "「我母亲告诉我说，宝玉哥哥前日在太太屋里，拉著太太的丫头金钏儿强奸不遂，打了一顿。那金钏儿便赌气投井死了。」",
+   "claim": "我母亲告诉我说",
+   "narrativeLayer": "present",
+   "speaker": "jia_huan",
+   "appliesTo": [
+    "C33-030"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-031",
+   "classification": "explicit",
+   "paragraphLead": "话未说完，",
+   "excerpt": "话未说完，把个贾政气的面如金纸，大喝」快拿宝玉来！」一面说一面便往里边书房里去，喝令「今日再有人劝我，我把这冠带家私一应交与他与宝玉过去！我免不得做个罪人，把这几根烦恼鬓毛剃去，寻个干净去处自了，也免得上辱先人下生逆子之罪。」",
+   "claim": "快拿宝玉来",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-031"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-032",
+   "classification": "explicit",
+   "paragraphLead": "众门客仆从见贾政这个形景，",
+   "excerpt": "众门客仆从见贾政这个形景，便知又是为宝玉了，一个个都是啖指咬舌，连忙退出。",
+   "claim": "众门客仆从见贾政这个形景",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-032"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-033",
+   "classification": "explicit",
+   "paragraphLead": "那贾政喘吁吁直挺挺坐在椅子上，",
+   "excerpt": "那贾政喘吁吁直挺挺坐在椅子上，满面泪痕，一叠声「拿宝玉！拿大棍！拿索子捆上！把各门都关上！有人传信往里头去，立刻打死！」",
+   "claim": "拿宝玉",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-033"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-034",
+   "classification": "explicit",
+   "paragraphLead": "众小厮们只得齐声答应，",
+   "excerpt": "众小厮们只得齐声答应，有几个来找宝玉。",
+   "claim": "众小厮们只得齐声答应",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-034"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-035",
+   "classification": "explicit",
+   "paragraphLead": "那宝玉听见贾政吩咐他“不许动”，",
+   "excerpt": "那宝玉听见贾政吩咐他「不许动」，早知多凶少吉，那里承望贾环又添了许多的话。正在厅上干转，怎得个人来往里头去捎信，偏生没个人，连焙茗也不知在那里。",
+   "claim": "那宝玉听见贾政吩咐他",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-035"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-036",
+   "classification": "explicit",
+   "paragraphLead": "正盼望时，",
+   "excerpt": "正盼望时，只见一个老姆姆出来。",
+   "claim": "正盼望时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-036"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-037",
+   "classification": "explicit",
+   "paragraphLead": "宝玉如得了珍宝，",
+   "excerpt": "宝玉如得了珍宝，便赶上来拉他，说道：「快进去告诉：老爷要打我呢！快去，快去！要紧，要紧！」宝玉一则急了，说话不明白，二则老婆子偏生又聋，竟不曾听见是什么话，把「要紧」二字只听作「跳井」二字，便笑道：",
+   "claim": "快进去告诉",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C33-037"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-038",
+   "classification": "explicit",
+   "paragraphLead": "“跳井让他跳去，",
+   "excerpt": "「跳井让他跳去，二爷怕什么？」宝玉见是个聋子，便著急道：",
+   "claim": "跳井让他跳去",
+   "narrativeLayer": "present",
+   "speaker": "laomumu",
+   "appliesTo": [
+    "C33-038"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-039",
+   "classification": "explicit",
+   "paragraphLead": "“你出去叫我的小厮来罢。”",
+   "excerpt": "「你出去叫我的小厮来罢。」那婆子道：",
+   "claim": "你出去叫我的小厮来罢",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C33-039"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-040",
+   "classification": "explicit",
+   "paragraphLead": "“有什么不了的事？",
+   "excerpt": "「有什么不了的事？老早的完了。太太又赏了衣服，又赏了银子，怎么不了事的！」",
+   "claim": "有什么不了的事",
+   "narrativeLayer": "present",
+   "speaker": "laomumu",
+   "appliesTo": [
+    "C33-040"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-041",
+   "classification": "explicit",
+   "paragraphLead": "宝玉急的跺脚，",
+   "excerpt": "宝玉急的跺脚，正没抓寻处，只见贾政的小厮走来，逼著他出去了。",
+   "claim": "宝玉急的跺脚",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-041"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-042",
+   "classification": "explicit",
+   "paragraphLead": "贾政一见，",
+   "excerpt": "贾政一见，眼都红紫了，也不暇问他在外流荡优伶、表赠私物，在家荒疏学业、淫辱母婢等语，只喝令「堵起嘴来，著实打死！」",
+   "claim": "堵起嘴来",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-042"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-043",
+   "classification": "explicit",
+   "paragraphLead": "小厮们不敢违拗，",
+   "excerpt": "小厮们不敢违拗，只得将宝玉按在凳上，举起大板打了十来下。",
+   "claim": "小厮们不敢违拗",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-043"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-044",
+   "classification": "explicit",
+   "paragraphLead": "贾政犹嫌打轻了，",
+   "excerpt": "贾政犹嫌打轻了，一脚踢开掌板的，自己夺过来，咬著牙狠命盖了三四十下。众门客见打的不祥了，忙上前夺劝。贾政那里肯听，说道：",
+   "claim": "贾政犹嫌打轻了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-044"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-045",
+   "classification": "explicit",
+   "paragraphLead": "“你们问问他干的勾当可饶不可饶！",
+   "excerpt": "「你们问问他干的勾当可饶不可饶！素日皆是你们这些人把他酿坏了，到这步田地还来解劝。明日酿到他弑君杀父，你们才不劝不成！」",
+   "claim": "你们问问他干的勾当可饶不可饶",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-045"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-046",
+   "classification": "explicit",
+   "paragraphLead": "众人听这话不好听，",
+   "excerpt": "众人听这话不好听，知道气急了，忙又退出，只得觅人进去给信。王夫人不敢先回贾母，只得忙穿衣出来，也不顾有人没人，忙忙赶往书房中来，慌的众门客小厮等避之不及。",
+   "claim": "众人听这话不好听",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-046"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-047",
+   "classification": "explicit",
+   "paragraphLead": "王夫人一进房来，",
+   "excerpt": "王夫人一进房来，贾政更如火上浇油一般，那板子越发下去的又狠又快。按宝玉的两个小厮忙松了手走开，宝玉早已动弹不得了。",
+   "claim": "王夫人一进房来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-047"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-048",
+   "classification": "explicit",
+   "paragraphLead": "贾政还欲打时，",
+   "excerpt": "贾政还欲打时，早被王夫人抱住板子。贾政道：「罢了，罢了！今日必定要气死我才罢！」王夫人哭道：",
+   "claim": "罢了",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-048"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-049",
+   "classification": "explicit",
+   "paragraphLead": "“宝玉虽然该打，",
+   "excerpt": "「宝玉虽然该打，老爷也要自重。况且炎天暑日的，老太太身上也不大好，打死宝玉事小，倘或老太太一时不自在了，岂不事大！」",
+   "claim": "宝玉虽然该打",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C33-049"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-050",
+   "classification": "explicit",
+   "paragraphLead": "贾政冷笑道：",
+   "excerpt": "贾政冷笑道：「倒休提这话。我养了这不肖的孽障，已不孝，教训他一番，又有众人护持，不如趁今日一发勒死了，以绝将来之患！」说著，便要绳索来勒死。王夫人连忙抱住哭道：",
+   "claim": "倒休提这话",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-050"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-051",
+   "classification": "explicit",
+   "paragraphLead": "“老爷虽然应当管教儿子，",
+   "excerpt": "「老爷虽然应当管教儿子，也要看夫妻分上。我如今已将五十岁的人，只有这个孽障，必定苦苦的以他为法，我也不敢深劝。今日越发要他死，岂不是有意绝我。既要勒死他，快拿绳子来先勒死我，再勒死他。我们娘儿们不敢含怨，到底在阴司里得个依靠。」",
+   "claim": "老爷虽然应当管教儿子",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C33-051"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-052",
+   "classification": "explicit",
+   "paragraphLead": "说毕，",
+   "excerpt": "说毕，爬在宝玉身上大哭起来。",
+   "claim": "说毕",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-052"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-053",
+   "classification": "explicit",
+   "paragraphLead": "贾政听了此话，",
+   "excerpt": "贾政听了此话，不觉长叹一声，向椅上坐了，泪如雨下。",
+   "claim": "贾政听了此话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-053"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-054",
+   "classification": "explicit",
+   "paragraphLead": "王夫人抱著宝玉，",
+   "excerpt": "王夫人抱著宝玉，只见他面白气弱，底下穿著一条绿纱小衣皆是血渍，禁不住解下汗巾看，由臀至胫，或青或紫，或整或破，竟无一点好处，不觉失声大哭起来，「苦命的儿吓！」因哭出」苦命儿」来，忽又想起贾珠来，便叫著「贾珠」哭道：「若有你活著，便死一百个我…",
+   "claim": "苦命的儿吓",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C33-054"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-055",
+   "classification": "explicit",
+   "paragraphLead": "此时里面的人闻得王夫人出来，",
+   "excerpt": "此时里面的人闻得王夫人出来，那李宫裁王熙凤与迎春姊妹早已出来了。",
+   "claim": "此时里面的人闻得王夫人出来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-055"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-056",
+   "classification": "explicit",
+   "paragraphLead": "王夫人哭著贾珠的名字，",
+   "excerpt": "王夫人哭著贾珠的名字，别人还可，惟有宫裁禁不住也放声哭了。贾政听了，那泪珠更似滚瓜一般滚了下来。正没开交处，",
+   "claim": "王夫人哭著贾珠的名字",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-056"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-057",
+   "classification": "explicit",
+   "paragraphLead": "忽听丫鬟来说：",
+   "excerpt": "忽听丫鬟来说：「老太太来了。」",
+   "claim": "老太太来了",
+   "narrativeLayer": "present",
+   "speaker": "maid",
+   "appliesTo": [
+    "C33-057"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-058",
+   "classification": "explicit",
+   "paragraphLead": "一句话未了，",
+   "excerpt": "一句话未了，只听窗外颤巍巍的声气说道：「先打死我，再打死他，岂不干净了！」",
+   "claim": "先打死我",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-058"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-060",
+   "classification": "explicit",
+   "paragraphLead": "贾政见他母亲来了，",
+   "excerpt": "贾政见他母亲来了，又急又痛，连忙迎接出来，只见贾母扶著丫头，喘吁吁的走来。贾政上前躬身陪笑道：「大暑热天，母亲有何生气亲自走来？有话只该叫了儿子进去吩咐。」贾母听说，便止住步喘息一回，厉声说道：",
+   "claim": "贾政见他母亲来了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-060"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-061",
+   "classification": "explicit",
+   "paragraphLead": "“你原来是和我说话！",
+   "excerpt": "「你原来是和我说话！我倒有话吩咐，只是可怜我一生没养个好儿子，却教我和谁说去！」贾政听这话不象，忙跪下含泪说道：",
+   "claim": "你原来是和我说话",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-061"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-062",
+   "classification": "explicit",
+   "paragraphLead": "“为儿的教训儿子，",
+   "excerpt": "「为儿的教训儿子，也为的是光宗耀祖。母亲这话，我做儿的如何禁得起？」",
+   "claim": "为儿的教训儿子",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-062"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-063",
+   "classification": "explicit",
+   "paragraphLead": "贾母听说，",
+   "excerpt": "贾母听说，便啐了一口，说道：「我说一句话，你就禁不起，你那样下死手的板子，难道宝玉就禁得起了？你说教训儿子是光宗耀祖，当初你父亲怎么教训你来！」说著，不觉就滚下泪来。贾政又陪笑道：",
+   "claim": "我说一句话",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-063"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-064",
+   "classification": "explicit",
+   "paragraphLead": "“母亲也不必伤感，",
+   "excerpt": "「母亲也不必伤感，皆是作儿的一时性起，从此以后再不打他了。」贾母便冷笑道：",
+   "claim": "母亲也不必伤感",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-064"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-065",
+   "classification": "explicit",
+   "paragraphLead": "“你也不必和我使性子赌气的。",
+   "excerpt": "「你也不必和我使性子赌气的。你的儿子，我也不该管你打不打。我猜著你也厌烦我们娘儿们。不如我们赶早儿离了你，大家干净！」说著便令人去看轿马，",
+   "claim": "你也不必和我使性子赌气的",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-065"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-066",
+   "classification": "explicit",
+   "paragraphLead": "“我和你太太宝玉立刻回南京去！”",
+   "excerpt": "「我和你太太宝玉立刻回南京去！」家下人只得干答应著。贾母又叫王夫人道：",
+   "claim": "我和你太太宝玉立刻回南京去",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-066"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-067",
+   "classification": "explicit",
+   "paragraphLead": "“你也不必哭了。",
+   "excerpt": "「你也不必哭了。如今宝玉年纪小，你疼他，他将来长大成人，为官作宰的，也未必想著你是他母亲了。你如今倒不要疼他，只怕将来还少生一口气呢。」",
+   "claim": "你也不必哭了",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C33-067"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-068",
+   "classification": "explicit",
+   "paragraphLead": "贾政听说，",
+   "excerpt": "贾政听说，忙叩头哭道：「母亲如此说，贾政无立足之地。」贾母冷笑道：",
+   "claim": "母亲如此说",
+   "narrativeLayer": "present",
+   "speaker": "zheng",
+   "appliesTo": [
+    "C33-068"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-069",
+   "classification": "explicit",
+   "paragraphLead": "“你分明使我无立足之地，",
+   "excerpt": "「你分明使我无立足之地，你反说起你来！只是我们回去了，你心里干净，看有谁来许你打。」一面说，一面只令快打点行李车轿回去。",
+   "claim": "你分明使我无立足之地",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-069"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-070",
+   "classification": "explicit",
+   "paragraphLead": "贾政苦苦叩求认罪。",
+   "excerpt": "贾政苦苦叩求认罪。",
+   "claim": "贾政苦苦叩求认罪",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-070"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-071",
+   "classification": "explicit",
+   "paragraphLead": "贾母一面说话，",
+   "excerpt": "贾母一面说话，一面又记挂宝玉，忙进来看时，只见今日这顿打不比往日，又是心疼，又是生气，也抱著哭个不了。",
+   "claim": "贾母一面说话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-071"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-072",
+   "classification": "explicit",
+   "paragraphLead": "王夫人与凤姐等解劝了一会，",
+   "excerpt": "王夫人与凤姐等解劝了一会，方渐渐的止住。",
+   "claim": "王夫人与凤姐等解劝了一会",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-072"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-073",
+   "classification": "explicit",
+   "paragraphLead": "早有丫鬟媳妇等上来，",
+   "excerpt": "早有丫鬟媳妇等上来，要搀宝玉，凤姐便骂道：「糊涂东西，也不睁开眼瞧瞧！打的这么个样儿，还要搀著走！还不快进去把那藤屉子春凳抬出来呢。」",
+   "claim": "糊涂东西",
+   "narrativeLayer": "present",
+   "speaker": "feng",
+   "appliesTo": [
+    "C33-073"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-074",
+   "classification": "explicit",
+   "paragraphLead": "众人听说连忙进去，",
+   "excerpt": "众人听说连忙进去，果然抬出春凳来，将宝玉抬放凳上，随著贾母王夫人等进去，送至贾母房中。",
+   "claim": "众人听说连忙进去",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-074"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-075",
+   "classification": "explicit",
+   "paragraphLead": "彼时贾政见贾母气未全消，",
+   "excerpt": "彼时贾政见贾母气未全消，不敢自便，也跟了进去。看看宝玉，果然打重了。再看看王夫人，「儿」一声，「肉」一声，",
+   "claim": "彼时贾政见贾母气未全消",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-075"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-076",
+   "classification": "explicit",
+   "paragraphLead": "“你替珠儿早死了，",
+   "excerpt": "「你替珠儿早死了，留著珠儿，免你父亲生气，我也不白操这半世的心了。这会子你倘或有个好歹，丢下我，叫我靠那一个！」",
+   "claim": "你替珠儿早死了",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C33-076"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-077",
+   "classification": "explicit",
+   "paragraphLead": "数落一场，",
+   "excerpt": "数落一场，又哭「不争气的儿」。",
+   "claim": "数落一场",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-077"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-078",
+   "classification": "explicit",
+   "paragraphLead": "贾政听了，",
+   "excerpt": "贾政听了，也就灰心，自悔不该下毒手打到如此地步。",
+   "claim": "贾政听了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-078"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-079",
+   "classification": "explicit",
+   "paragraphLead": "先劝贾母，",
+   "excerpt": "先劝贾母，贾母含泪说道：「你不出去，还在这里做什么！难道于心不足，还要眼看著他死了才去不成！」",
+   "claim": "你不出去",
+   "narrativeLayer": "present",
+   "speaker": "grandmother",
+   "appliesTo": [
+    "C33-079"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-080",
+   "classification": "explicit",
+   "paragraphLead": "贾政听说，",
+   "excerpt": "贾政听说，方退了出来。",
+   "claim": "贾政听说",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-080"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-081",
+   "classification": "explicit",
+   "paragraphLead": "此时薛姨妈同宝钗、",
+   "excerpt": "此时薛姨妈同宝钗、香菱、袭人、史湘云也都在这里。",
+   "claim": "此时薛姨妈同宝钗",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-081"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-082",
+   "classification": "explicit",
+   "paragraphLead": "袭人满心委屈，",
+   "excerpt": "袭人满心委屈，只不好十分使出来，见众人围著，灌水的灌水，打扇的打扇，自己插不下手去，便越性走出来到二门前，令小厮们找了焙茗来细问：",
+   "claim": "袭人满心委屈",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-082"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-083",
+   "classification": "explicit",
+   "paragraphLead": "“方才好端端的，",
+   "excerpt": "「方才好端端的，为什么打起来？你也不早来透个信儿！」焙茗急的说：",
+   "claim": "方才好端端的",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C33-083"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-084",
+   "classification": "explicit",
+   "paragraphLead": "“偏生我没在跟前，",
+   "excerpt": "「偏生我没在跟前，打到半中间我才听见了。忙打听原故，却是为琪官金钏姐姐的事。」袭人道：",
+   "claim": "偏生我没在跟前",
+   "narrativeLayer": "present",
+   "speaker": "ming_yan",
+   "appliesTo": [
+    "C33-084"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-085",
+   "classification": "explicit",
+   "paragraphLead": "“老爷怎么得知道的？”",
+   "excerpt": "「老爷怎么得知道的？」",
+   "claim": "老爷怎么得知道的",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C33-085"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-086",
+   "classification": "explicit",
+   "paragraphLead": "焙茗道：",
+   "excerpt": "焙茗道：「那琪官的事，多半是薛大爷素日吃醋，没法儿出气，不知在外头唆挑了谁来，在老爷跟前下的火。那金钏儿的事是三爷说的，我也是听见老爷的人说的。」",
+   "claim": "那琪官的事",
+   "narrativeLayer": "present",
+   "speaker": "ming_yan",
+   "appliesTo": [
+    "C33-086"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-087",
+   "classification": "explicit",
+   "paragraphLead": "袭人听了这两件事都对景，",
+   "excerpt": "袭人听了这两件事都对景，心中也就信了八九分。",
+   "claim": "袭人听了这两件事都对景",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-087"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-088",
+   "classification": "explicit",
+   "paragraphLead": "然后回来，",
+   "excerpt": "然后回来，只见众人都替宝玉疗治。调停完备，贾母令「好生抬到他房内去」。",
+   "claim": "然后回来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-088"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-089",
+   "classification": "explicit",
+   "paragraphLead": "众人答应，",
+   "excerpt": "众人答应，七手八脚，忙把宝玉送入怡红院内自己床上卧好。",
+   "claim": "众人答应",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-089"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-090",
+   "classification": "explicit",
+   "paragraphLead": "又乱了半日，",
+   "excerpt": "又乱了半日，众人渐渐散去，袭人方进前来经心服侍，问他端的。且听下回分解。",
+   "claim": "又乱了半日",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-090"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C33-D1",
+   "classification": "design",
+   "paragraphLead": "却说王夫人唤他母亲上来，",
+   "excerpt": null,
+   "claim": "开篇在王夫人院，金钏儿的母亲与僧人都不登台",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-001",
+    "C33-002",
+    "C33-003"
+   ],
+   "designDecision": "王夫人 `wang_host`、宝玉 `guest_seat`；金钏儿母亲、僧人归旁白，不 show。",
+   "uncertainty": "底本段 1「却说王夫人唤他母亲上来，拿几件簪环当面赏与，又吩咐请几众僧人念经超度」——王夫人处置金钏儿后事；「他母亲磕头谢了出去」；「几众僧人」只是吩咐。"
+  },
+  {
+   "id": "C33-D2",
+   "classification": "design",
+   "paragraphLead": "却说王夫人唤他母亲上来，",
+   "excerpt": null,
+   "claim": "宝玉为金钏儿感伤是内心活动，按叙述节点处理，不另开时间层",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-001",
+    "C33-002",
+    "C33-003"
+   ],
+   "designDecision": "段落 speaker 为叙述；宝玉不另演「寻死」，只在文本里留出这句。",
+   "uncertainty": "底本段 1「心中早又五内摧伤……恨不得此时也身亡命殒，跟了金钏儿去」；「如今见了他父亲说这些话，究竟不曾听见，只是怔呵呵的站著」。"
+  },
+  {
+   "id": "C33-D3",
+   "classification": "design",
+   "paragraphLead": "刚转过屏门，",
+   "excerpt": null,
+   "claim": "宝玉与贾政相撞在贾政外书房的**厅**上，不在书房里",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-004",
+    "C33-005",
+    "C33-006",
+    "C33-007"
+   ],
+   "designDecision": "新图 `jiazheng_study` 的厅（A2 区）：宝玉 `hall_step`、贾政 `hall_center`；屏门 `screen_gate` 即「刚转过屏门」那一步。",
+   "uncertainty": "底本段 1「信步来至厅上。刚转过屏门，不想对面来了一人正往里走，可巧儿撞了个满怀」——宝玉在厅，贾政从里往外走。"
+  },
+  {
+   "id": "C33-D4",
+   "classification": "design",
+   "paragraphLead": "贾政见他惶悚，",
+   "excerpt": null,
+   "claim": "长史官是王府属官，服饰须与府中仆役明显不同",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-008",
+    "C33-009",
+    "C33-010",
+    "C33-011",
+    "C33-012",
+    "C33-013",
+    "C33-014",
+    "C33-015",
+    "C33-016",
+    "C33-017",
+    "C33-018",
+    "C33-019",
+    "C33-020",
+    "C33-021",
+    "C33-022"
+   ],
+   "designDecision": "立绘按官宦设计：青灰或赭石官袍、束发，不着府中布衣；**新角色 `changshi`，本回首次登场**。",
+   "uncertainty": "底本段 2「却是忠顺府长史官」；段 3 屡次「冷笑道」——官身，且言语倨傲。"
+  },
+  {
+   "id": "C33-D5",
+   "classification": "design",
+   "paragraphLead": "贾政见他惶悚，",
+   "excerpt": null,
+   "claim": "长史官说完就走，不留在场上",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-008",
+    "C33-009",
+    "C33-010",
+    "C33-011",
+    "C33-012",
+    "C33-013",
+    "C33-014",
+    "C33-015",
+    "C33-016",
+    "C33-017",
+    "C33-018",
+    "C33-019",
+    "C33-020",
+    "C33-021",
+    "C33-022"
+   ],
+   "designDecision": "`C33-022` 里 `H:changshi`；此后段只剩贾政与宝玉。",
+   "uncertainty": "底本段 3「说著，便忙忙的走了」。"
+  },
+  {
+   "id": "C33-D6",
+   "classification": "design",
+   "paragraphLead": "贾政此时气的目瞪口歪，",
+   "excerpt": null,
+   "claim": "贾环从外院跑进厅上，不是从书房里出来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-023",
+    "C33-024",
+    "C33-025",
+    "C33-026",
+    "C33-027",
+    "C33-028",
+    "C33-029",
+    "C33-030",
+    "C33-031",
+    "C33-032",
+    "C33-033",
+    "C33-034"
+   ],
+   "designDecision": "贾环 `show` 于 `hall_step`（厅门内侧），随后被喝令站住。",
+   "uncertainty": "底本段 4「才回身，忽见贾环带著几个小厮一阵乱跑」——贾政刚送走长史官回身，贾环从别处跑回。"
+  },
+  {
+   "id": "C33-D7",
+   "classification": "design",
+   "paragraphLead": "贾政此时气的目瞪口歪，",
+   "excerpt": null,
+   "claim": "贾环「贴膝跪下」「回头四顾」体现他的鬼祟，小厮们随即退开",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-023",
+    "C33-024",
+    "C33-025",
+    "C33-026",
+    "C33-027",
+    "C33-028",
+    "C33-029",
+    "C33-030",
+    "C33-031",
+    "C33-032",
+    "C33-033",
+    "C33-034"
+   ],
+   "designDecision": "贾环在贾政近旁；小厮群用 `messenger` 表示，本段不 show（退开即可）。",
+   "uncertainty": "底本段 4「忙上前拉住贾政的袍襟，贴膝跪下道……说到这里，便回头四顾一看」；「贾政知意，将眼一看众小厮，小厮们明白，都往两边后面退去」。"
+  },
+  {
+   "id": "C33-D8",
+   "classification": "design",
+   "paragraphLead": "贾政此时气的目瞪口歪，",
+   "excerpt": null,
+   "claim": "赖大与来兴只被报名字，不登台",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-023",
+    "C33-024",
+    "C33-025",
+    "C33-026",
+    "C33-027",
+    "C33-028",
+    "C33-029",
+    "C33-030",
+    "C33-031",
+    "C33-032",
+    "C33-033",
+    "C33-034"
+   ],
+   "designDecision": "本回不 show（无动作无台词）。**按用户决定**：新角色 `laida` / `lai_xing` 已登记进 `src/story.ts` 的 cast 并入库立绘+Q 版各一套，供将来回目使用；`tests/engine.test.ts` 的 `notYetOnStage` 表把二人登记为「资产已入库、尚未登台」。",
+   "uncertainty": "底本段 4「喝令快叫贾琏、赖大、来兴」——一句带过，无台词无动作。**注意底本作「来兴」，与 cast 里的 `lai_sheng`（来升，宁国府总管）是两个人**。"
+  },
+  {
+   "id": "C33-D9",
+   "classification": "design",
+   "paragraphLead": "那宝玉听见贾政吩咐他“不许动”，",
+   "excerpt": null,
+   "claim": "老姆姆从里头出来，在厅上与宝玉相遇",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-035",
+    "C33-036",
+    "C33-037",
+    "C33-038",
+    "C33-039",
+    "C33-040"
+   ],
+   "designDecision": "老姆姆 `show` 于 `hall_step`；**新角色 `laomumu`**。她不归 `messenger`：「老姆姆」是底本给的名字，且「耳聋」是情节关键。",
+   "uncertainty": "底本段 5「正在厅上干转，怎得个人来往里头去捎信……只见一个老姆姆出来」——她从内往外走，又回到「厅上」。"
+  },
+  {
+   "id": "C33-D10",
+   "classification": "design",
+   "paragraphLead": "宝玉急的跺脚，",
+   "excerpt": null,
+   "claim": "打宝玉在书房里，贾政未离开这片区域",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-041",
+    "C33-042",
+    "C33-043",
+    "C33-044",
+    "C33-045"
+   ],
+   "designDecision": "新图书房（A3 区）：贾政 `study_host`、宝玉 `bench`（受刑的凳子）、掌板小厮 `keeper`、门客 `onlooker`。",
+   "uncertainty": "底本段 6「只见贾政的小厮走来，逼著他出去了。贾政一见，眼都红紫了」——贾政「回身」送过长史官后仍在原处。"
+  },
+  {
+   "id": "C33-D11",
+   "classification": "design",
+   "paragraphLead": "众人听这话不好听，",
+   "excerpt": null,
+   "claim": "王夫人从院外冲进来；凤姐、迎春、李纨在她之后从外圈赶来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-046",
+    "C33-047",
+    "C33-048",
+    "C33-049",
+    "C33-050",
+    "C33-051",
+    "C33-052",
+    "C33-053",
+    "C33-054",
+    "C33-055",
+    "C33-056"
+   ],
+   "designDecision": "王夫人 `court_gate` → 沿路线冲进 `study_entry`；凤姐 `feng_arrive`、迎春 `yingchun_arrive`、李纨 `liwan_arrive` 都在**院中空地**（各占一格，避开院角花石遮挡），不与板子位重叠。",
+   "uncertainty": "底本段 7「王夫人不敢先回贾母，只得忙穿衣出来……忙忙赶往书房中来」；「此时里面的人闻得王夫人出来，那李宫裁王熙凤与迎春姊妹早已出来了」。"
+  },
+  {
+   "id": "C33-D12",
+   "classification": "design",
+   "paragraphLead": "众人听这话不好听，",
+   "excerpt": null,
+   "claim": "贾珠已死，只被王夫人哭唤，不登台",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-046",
+    "C33-047",
+    "C33-048",
+    "C33-049",
+    "C33-050",
+    "C33-051",
+    "C33-052",
+    "C33-053",
+    "C33-054",
+    "C33-055",
+    "C33-056"
+   ],
+   "designDecision": "只在对话与叙述里出现，不 show、不生图。",
+   "uncertainty": "底本段 7「因哭出『苦命儿』来，忽又想起贾珠来，便叫著『贾珠』哭道」。"
+  },
+  {
+   "id": "C33-D13",
+   "classification": "design",
+   "paragraphLead": "忽听丫鬟来说：",
+   "excerpt": null,
+   "claim": "贾母由丫头扶着走来，声音先从窗外传来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-057",
+    "C33-058",
+    "C33-060",
+    "C33-061",
+    "C33-062",
+    "C33-063",
+    "C33-064",
+    "C33-065",
+    "C33-066",
+    "C33-067",
+    "C33-068",
+    "C33-069",
+    "C33-070"
+   ],
+   "designDecision": "贾母 `grandmother_arrive`（院中 (22,29)，避开迎春的落点）→ 沿路线进 `study_entry`；报信的丫鬟用 `maid`（cast 里的「通报丫鬟」）。",
+   "uncertainty": "底本段 7「只听窗外颤巍巍的声气说道……只见贾母扶著丫头，喘吁吁的走来」。"
+  },
+  {
+   "id": "C33-D14",
+   "classification": "design",
+   "paragraphLead": "忽听丫鬟来说：",
+   "excerpt": null,
+   "claim": "贾母说要「回南京去」时，轿马只是场面话，本回并未成行",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-057",
+    "C33-058",
+    "C33-060",
+    "C33-061",
+    "C33-062",
+    "C33-063",
+    "C33-064",
+    "C33-065",
+    "C33-066",
+    "C33-067",
+    "C33-068",
+    "C33-069",
+    "C33-070"
+   ],
+   "designDecision": "只作叙述，不 show 轿子；`sedan` 资产本回不派上用场。",
+   "uncertainty": "底本段 7「说著便令人去看轿马」「一面只令快打点行李车轿回去」；但本回结尾宝玉仍躺在怡红院。"
+  },
+  {
+   "id": "C33-D15",
+   "classification": "design",
+   "paragraphLead": "众人听说连忙进去，",
+   "excerpt": null,
+   "claim": "抬宝玉的藤屉子春凳是在贾母房里抬出来的",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-074",
+    "C33-075",
+    "C33-076",
+    "C33-077",
+    "C33-078",
+    "C33-079",
+    "C33-080"
+   ],
+   "designDecision": "书房段先演凤姐骂人（`c33-tai-deng`），再切到贾母院（`c33-jiamu-fang`）；抬凳的人用 `messenger`。",
+   "uncertainty": "底本段 8「还不快进去把那藤屉子春凳抬出来呢」——凤姐骂的是要去贾母房拿凳子的人。"
+  },
+  {
+   "id": "C33-D16",
+   "classification": "design",
+   "paragraphLead": "袭人满心委屈，",
+   "excerpt": null,
+   "claim": "袭人问焙茗是在**怡红院二门**，不是院子里",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-082",
+    "C33-083",
+    "C33-084",
+    "C33-085",
+    "C33-086",
+    "C33-087",
+    "C33-088",
+    "C33-089",
+    "C33-090"
+   ],
+   "designDecision": "用 `yihong` 的 `gate` / `gate_step`；问完回 `outer_room` / `kang`。",
+   "uncertainty": "底本段 10「便越性走出来到二门前，令小厮们找了焙茗来细问」；「二门」即怡红院的院门。"
+  },
+  {
+   "id": "C33-D17",
+   "classification": "design",
+   "paragraphLead": "袭人满心委屈，",
+   "excerpt": null,
+   "claim": "薛姨妈、宝钗、香菱、湘云在贾母房里围着，不进怡红院",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-082",
+    "C33-083",
+    "C33-084",
+    "C33-085",
+    "C33-086",
+    "C33-087",
+    "C33-088",
+    "C33-089",
+    "C33-090"
+   ],
+   "designDecision": "五人 `show` 于 `dinner` 的 `grandmother_greet` / `baoyu_greet` / `daiyu_place` / `tea_place` / `yingchun_place`；袭人随后才出走。",
+   "uncertainty": "底本段 10「此时薛姨妈同宝钗、香菱、袭人、史湘云也都在这里」——「这里」指贾母房。"
+  },
+  {
+   "id": "C33-D18",
+   "classification": "design",
+   "paragraphLead": "贾政见他惶悚，",
+   "excerpt": null,
+   "claim": "琪官即蒋玉菡，本回只被提及，不登台、不新造角色",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C33-008",
+    "C33-009",
+    "C33-010",
+    "C33-011",
+    "C33-012",
+    "C33-013",
+    "C33-014",
+    "C33-015",
+    "C33-016",
+    "C33-017",
+    "C33-018",
+    "C33-019",
+    "C33-020",
+    "C33-021",
+    "C33-022"
+   ],
+   "designDecision": "琪官、金钏儿、赵姨娘、雨村本回全部只被提及，不 show。",
+   "uncertainty": "底本段 2–3 长史官索要「做小旦的琪官」；**第二十八回底本写明蒋玉菡自认「就是我的小名儿」**；cast 里 `jiang_yuhan` 的 relation 已写「唱小旦的伶人 · 艺名琪官」。"
+  }
+ ]
+}

@@ -1163,8 +1163,18 @@
   45,
   62
  ],
- "jiang_yuhan-portrait": [70, 36, 116, 91],
- "jiang_yuhan-chibi": [10, 28, 45, 58],
+ "jiang_yuhan-portrait": [
+  70,
+  36,
+  116,
+  91
+ ],
+ "jiang_yuhan-chibi": [
+  10,
+  28,
+  45,
+  58
+ ],
  "yun_er-portrait": [
   95,
   35,
@@ -1200,5 +1210,53 @@
   41,
   46,
   67
+ ],
+ "changshi-portrait": [
+  76,
+  22,
+  125,
+  80
+ ],
+ "changshi-chibi": [
+  9,
+  26,
+  45,
+  60
+ ],
+ "laomumu-portrait": [
+  78,
+  22,
+  132,
+  88
+ ],
+ "laomumu-chibi": [
+  2,
+  14,
+  45,
+  56
+ ],
+ "laida-portrait": [
+  68,
+  28,
+  121,
+  90
+ ],
+ "laida-chibi": [
+  8,
+  22,
+  48,
+  55
+ ],
+ "lai_xing-portrait": [
+  83,
+  20,
+  130,
+  80
+ ],
+ "lai_xing-chibi": [
+  5,
+  15,
+  51,
+  56
  ]
 }

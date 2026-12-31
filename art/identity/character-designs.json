@@ -627,6 +627,34 @@
    "features": "梨香院十二官之一，唱小旦；眉蹙目愁，气质清高孤傲；在蔷薇架下用金簪划「蔷」字，与贾蔷相恋。性别：女（第三十回正文明写「文官等十二个女子」「小生宝官，正旦玉官等两个女孩子」；龄官本回正面姓名未出，为回目及后文称呼；第十八回「问：谁是龄官？」，女戏子）",
    "prompt": "a slender melancholy young actress WOMAN in Qing-dynasty China, a young female performer and not a man, with a pale oval face, finely knit brows, downcast eyes and a proud sensitive mouth, wearing a muted lavender-grey opera costume with narrow sleeves, hair in a simple stage bun with a single white flower",
    "seed": 10230100
+  },
+  {
+   "id": "changshi",
+   "name": "长史官",
+   "features": "忠顺亲王府长史官；底本无外貌描写，以下为视觉设计推定：四十许的清瘦长脸，颞部窄，疏淡长眉略压眼，细长而带审视的眼睛，鼻梁高直，薄唇常闭而嘴角微带冷讽，留短须与疏髯；着深青灰官袍、戴素纱乌帽，身形挺直而倨傲；性别：男（依据：第三十三回「却是忠顺府长史官」，自称「下官此来」「学生好遵谕承办」，以官衔对贾政，为王府属官；同回「那长史官便冷笑道」，言语倨傲）",
+   "prompt": "a MAN, not a woman, lean long official face of a man in his forties, narrow temples, sparse long level brows slightly lowered over the eyes, narrow scrutinising eyes, a high straight nose, thin closed lips with a faintly cold sneer at one corner, a sparse short moustache and a trimmed thin goatee; a princely household's administrative officer in Qing-dynasty China, wearing a dark blue-grey official robe with a plain black gauze cap and narrow sleeves, upright and self-important bearing",
+   "seed": 10233110
+  },
+  {
+   "id": "laomumu",
+   "name": "老姆姆",
+   "features": "荣国府内院的老婆子；底本无外貌描写，以下为视觉设计推定：六十许的老妇脸，颧骨高而颊肉松垮，稀疏短眉，眼睛半睁、神情茫然而耳背，扁鼻，薄唇微露不解之笑，耳朵显大；腰背微驼，灰白头发挽髻；性别：女（依据：第三十三回「只见一个老姆姆出来」，宝玉拉他求他送信；同回「二则老婆子偏生又聋」「那婆子道」，是府中年长的女性仆妇）",
+   "prompt": "a WOMAN, not a man, the face of a deaf old woman of about sixty, high cheekbones with loose sagging flesh, sparse short pale brows, small half-lidded eyes with a vacant and slightly bewildered gaze, a flat nose, thin lips held in a mild uncomprehending smile, large prominent ears, greying hair in a plain knot; stooped a little at the waist, in a dull grey-brown coarse cotton jacket and apron, an elderly household servant of a great mansion who has not heard what is said to her",
+   "seed": 10233120
+  },
+  {
+   "id": "laida",
+   "name": "赖大",
+   "features": "荣国府大总管；底本无外貌描写，以下为视觉设计推定：五十许的富态圆脸，浓直眉，眼角细纹，小而精明的眼睛，宽鼻，厚唇修饰整齐；体面端方，着整洁深色长衫、戴素帽，双手拢袖；性别：男（依据：第三十三回贾政喝令「快叫贾琏、赖大、来兴」，赖大为荣府有名家仆；赖大之母为荣府管事嬷嬷，赖大掌荣府外事）",
+   "prompt": "a MAN, not a woman, a plump well-kept round face of a man in his fifties, thick straight brows, fine lines at the corners of the eyes, small shrewd eyes, a broad nose, full well-kept lips; a portly and dignified chief steward of a great mansion in Qing-dynasty China, wearing a neat dark silk long gown and a plain cap, sleeves folded before him, an efficient and self-possessed household head servant",
+   "seed": 10233130
+  },
+  {
+   "id": "lai_xing",
+   "name": "来兴",
+   "features": "荣国府家仆；底本无外貌描写，以下为视觉设计推定：三十许的结实方脸，浓眉，大眼，鼻翼宽，嘴厚实，下颌方正，短发贴头；站得笔直，着青灰短褐布衣与布腰带；性别：男（依据：第三十三回贾政喝令「快叫贾琏、赖大、来兴」，与赖大同为荣府有名家仆；与宁国府总管来升是两个人）",
+   "prompt": "a MAN, not a woman, a sturdy square face of a man in his thirties, thick dark brows, large alert eyes, a wide nose with broad nostrils, full firm lips, a strong straight jaw, short-cropped hair; a plain strong-limbed male house servant in Qing-dynasty China, wearing a short coarse blue-grey cloth jacket and trousers with a cloth waist sash, standing very straight at attention",
+   "seed": 10233140
   }
  ]
 }

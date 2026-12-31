@@ -9088,6 +9088,266 @@
    ],
    "mourning": true,
    "hash": "0cba873eecfa"
-  }
+  },
+  "changshi-portrait": {
+ "image": "/assets/rongguo/changshi-portrait.png",
+ "width": 197,
+ "height": 600,
+ "anchor": [
+  62.707,
+  599.445
+ ],
+ "source": "art/source/changshi-portrait_s10233110-01.png",
+ "matte": "art/matted/changshi-portrait_s10233110-sam.png",
+ "crop": [
+  216,
+  45,
+  571,
+  1126
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": null,
+ "identity": {
+  "character": "changshi",
+  "features": "忠顺亲王府长史官；底本无外貌描写，以下为视觉设计推定：四十许的清瘦长脸，颞部窄，疏淡长眉略压眼，细长而带审视的眼睛，鼻梁高直，薄唇常闭而嘴角微带冷讽，留短须与疏髯；着深青灰官袍、戴素纱乌帽，身形挺直而倨傲；性别：男（依据：第三十三回「却是忠顺府长史官」，自称「下官此来」「学生好遵谕承办」，以官衔对贾政，为王府属官；同回「那长史官便冷笑道」，言语倨傲）",
+  "seed": 10233110,
+  "faceBox": [76,
+   22,
+   125,
+   80
+  ]
+ },
+ "hash": "16fd80f77d7a"
+},
+  "changshi-chibi": {
+ "image": "/assets/rongguo/changshi-chibi.png",
+ "width": 52,
+ "height": 116,
+ "anchor": [
+  38.477,
+  115.553
+ ],
+ "source": "art/source/changshi-chibi_s10233111-01.png",
+ "matte": "art/matted/changshi-chibi_s10233111-sam.png",
+ "crop": [
+  231,
+  34,
+  554,
+  760
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": {
+  "split": 402,
+  "factor": 0.64
+ },
+ "identity": {
+  "character": "changshi",
+  "features": "忠顺亲王府长史官；底本无外貌描写，以下为视觉设计推定：四十许的清瘦长脸，颞部窄，疏淡长眉略压眼，细长而带审视的眼睛，鼻梁高直，薄唇常闭而嘴角微带冷讽，留短须与疏髯；着深青灰官袍、戴素纱乌帽，身形挺直而倨傲；性别：男（依据：第三十三回「却是忠顺府长史官」，自称「下官此来」「学生好遵谕承办」，以官衔对贾政，为王府属官；同回「那长史官便冷笑道」，言语倨傲）",
+  "seed": 10233111,
+  "faceBox": [9,
+   26,
+   45,
+   60
+  ]
+ },
+ "hash": "4e2224a395b0"
+},
+  "laomumu-portrait": {
+ "image": "/assets/rongguo/laomumu-portrait.png",
+ "width": 174,
+ "height": 600,
+ "anchor": [
+  80.648,
+  599.449
+ ],
+ "source": "art/source/laomumu-portrait_s10233120-01.png",
+ "matte": "art/matted/laomumu-portrait_s10233120-sam.png",
+ "crop": [
+  210,
+  41,
+  525,
+  1130
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": null,
+ "identity": {
+  "character": "laomumu",
+  "features": "荣国府内院的老婆子；底本无外貌描写，以下为视觉设计推定：六十许的老妇脸，颧骨高而颊肉松垮，稀疏短眉，眼睛半睁、神情茫然而耳背，扁鼻，薄唇微露不解之笑，耳朵显大；腰背微驼，灰白头发挽髻；性别：女（依据：第三十三回「只见一个老姆姆出来」，宝玉拉他求他送信；同回「二则老婆子偏生又聋」「那婆子道」，是府中年长的女性仆妇）",
+  "seed": 10233120,
+  "faceBox": [78,
+   22,
+   132,
+   88
+  ]
+ },
+ "hash": "b28726ae65d2"
+},
+  "laomumu-chibi": {
+ "image": "/assets/rongguo/laomumu-chibi.png",
+ "width": 51,
+ "height": 116,
+ "anchor": [
+  29.545,
+  115.46
+ ],
+ "source": "art/source/laomumu-chibi_s10233121-01.png",
+ "matte": "art/matted/laomumu-chibi_s10233121-sam.png",
+ "crop": [
+  250,
+  96,
+  540,
+  758
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": {
+  "split": 401,
+  "factor": 0.64
+ },
+ "identity": {
+  "character": "laomumu",
+  "features": "荣国府内院的老婆子；底本无外貌描写，以下为视觉设计推定：六十许的老妇脸，颧骨高而颊肉松垮，稀疏短眉，眼睛半睁、神情茫然而耳背，扁鼻，薄唇微露不解之笑，耳朵显大；腰背微驼，灰白头发挽髻；性别：女（依据：第三十三回「只见一个老姆姆出来」，宝玉拉他求他送信；同回「二则老婆子偏生又聋」「那婆子道」，是府中年长的女性仆妇）",
+  "seed": 10233121,
+  "faceBox": [2,
+   14,
+   45,
+   56
+  ]
+ },
+ "hash": "3845d6226c82"
+},
+  "laida-portrait": {
+ "image": "/assets/rongguo/laida-portrait.png",
+ "width": 213,
+ "height": 600,
+ "anchor": [
+  123.573,
+  599.458
+ ],
+ "source": "art/source/laida-portrait_s10233130-01.png",
+ "matte": "art/matted/laida-portrait_s10233130-sam.png",
+ "crop": [
+  206,
+  30,
+  599,
+  1137
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": null,
+ "identity": {
+  "character": "laida",
+  "features": "荣国府大总管；底本无外貌描写，以下为视觉设计推定：五十许的富态圆脸，浓直眉，眼角细纹，小而精明的眼睛，宽鼻，厚唇修饰整齐；体面端方，着整洁深色长衫、戴素帽，双手拢袖；性别：男（依据：第三十三回贾政喝令「快叫贾琏、赖大、来兴」，赖大为荣府有名家仆；赖大之母为荣府管事嬷嬷，赖大掌荣府外事）",
+  "seed": 10233130,
+  "faceBox": [68,
+   28,
+   121,
+   90
+  ]
+ },
+ "hash": "5a9fe768ccfd"
+},
+  "laida-chibi": {
+ "image": "/assets/rongguo/laida-chibi.png",
+ "width": 58,
+ "height": 116,
+ "anchor": [
+  13.0,
+  115.455
+ ],
+ "source": "art/source/laida-chibi_s10233131-01.png",
+ "matte": "art/matted/laida-chibi_s10233131-sam.png",
+ "crop": [
+  217,
+  53,
+  565,
+  751
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": {
+  "split": 397,
+  "factor": 0.64
+ },
+ "identity": {
+  "character": "laida",
+  "features": "荣国府大总管；底本无外貌描写，以下为视觉设计推定：五十许的富态圆脸，浓直眉，眼角细纹，小而精明的眼睛，宽鼻，厚唇修饰整齐；体面端方，着整洁深色长衫、戴素帽，双手拢袖；性别：男（依据：第三十三回贾政喝令「快叫贾琏、赖大、来兴」，赖大为荣府有名家仆；赖大之母为荣府管事嬷嬷，赖大掌荣府外事）",
+  "seed": 10233131,
+  "faceBox": [8,
+   22,
+   48,
+   55
+  ]
+ },
+ "hash": "298a45e2faca"
+},
+  "lai_xing-portrait": {
+ "image": "/assets/rongguo/lai_xing-portrait.png",
+ "width": 199,
+ "height": 600,
+ "anchor": [
+  76.139,
+  599.424
+ ],
+ "source": "art/source/lai_xing-portrait_s10233140-01.png",
+ "matte": "art/matted/lai_xing-portrait_s10233140-sam.png",
+ "crop": [
+  205,
+  66,
+  550,
+  1108
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": null,
+ "identity": {
+  "character": "lai_xing",
+  "features": "荣国府家仆；底本无外貌描写，以下为视觉设计推定：三十许的结实方脸，浓眉，大眼，鼻翼宽，嘴厚实，下颌方正，短发贴头；站得笔直，着青灰短褐布衣与布腰带；性别：男（依据：第三十三回贾政喝令「快叫贾琏、赖大、来兴」，与赖大同为荣府有名家仆；与宁国府总管来升是两个人）",
+  "seed": 10233140,
+  "faceBox": [83,
+   20,
+   130,
+   80
+  ]
+ },
+ "hash": "5dfcdce5abbc"
+},
+  "lai_xing-chibi": {
+ "image": "/assets/rongguo/lai_xing-chibi.png",
+ "width": 59,
+ "height": 116,
+ "anchor": [
+  43.44,
+  115.399
+ ],
+ "source": "art/source/lai_xing-chibi_s10233141-01.png",
+ "matte": "art/matted/lai_xing-chibi_s10233141-sam.png",
+ "crop": [
+  201,
+  61,
+  565,
+  771
+ ],
+ "shear": 0,
+ "mirror": false,
+ "bodyCompress": {
+  "split": 407,
+  "factor": 0.64
+ },
+ "identity": {
+  "character": "lai_xing",
+  "features": "荣国府家仆；底本无外貌描写，以下为视觉设计推定：三十许的结实方脸，浓眉，大眼，鼻翼宽，嘴厚实，下颌方正，短发贴头；站得笔直，着青灰短褐布衣与布腰带；性别：男（依据：第三十三回贾政喝令「快叫贾琏、赖大、来兴」，与赖大同为荣府有名家仆；与宁国府总管来升是两个人）",
+  "seed": 10233141,
+  "faceBox": [5,
+   15,
+   51,
+   56
+  ]
+ },
+ "hash": "4916fb9aef8e"
+}
  }
 }

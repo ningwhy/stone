@@ -32,10 +32,14 @@ assert.equal(story.at(-1)?.chapter.startsWith(`c${lastBook}-`),true,`the last no
 assert.equal(story.at(-1)?.source.chapter,lastBook,`the last node must claim chapter ${lastBook}`);
 assert.ok(story.some(s=>s.id==='END'));const e=new StoryEngine(maps());e.seek('F001');assert.equal(e.getSnapshot().actors.feng.visible,false);assert.equal(e.step.offscreen,true);e.seek('U014');assert.equal(e.getSnapshot().actors.zheng.visible,false);e.seek('D009');assert.equal(e.getSnapshot().actors.baoyu.visible,false);e.seek('B023');assert.equal(e.getSnapshot().effect,null);});
 
+// 第三十三回底本 para 4「喝令快叫贾琏、赖大、来兴」——赖大、来兴被点名却未上场（贾环拉住贾政打断了）。
+// 用户决定先把二人的立绘与 Q 版入库、cast 一并登记，供后回使用。这张表是「资产已入库、尚未登台」
+// 的显式登记：他们不能悄悄漏掉 show，登台之后也必须把名字从这张表里删掉（见下方反向断言）。
+const notYetOnStage=new Set(['laida','lai_xing']);
 test('all cast members appear; Zhang Rugui and Leng Zixing are visible in their opening dialogue',()=>{
  const e=new StoryEngine(maps()),seen=new Set<string>();
  for(let i=0;i<story.length;i++){e.skip();for(const [id,a] of Object.entries(e.getSnapshot().actors))if(a.visible)seen.add(id);if(i<story.length-1)e.advance();}
- for(const id of Object.keys(e.getSnapshot().actors))assert.ok(seen.has(id),`${id} never appears`);
+ for(const id of Object.keys(e.getSnapshot().actors)){if(notYetOnStage.has(id))assert.ok(!seen.has(id),`${id} has been given a stage action; remove it from notYetOnStage`);else assert.ok(seen.has(id),`${id} never appears`);}
  for(const [node,id] of [['P002','zhang'],['P004','leng'],['N005','guide'],['N009','maid']] as const){e.seek(node);assert.equal(e.step.speaker,id);assert.equal(e.getSnapshot().actors[id].visible,true);}
 });
 

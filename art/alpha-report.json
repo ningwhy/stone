@@ -2430,5 +2430,69 @@
     "faintAlphaRatio": 0.02628,
     "width": 59,
     "height": 116
+  },
+  {
+    "asset": "changshi-portrait",
+    "visiblePixels": 81605,
+    "solidAlpha250Ratio": 0.98435,
+    "faintAlphaRatio": 0.00652,
+    "width": 197,
+    "height": 600
+  },
+  {
+    "asset": "changshi-chibi",
+    "visiblePixels": 4140,
+    "solidAlpha250Ratio": 0.93188,
+    "faintAlphaRatio": 0.02995,
+    "width": 52,
+    "height": 116
+  },
+  {
+    "asset": "laomumu-portrait",
+    "visiblePixels": 78450,
+    "solidAlpha250Ratio": 0.98373,
+    "faintAlphaRatio": 0.00695,
+    "width": 174,
+    "height": 600
+  },
+  {
+    "asset": "laomumu-chibi",
+    "visiblePixels": 4254,
+    "solidAlpha250Ratio": 0.92901,
+    "faintAlphaRatio": 0.02891,
+    "width": 51,
+    "height": 116
+  },
+  {
+    "asset": "laida-portrait",
+    "visiblePixels": 89017,
+    "solidAlpha250Ratio": 0.98578,
+    "faintAlphaRatio": 0.00607,
+    "width": 213,
+    "height": 600
+  },
+  {
+    "asset": "laida-chibi",
+    "visiblePixels": 5023,
+    "solidAlpha250Ratio": 0.93948,
+    "faintAlphaRatio": 0.02907,
+    "width": 58,
+    "height": 116
+  },
+  {
+    "asset": "lai_xing-portrait",
+    "visiblePixels": 81239,
+    "solidAlpha250Ratio": 0.98314,
+    "faintAlphaRatio": 0.00752,
+    "width": 199,
+    "height": 600
+  },
+  {
+    "asset": "lai_xing-chibi",
+    "visiblePixels": 4881,
+    "solidAlpha250Ratio": 0.93157,
+    "faintAlphaRatio": 0.02827,
+    "width": 59,
+    "height": 116
   }
 ]
