@@ -1,0 +1,2890 @@
+{
+ "schemaVersion": 1,
+ "template": false,
+ "chapter": 34,
+ "source": {
+  "edition": "维基文库《紅樓夢》第 034 回（繁体原文页）",
+  "url": "https://zh.wikisource.org/w/index.php?title=紅樓夢/第034回&action=raw",
+  "retrievedAt": "2026-12-31",
+  "localText": "docs/chapter34-source.txt",
+  "processing": "MediaWiki action=raw 取回 wikitext，去模板与导航行，OpenCC 转简体；按维基段落拆行，正文未作增删（<poem> 排版标记于生成器内剥除，不改字）。"
+ },
+ "paragraphCount": 18,
+ "nodeCount": 176,
+ "sectionCount": 20,
+ "mapCount": 4,
+ "evidence": [
+  {
+   "id": "C34-001",
+   "classification": "explicit",
+   "paragraphLead": "话说袭人见贾母王夫人等去后，",
+   "excerpt": "话说袭人见贾母王夫人等去后，便走来宝玉身边坐下，含泪问他：「怎么就打到这步田地？」",
+   "claim": "话说袭人见贾母王夫人等去",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-001"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-002",
+   "classification": "explicit",
+   "paragraphLead": "宝玉叹气说道：",
+   "excerpt": "宝玉叹气说道：「不过为那些事，问他做什么！只是下半截疼得很，你瞧瞧，打坏了那里？」",
+   "claim": "宝玉叹气说道",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-002"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-003",
+   "classification": "explicit",
+   "paragraphLead": "袭人听说，",
+   "excerpt": "袭人听说，便轻轻的伸手进去，将中衣褪下。宝玉略动一动，便咬著牙叫『嗳哟』，袭人连忙停住手，如此三四次才褪了下来。",
+   "claim": "袭人听说",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-003"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-004",
+   "classification": "explicit",
+   "paragraphLead": "袭人看时，",
+   "excerpt": "袭人看时，只见腿上半段青紫，都有四指宽的僵痕高了起来。",
+   "claim": "袭人看时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-004"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-005",
+   "classification": "explicit",
+   "paragraphLead": "袭人咬著牙说道：",
+   "excerpt": "袭人咬著牙说道：「我的娘，怎么下这般的狠手！你但凡听我一句话，也不得到这步地位。幸而没动筋骨，倘或打出个残疾来，可叫人怎么样呢！」",
+   "claim": "袭人咬著牙说道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-005"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-006",
+   "classification": "explicit",
+   "paragraphLead": "正说著，",
+   "excerpt": "正说著，只听丫鬟们说：「宝姑娘来了。」",
+   "claim": "正说著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-006"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-007",
+   "classification": "explicit",
+   "paragraphLead": "袭人听见，",
+   "excerpt": "袭人听见，知道穿不及中衣，便拿了一床袷纱被替宝玉盖了。",
+   "claim": "袭人听见",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-007"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-008",
+   "classification": "explicit",
+   "paragraphLead": "只见宝钗手里托著一丸药走进来，",
+   "excerpt": "只见宝钗手里托著一丸药走进来，向袭人说道：",
+   "claim": "只见宝钗手里托著一丸药走",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-008"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-009",
+   "classification": "explicit",
+   "paragraphLead": "“晚上把这药用酒研开，",
+   "excerpt": "「晚上把这药用酒研开，替他敷上，把那淤血的热毒散开，可以就好了。」说毕，递与袭人，",
+   "claim": "晚上把这药用酒研开",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-009"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-010",
+   "classification": "explicit",
+   "paragraphLead": "又问道：",
+   "excerpt": "又问道：「这会子可好些？」",
+   "claim": "又问道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-010"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-011",
+   "classification": "explicit",
+   "paragraphLead": "宝玉一面道谢说：",
+   "excerpt": "宝玉一面道谢说：「好了。」",
+   "claim": "宝玉一面道谢说",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-011"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-012",
+   "classification": "explicit",
+   "paragraphLead": "又让坐。",
+   "excerpt": "又让坐。宝钗见他睁开眼说话，不象先时，心中也宽慰了好些，便点头叹道：",
+   "claim": "又让坐",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-012"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-013",
+   "classification": "explicit",
+   "paragraphLead": "“早听人一句话，",
+   "excerpt": "「早听人一句话，也不至今日。别说老太太，太太心疼，就是我们看著，心里也疼。」刚说了半句又忙咽住，",
+   "claim": "早听人一句话",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-013"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-014",
+   "classification": "explicit",
+   "paragraphLead": "自悔说的话急了，",
+   "excerpt": "自悔说的话急了，不觉的就红了脸，低下头来。宝玉听得这话如此亲切稠密，大有深意，忽见他又咽住不往下说，红了脸，低下头只管弄衣带，那一种娇羞怯怯，非可形容得出者，不觉心中大畅，将疼痛早丢在九霄云外，心中自思：",
+   "claim": "自悔说的话急了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-014"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-015",
+   "classification": "explicit",
+   "paragraphLead": "“我不过挨了几下打，",
+   "excerpt": "「我不过挨了几下打，他们一个个就有这些怜惜悲感之态露出，令人可玩可观，可怜可敬。假若我一时竟遭殃横死，他们还不知是何等悲感呢！既是他们这样，我便一时死了，得他们如此，一生事业纵然尽付东流，亦无足叹惜，冥冥之中若不怡然自得，亦可谓糊涂鬼祟矣。…",
+   "claim": "我不过挨了几下打",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-015"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-016",
+   "classification": "explicit",
+   "paragraphLead": "想著，",
+   "excerpt": "想著，只听宝钗问袭人道：",
+   "claim": "想著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-016"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-017",
+   "classification": "explicit",
+   "paragraphLead": "“怎么好好的动了气，",
+   "excerpt": "「怎么好好的动了气，就打起来了？」",
+   "claim": "怎么好好的动了气",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-017"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-018",
+   "classification": "explicit",
+   "paragraphLead": "袭人便把焙茗的话说了出来。",
+   "excerpt": "袭人便把焙茗的话说了出来。宝玉原来还不知道贾环的话，见袭人说出方才知道。因又拉上薛蟠，惟恐宝钗沉心，忙又止住袭人道：",
+   "claim": "袭人便把焙茗的话说了出来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-018"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-019",
+   "classification": "explicit",
+   "paragraphLead": "“薛大哥哥从来不这样的，",
+   "excerpt": "「薛大哥哥从来不这样的，你们不可混猜度。」",
+   "claim": "薛大哥哥从来不这样的",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-019"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-020",
+   "classification": "explicit",
+   "paragraphLead": "宝钗听说，",
+   "excerpt": "宝钗听说，便知道是怕他多心，用话相拦袭人，因心中暗暗想道：",
+   "claim": "宝钗听说",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-020"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-021",
+   "classification": "explicit",
+   "paragraphLead": "“打的这个形象，",
+   "excerpt": "「打的这个形象，疼还顾不过来，还是这样细心，怕得罪了人，可见在我们身上也算是用心了。你既这样用心，何不在外头大事上作工夫，老爷也喜欢了，也不能吃这样亏。但你固然怕我沉心，所以拦袭人的话，难道我就不知我的哥哥素日恣心纵欲，毫无防范的那种心性。…",
+   "claim": "打的这个形象",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-021"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-022",
+   "classification": "explicit",
+   "paragraphLead": "因笑道：",
+   "excerpt": "因笑道：「你们也不必怨这个，怨那个。据我想，到底宝兄弟素日不正，肯和那些人来往，老爷才生气。就是我哥哥说话不防头，一时说出宝兄弟来，也不是有心调唆：一则也是本来的实话，二则他原不理论这些防嫌小事。袭姑娘从小儿只见宝兄弟这么样细心的人，你何尝…",
+   "claim": "因笑道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-022"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-023",
+   "classification": "explicit",
+   "paragraphLead": "袭人因说出薛蟠来，",
+   "excerpt": "袭人因说出薛蟠来，见宝玉拦他的话，早已明白自己说造次了，恐宝钗没意思，听宝钗如此说，更觉羞愧无言。",
+   "claim": "袭人因说出薛蟠来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-023"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-024",
+   "classification": "explicit",
+   "paragraphLead": "宝玉又听宝钗这番话，",
+   "excerpt": "宝玉又听宝钗这番话，一半是堂皇正大，一半是去己疑心，更觉比先畅快了。",
+   "claim": "宝玉又听宝钗这番话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-024"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-025",
+   "classification": "explicit",
+   "paragraphLead": "方欲说话时，",
+   "excerpt": "方欲说话时，只见宝钗起身说道：",
+   "claim": "方欲说话时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-025"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-026",
+   "classification": "explicit",
+   "paragraphLead": "“明儿再来看你，",
+   "excerpt": "「明儿再来看你，你好生养著罢。方才我拿了药来交给袭人，晚上敷上管就好了。」",
+   "claim": "明儿再来看你",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-026"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-027",
+   "classification": "explicit",
+   "paragraphLead": "说著便走出门去。",
+   "excerpt": "说著便走出门去。袭人赶著送出院外，",
+   "claim": "说著便走出门去",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-027"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-028",
+   "classification": "explicit",
+   "paragraphLead": "说：",
+   "excerpt": "说：「姑娘倒费心了。改日宝二爷好了，亲自来谢。」",
+   "claim": "说",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-028"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-029",
+   "classification": "explicit",
+   "paragraphLead": "宝钗回头笑道：",
+   "excerpt": "宝钗回头笑道：「有什么谢处。你只劝他好生静养，别胡思乱想的就好了。不必惊动老太太，太太众人，倘或吹到老爷耳朵里，虽然彼时不怎么样，将来对景，终是要吃亏的。」",
+   "claim": "宝钗回头笑道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-029"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-030",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，一面去了。",
+   "claim": "说著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-030"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-031",
+   "classification": "explicit",
+   "paragraphLead": "袭人抽身回来，",
+   "excerpt": "袭人抽身回来，心内著实感激宝钗。进来见宝玉沉思默默似睡非睡的模样，因而退出房外，自去栉沐。",
+   "claim": "袭人抽身回来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-031"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-032",
+   "classification": "explicit",
+   "paragraphLead": "宝玉默默的躺在床上，",
+   "excerpt": "宝玉默默的躺在床上，无奈臀上作痛，如针挑刀挖一般，更又热如火炙，略展转时，禁不住「嗳哟」之声。",
+   "claim": "宝玉默默的躺在床上",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-032"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-033",
+   "classification": "explicit",
+   "paragraphLead": "那时天色将晚，",
+   "excerpt": "那时天色将晚，因见袭人去了，却有两三个丫鬟伺候，此时并无呼唤之事，因说道：「你们且去梳洗，等我叫时再来。」",
+   "claim": "那时天色将晚",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-033"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-034",
+   "classification": "explicit",
+   "paragraphLead": "众人听了，",
+   "excerpt": "众人听了，也都退出。",
+   "claim": "众人听了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-034"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-035",
+   "classification": "explicit",
+   "paragraphLead": "这里宝玉昏昏默默，",
+   "excerpt": "这里宝玉昏昏默默，只见蒋玉菡走了进来，诉说忠顺府拿他之事，又见金钏儿进来哭说为他投井之情。",
+   "claim": "这里宝玉昏昏默默",
+   "narrativeLayer": "dream",
+   "speaker": null,
+   "appliesTo": [
+    "C34-035"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-036",
+   "classification": "explicit",
+   "paragraphLead": "宝玉半梦半醒，",
+   "excerpt": "宝玉半梦半醒，都不在意。",
+   "claim": "宝玉半梦半醒",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-036"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-037",
+   "classification": "explicit",
+   "paragraphLead": "忽又觉有人推他，",
+   "excerpt": "忽又觉有人推他，恍恍忽忽听得有人悲戚之声。",
+   "claim": "忽又觉有人推他",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-037"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-038",
+   "classification": "explicit",
+   "paragraphLead": "宝玉从梦中惊醒，",
+   "excerpt": "宝玉从梦中惊醒，睁眼一看，不是别人，却是林黛玉。",
+   "claim": "宝玉从梦中惊醒",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-038"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-039",
+   "classification": "explicit",
+   "paragraphLead": "宝玉犹恐是梦，",
+   "excerpt": "宝玉犹恐是梦，忙又将身子欠起来，向脸上细细一认，只见两个眼睛肿的桃儿一般，满面泪光，不是黛玉，却是那个？",
+   "claim": "宝玉犹恐是梦",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-039"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-040",
+   "classification": "explicit",
+   "paragraphLead": "宝玉还欲看时，",
+   "excerpt": "宝玉还欲看时，怎奈下半截疼痛难忍，支持不住，便「嗳哟」一声，仍就倒下，叹了一声，",
+   "claim": "宝玉还欲看时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-040"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-041",
+   "classification": "explicit",
+   "paragraphLead": "说道：",
+   "excerpt": "说道：「你又做什么跑来！虽说太阳落下去，那地上的余气未散，走两趟又要受了暑，怎么得了！。我虽然挨了打，并不觉疼痛。我这个样儿，只装出来哄他们，好在外头布散与老爷听，其实是假的。你不可认真。」",
+   "claim": "说道",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-041"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-042",
+   "classification": "explicit",
+   "paragraphLead": "此时林黛玉虽不是嚎啕大哭，",
+   "excerpt": "此时林黛玉虽不是嚎啕大哭，然越是这等无声之泣，气噎喉堵，更觉得利害。",
+   "claim": "此时林黛玉虽不是嚎啕大哭",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-042"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-043",
+   "classification": "explicit",
+   "paragraphLead": "听了宝玉这番话，",
+   "excerpt": "听了宝玉这番话，心中虽然有万句言语，只是不能说得。半日，",
+   "claim": "听了宝玉这番话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-043"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-044",
+   "classification": "explicit",
+   "paragraphLead": "方抽抽噎噎的说道：",
+   "excerpt": "方抽抽噎噎的说道：「你从此可都改了罢！」",
+   "claim": "方抽抽噎噎的说道",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-044"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-045",
+   "classification": "explicit",
+   "paragraphLead": "宝玉听说，",
+   "excerpt": "宝玉听说，便长叹一声道：「你放心，别说这样话。就便为这些人死了，也是情愿的！」",
+   "claim": "宝玉听说",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-045"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-046",
+   "classification": "explicit",
+   "paragraphLead": "一句话未了，",
+   "excerpt": "一句话未了，只见院外人说：「二奶奶来了。」",
+   "claim": "一句话未了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-046"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-047",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉便知是凤姐来了，",
+   "excerpt": "林黛玉便知是凤姐来了，连忙立起身说道：",
+   "claim": "林黛玉便知是凤姐来了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-047"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-048",
+   "classification": "explicit",
+   "paragraphLead": "“我从后院子去罢，",
+   "excerpt": "「我从后院子去罢，回来再来。」",
+   "claim": "我从后院子去罢",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-048"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-049",
+   "classification": "explicit",
+   "paragraphLead": "宝玉一把拉住道：",
+   "excerpt": "宝玉一把拉住道：「这可奇了，好好的怎么怕起他来。」",
+   "claim": "宝玉一把拉住道",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-049"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-050",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉急的跺脚，",
+   "excerpt": "林黛玉急的跺脚，悄悄的说道：「你瞧瞧我的眼睛，又该他取笑开心呢。」",
+   "claim": "林黛玉急的跺脚",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-050"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-051",
+   "classification": "explicit",
+   "paragraphLead": "宝玉听说赶忙的放手。",
+   "excerpt": "宝玉听说赶忙的放手。黛玉三步两步转过床后，出后院而去。",
+   "claim": "宝玉听说赶忙的放手",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-051"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-052",
+   "classification": "explicit",
+   "paragraphLead": "凤姐从前头已进来了，",
+   "excerpt": "凤姐从前头已进来了，问宝玉：「可好些了？想什么吃，叫人往我那里取去。」",
+   "claim": "凤姐从前头已进来了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-052"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-053",
+   "classification": "explicit",
+   "paragraphLead": "接著，",
+   "excerpt": "接著，薛姨妈又来了。",
+   "claim": "接著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-053"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-054",
+   "classification": "explicit",
+   "paragraphLead": "一时贾母又打发了人来。",
+   "excerpt": "一时贾母又打发了人来。",
+   "claim": "一时贾母又打发了人来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-054"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-055",
+   "classification": "explicit",
+   "paragraphLead": "至掌灯时分，",
+   "excerpt": "至掌灯时分，宝玉只喝了两口汤，便昏昏沉沉的睡去。",
+   "claim": "至掌灯时分",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-055"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-056",
+   "classification": "explicit",
+   "paragraphLead": "接著，",
+   "excerpt": "接著，周瑞媳妇，吴新登媳妇，郑好时媳妇这几个有年纪常往来的，听见宝玉挨了打，也都进来。",
+   "claim": "接著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-056"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-057",
+   "classification": "explicit",
+   "paragraphLead": "袭人忙迎出来，",
+   "excerpt": "袭人忙迎出来，悄悄的笑道：「婶婶们来迟了一步，二爷才睡著了。」",
+   "claim": "袭人忙迎出来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-057"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-058",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，一面带他们到那边房里坐了，倒茶与他们吃。那几个媳妇子都悄悄的坐了一回，",
+   "claim": "说著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-058"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-059",
+   "classification": "explicit",
+   "paragraphLead": "向袭人说：",
+   "excerpt": "向袭人说：「等二爷醒了，你替我们说罢。」",
+   "claim": "向袭人说",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-059"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-060",
+   "classification": "explicit",
+   "paragraphLead": "袭人答应了，",
+   "excerpt": "袭人答应了，送他们出去。刚要回来，",
+   "claim": "袭人答应了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-060"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-061",
+   "classification": "explicit",
+   "paragraphLead": "只见王夫人使个婆子来，",
+   "excerpt": "只见王夫人使个婆子来，口称「太太叫一个跟二爷的人呢。」袭人见说，",
+   "claim": "只见王夫人使个婆子来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-061"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-062",
+   "classification": "explicit",
+   "paragraphLead": "想了一想，",
+   "excerpt": "想了一想，便回身悄悄的告诉晴雯、麝月、檀云、秋纹等说：「太太叫人，你们好生在房里，我去了就来。」说毕，",
+   "claim": "想了一想",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-062"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-063",
+   "classification": "explicit",
+   "paragraphLead": "同那婆子一径出了园子，",
+   "excerpt": "同那婆子一径出了园子，来至上房。",
+   "claim": "同那婆子一径出了园子",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-063"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-064",
+   "classification": "explicit",
+   "paragraphLead": "王夫人正坐在凉榻上摇著芭蕉扇子，",
+   "excerpt": "王夫人正坐在凉榻上摇著芭蕉扇子，见他来了，说：",
+   "claim": "王夫人正坐在凉榻上摇著芭",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-064"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-065",
+   "classification": "explicit",
+   "paragraphLead": "“不管叫个谁来也罢了。",
+   "excerpt": "「不管叫个谁来也罢了。你又丢下他来了，谁伏侍他呢？」",
+   "claim": "不管叫个谁来也罢了",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-065"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-066",
+   "classification": "explicit",
+   "paragraphLead": "袭人见说，",
+   "excerpt": "袭人见说，连忙陪笑回道：「二爷才睡安稳了，那四五个丫头如今也好了，会伏侍二爷了，太太请放心。恐怕太太有什么话吩咐，打发他们来，一时听不明白，倒耽误了。」",
+   "claim": "袭人见说",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-066"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-067",
+   "classification": "explicit",
+   "paragraphLead": "王夫人道：",
+   "excerpt": "王夫人道：「也没甚话，白问问他这会子疼的怎么样。」",
+   "claim": "王夫人道",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-067"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-068",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「宝姑娘送去的药，我给二爷敷上了，比先好些了。先疼的躺不稳，这会子都睡沉了，可见好些了。」",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-068"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-069",
+   "classification": "explicit",
+   "paragraphLead": "王夫人又问：",
+   "excerpt": "王夫人又问：「吃了什么没有？」",
+   "claim": "王夫人又问",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-069"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-070",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「老太太给的一碗汤，喝了两口，只嚷干喝，要吃酸梅汤。我想著酸梅是个收敛的东西，才刚挨了打，又不许叫喊，自然急的那热毒热血未免不存在心里，倘或吃下这个去激在心里，再弄出大病来，可怎么样呢。因此我劝了半天才没吃，只拿那糖腌的玫瑰卤子和了…",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-070"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-071",
+   "classification": "explicit",
+   "paragraphLead": "王夫人道：",
+   "excerpt": "王夫人道：「嗳哟，你不该早来和我说。前儿有人送了两瓶子香露来，原要给他点子的，我怕他胡糟踏了，就没给。既是他嫌那些玫瑰膏子絮烦，把这个拿两瓶子去。一碗水里只用挑一茶匙儿，就香的了不得呢。」",
+   "claim": "王夫人道",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-071"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-072",
+   "classification": "explicit",
+   "paragraphLead": "说著就唤彩云来，”",
+   "excerpt": "说著就唤彩云来，」把前儿的那几瓶香露拿了来。」",
+   "claim": "说著就唤彩云来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-072"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-073",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「只拿两瓶来罢，多了也白糟踏。等不够再要，再来取也是一样。」",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-073"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-074",
+   "classification": "explicit",
+   "paragraphLead": "彩云听说，",
+   "excerpt": "彩云听说，去了半日，果然拿了两瓶来，付与袭人。",
+   "claim": "彩云听说",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-074"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-075",
+   "classification": "explicit",
+   "paragraphLead": "袭人看时，",
+   "excerpt": "袭人看时，只见两个玻璃小瓶，却有三寸大小，上面螺丝银盖，鹅黄笺上写著「木樨清露」，那一个写著「玫瑰清露」袭人笑道：",
+   "claim": "袭人看时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-075"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-076",
+   "classification": "explicit",
+   "paragraphLead": "“好金贵东西！",
+   "excerpt": "「好金贵东西！这么个小瓶子，能有多少？」",
+   "claim": "好金贵东西",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-076"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-077",
+   "classification": "explicit",
+   "paragraphLead": "王夫人道：",
+   "excerpt": "王夫人道：「那是进上的，你没看见鹅黄笺子？你好生替他收著，别糟踏了。」",
+   "claim": "王夫人道",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-077"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-078",
+   "classification": "explicit",
+   "paragraphLead": "袭人答应著，",
+   "excerpt": "袭人答应著，方要走时，王夫人又叫：「站著，我想起一句话来问你。」袭人忙又回来。",
+   "claim": "袭人答应著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-078"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-079",
+   "classification": "explicit",
+   "paragraphLead": "王夫人见房内无人，",
+   "excerpt": "王夫人见房内无人，便问道：",
+   "claim": "王夫人见房内无人",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-079"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-080",
+   "classification": "explicit",
+   "paragraphLead": "“我恍惚听见宝玉今儿挨打，",
+   "excerpt": "「我恍惚听见宝玉今儿挨打，是环儿在老爷跟前说了什么话。你可听见这个了？你要听见，告诉我听听，我也不吵出来教人知道是你说的。」",
+   "claim": "我恍惚听见宝玉今儿挨打",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-080"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-081",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「我倒没听见这话，为二爷霸占著戏子，人家来和老爷要，为这个打的。」",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-081"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-082",
+   "classification": "explicit",
+   "paragraphLead": "王夫人摇头说道：",
+   "excerpt": "王夫人摇头说道：「也为这个，还有别的原故。」",
+   "claim": "王夫人摇头说道",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-082"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-083",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「别的原故实在不知道了。我今儿在太太跟前大胆说句不知好歹的话。论理……」说了半截忙又咽住。",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-083"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-084",
+   "classification": "explicit",
+   "paragraphLead": "王夫人道：",
+   "excerpt": "王夫人道：「你只管说。」",
+   "claim": "王夫人道",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-084"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-085",
+   "classification": "explicit",
+   "paragraphLead": "袭人笑道：",
+   "excerpt": "袭人笑道：「太太别生气，我就说了。」",
+   "claim": "袭人笑道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-085"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-086",
+   "classification": "explicit",
+   "paragraphLead": "王夫人道：",
+   "excerpt": "王夫人道：「我有什么生气的，你只管说来。」",
+   "claim": "王夫人道",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-086"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-087",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「论理，我们二爷也须得老爷教训两顿。若老爷再不管，将来不知做出什么事来呢。」",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-087"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-088",
+   "classification": "explicit",
+   "paragraphLead": "王夫人一闻此言，",
+   "excerpt": "王夫人一闻此言，便合掌念声」阿弥陀佛」，由不得赶著袭人叫了一声：",
+   "claim": "王夫人一闻此言",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-088"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-089",
+   "classification": "explicit",
+   "paragraphLead": "“我的儿，",
+   "excerpt": "「我的儿，亏了你也明白，这话和我的心一样。我何曾不知道管儿子，先时你珠大爷在，我是怎么样管他，难道我如今倒不知管儿子了？只是有个原故：如今我想，我已经快五十岁的人，通共剩了他一个，他又长的单弱，况且老太太宝贝似的，若管紧了他，倘或再有个好歹…",
+   "claim": "我的儿",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-089"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-090",
+   "classification": "explicit",
+   "paragraphLead": "说著，",
+   "excerpt": "说著，由不得滚下泪来。",
+   "claim": "说著",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-090"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-091",
+   "classification": "explicit",
+   "paragraphLead": "袭人见王夫人这般悲感，",
+   "excerpt": "袭人见王夫人这般悲感，自己也不觉伤了心，陪著落泪。",
+   "claim": "袭人见王夫人这般悲感",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-091"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-092",
+   "classification": "explicit",
+   "paragraphLead": "又道：",
+   "excerpt": "又道：「二爷是太太养的，岂不心疼。便是我们做下人的伏侍一场，大家落个平安，也算是造化了，要这样起来，连平安都不能了。那一日那一时我不劝二爷，只是再劝不醒。偏生那些人又肯亲近他，也怨不得他这样，总是我们劝的倒不好了。今儿太太提起这话来，我还记…",
+   "claim": "又道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-092"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-093",
+   "classification": "explicit",
+   "paragraphLead": "王夫人听了这话内有因，",
+   "excerpt": "王夫人听了这话内有因，忙问道：",
+   "claim": "王夫人听了这话内有因",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-093"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-094",
+   "classification": "explicit",
+   "paragraphLead": "“我的儿，",
+   "excerpt": "「我的儿，你有话只管说。近来我因听见众人背前背后都夸你，我只说你不过是在宝玉身上留心，或是诸人跟前和气，这些小意思好，所以将你和老姨娘一体行事。谁知你方才和我说的话全是大道理，正和我的想头一样。你有什么只管说什么，只别教别人知道就是了。」",
+   "claim": "我的儿",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-094"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-095",
+   "classification": "explicit",
+   "paragraphLead": "袭人道：",
+   "excerpt": "袭人道：「我也没什么别的说。我只想著讨太太一个示下，怎么变个法儿，以后竟还教二爷搬出园外来住就好了。」",
+   "claim": "袭人道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-095"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-096",
+   "classification": "explicit",
+   "paragraphLead": "王夫人听了，",
+   "excerpt": "王夫人听了，吃一大惊，忙拉了袭人的手问道：",
+   "claim": "王夫人听了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-096"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-097",
+   "classification": "explicit",
+   "paragraphLead": "“宝玉难道和谁作怪了不成？”",
+   "excerpt": "「宝玉难道和谁作怪了不成？」",
+   "claim": "宝玉难道和谁作怪了不成",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-097"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-098",
+   "classification": "explicit",
+   "paragraphLead": "袭人连忙回道：",
+   "excerpt": "袭人连忙回道：「太太别多心，并没有这话。这不过是我的小见识。如今二爷也大了，里头姑娘们也大了，况且林姑娘宝姑娘又是两姨姑表姊妹，虽说是姊妹们，到底是男女之分，日夜一处起坐不方便，由不得叫人悬心，便是外人看著，也不像一家子的事，俗语说的『没事…",
+   "claim": "袭人连忙回道",
+   "narrativeLayer": "present",
+   "speaker": "xiren",
+   "appliesTo": [
+    "C34-098"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-099",
+   "classification": "explicit",
+   "paragraphLead": "王夫人听了这话，",
+   "excerpt": "王夫人听了这话，如雷轰电掣的一般，正触了金钏儿之事，心内越发感爱袭人不尽，忙笑道：",
+   "claim": "王夫人听了这话",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-099"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-100",
+   "classification": "explicit",
+   "paragraphLead": "“我的儿，",
+   "excerpt": "「我的儿，你竟有这个心胸，想的这样周全！我何曾又不想到这里，只是这几次有事就忘了。你今儿这一番话提醒了我。难为你成全我娘儿两个声名体面，真真我竟不知道你这样好。罢了，你且去罢，我自有道理。只是还有一句话：你今既说了这样的话，我就把他交给你了…",
+   "claim": "我的儿",
+   "narrativeLayer": "present",
+   "speaker": "wang",
+   "appliesTo": [
+    "C34-100"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-101",
+   "classification": "explicit",
+   "paragraphLead": "袭人连连答应著去了。",
+   "excerpt": "袭人连连答应著去了。回来正值宝玉睡醒，袭人回明香露之事。",
+   "claim": "袭人连连答应著去了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-101"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-102",
+   "classification": "explicit",
+   "paragraphLead": "宝玉喜不自禁，",
+   "excerpt": "宝玉喜不自禁，即令调来尝试，果然香妙非常。",
+   "claim": "宝玉喜不自禁",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-102"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-103",
+   "classification": "explicit",
+   "paragraphLead": "因心下记挂著黛玉，",
+   "excerpt": "因心下记挂著黛玉，满心里要打发人去，只是怕袭人，便设一法，先使袭人往宝钗那里去借书。",
+   "claim": "因心下记挂著黛玉",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-103"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-104",
+   "classification": "explicit",
+   "paragraphLead": "袭人去了，",
+   "excerpt": "袭人去了，宝玉便命晴雯来吩咐道：",
+   "claim": "袭人去了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-104"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-105",
+   "classification": "explicit",
+   "paragraphLead": "“你到林姑娘那里看看他做什么呢。",
+   "excerpt": "「你到林姑娘那里看看他做什么呢。他要问我，只说我好了。」",
+   "claim": "你到林姑娘那里看看他做什",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-105"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-106",
+   "classification": "explicit",
+   "paragraphLead": "晴雯道：",
+   "excerpt": "晴雯道：「白眉赤眼，做什么去呢？到底说句话儿，也象一件事。」",
+   "claim": "晴雯道",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C34-106"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-107",
+   "classification": "explicit",
+   "paragraphLead": "宝玉道：",
+   "excerpt": "宝玉道：「没有什么可说的。」",
+   "claim": "宝玉道",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-107"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-108",
+   "classification": "explicit",
+   "paragraphLead": "晴雯道：",
+   "excerpt": "晴雯道：「若不然，或是送件东西，或是取件东西，不然我去了怎么搭讪呢？」",
+   "claim": "晴雯道",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C34-108"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-109",
+   "classification": "explicit",
+   "paragraphLead": "宝玉想了一想，",
+   "excerpt": "宝玉想了一想，便伸手拿了两条手帕子撂与晴雯，",
+   "claim": "宝玉想了一想",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-109"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-110",
+   "classification": "explicit",
+   "paragraphLead": "笑道：",
+   "excerpt": "笑道：「也罢，就说我叫你送这个给他去了。」",
+   "claim": "笑道",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-110"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-111",
+   "classification": "explicit",
+   "paragraphLead": "晴雯道：",
+   "excerpt": "晴雯道：「这又奇了。他要这半新不旧的两条手帕子？他又要恼了，说你打趣他。」",
+   "claim": "晴雯道",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C34-111"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-112",
+   "classification": "explicit",
+   "paragraphLead": "宝玉笑道：",
+   "excerpt": "宝玉笑道：「你放心，他自然知道。」",
+   "claim": "宝玉笑道",
+   "narrativeLayer": "present",
+   "speaker": "baoyu",
+   "appliesTo": [
+    "C34-112"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-113",
+   "classification": "explicit",
+   "paragraphLead": "晴雯听了，",
+   "excerpt": "晴雯听了，只得拿了帕子往潇湘馆来。只见春纤正在栏杆上晾手帕子，",
+   "claim": "晴雯听了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-113"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-114",
+   "classification": "explicit",
+   "paragraphLead": "见他进来，",
+   "excerpt": "见他进来，忙摆手儿，说：「睡下了。」",
+   "claim": "见他进来",
+   "narrativeLayer": "present",
+   "speaker": "maid",
+   "appliesTo": [
+    "C34-114"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-115",
+   "classification": "explicit",
+   "paragraphLead": "晴雯走进来，",
+   "excerpt": "晴雯走进来，满屋魆黑。并未点灯。黛玉已睡在床上，问是谁。",
+   "claim": "晴雯走进来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-115"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-116",
+   "classification": "explicit",
+   "paragraphLead": "晴雯忙答道：",
+   "excerpt": "晴雯忙答道：「晴雯。」",
+   "claim": "晴雯忙答道",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C34-116"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-117",
+   "classification": "explicit",
+   "paragraphLead": "黛玉道：",
+   "excerpt": "黛玉道：「做什么？」",
+   "claim": "黛玉道",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-117"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-118",
+   "classification": "explicit",
+   "paragraphLead": "晴雯道：",
+   "excerpt": "晴雯道：「二爷送手帕子来给姑娘。」",
+   "claim": "晴雯道",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C34-118"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-119",
+   "classification": "explicit",
+   "paragraphLead": "黛玉听了，",
+   "excerpt": "黛玉听了，心中发闷，暗想：「做什么送手帕子来给我？」因问：",
+   "claim": "黛玉听了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-119"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-120",
+   "classification": "explicit",
+   "paragraphLead": "“这帕子是谁送他的？",
+   "excerpt": "「这帕子是谁送他的？必是上好的，叫他留著送别人去罢，我这会子不用这个。」",
+   "claim": "这帕子是谁送他的",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-120"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-121",
+   "classification": "explicit",
+   "paragraphLead": "晴雯笑道：",
+   "excerpt": "晴雯笑道：「不是新的，就是家常旧的。」",
+   "claim": "晴雯笑道",
+   "narrativeLayer": "present",
+   "speaker": "qingwen",
+   "appliesTo": [
+    "C34-121"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-122",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉听见，",
+   "excerpt": "林黛玉听见，越发闷住，著实细心搜求，思忖一时，方大悟过来，连忙说：",
+   "claim": "林黛玉听见",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-122"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-123",
+   "classification": "explicit",
+   "paragraphLead": "“放下，",
+   "excerpt": "「放下，去罢。」",
+   "claim": "放下",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-123"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-124",
+   "classification": "explicit",
+   "paragraphLead": "晴雯听了，",
+   "excerpt": "晴雯听了，只得放下，抽身回去，一路盘算，不解何意。",
+   "claim": "晴雯听了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-124"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-125",
+   "classification": "explicit",
+   "paragraphLead": "这里林黛玉体贴出手帕子的意思来，",
+   "excerpt": "这里林黛玉体贴出手帕子的意思来，不觉神魂驰荡：",
+   "claim": "这里林黛玉体贴出手帕子的",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-125"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-126",
+   "classification": "explicit",
+   "paragraphLead": "宝玉这番苦心，",
+   "excerpt": "宝玉这番苦心，能领会我这番苦意，又令我可喜，我这番苦意，不知将来如何，又令我可悲，忽然好好的送两块旧帕子来，若不是领我深意，单看了这帕子，又令我可笑，再想令人私相传递与我，又可惧，我自己每每好哭，想来也无味，又令我可愧。",
+   "claim": "宝玉这番苦心",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-126"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-127",
+   "classification": "explicit",
+   "paragraphLead": "如此左思右想，",
+   "excerpt": "如此左思右想，一时五内沸然炙起。黛玉由不得余意绵缠，",
+   "claim": "如此左思右想",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-127"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-128",
+   "classification": "explicit",
+   "paragraphLead": "令掌灯，",
+   "excerpt": "令掌灯，也想不起嫌疑避讳等事，便向案上研墨蘸笔，便向那两块旧帕子上走笔写道：",
+   "claim": "令掌灯",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-128"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-129",
+   "classification": "explicit",
+   "paragraphLead": "眼空蓄泪泪空垂，",
+   "excerpt": "眼空蓄泪泪空垂，暗洒闲抛却为谁？尺幅鲛鮹劳解赠，叫人焉得不伤悲！",
+   "claim": "眼空蓄泪泪空垂",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-129"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-130",
+   "classification": "explicit",
+   "paragraphLead": "其二",
+   "excerpt": "其二",
+   "claim": "其二",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-130"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-131",
+   "classification": "explicit",
+   "paragraphLead": "抛珠滚玉只偷潸，",
+   "excerpt": "抛珠滚玉只偷潸，镇日无心镇日闲，枕上袖边难拂拭，任他点点与斑斑。",
+   "claim": "抛珠滚玉只偷潸",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-131"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-132",
+   "classification": "explicit",
+   "paragraphLead": "其三",
+   "excerpt": "其三",
+   "claim": "其三",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-132"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-133",
+   "classification": "explicit",
+   "paragraphLead": "彩线难收面上珠，",
+   "excerpt": "彩线难收面上珠，湘江旧迹已模糊，窗前亦有千竿竹，不识香痕渍也无？",
+   "claim": "彩线难收面上珠",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-133"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-134",
+   "classification": "explicit",
+   "paragraphLead": "林黛玉还要往下写时，",
+   "excerpt": "林黛玉还要往下写时，觉得浑身火热，面上作烧，走至镜台揭起锦袱一照，",
+   "claim": "林黛玉还要往下写时",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-134"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-135",
+   "classification": "explicit",
+   "paragraphLead": "只见腮上通红，",
+   "excerpt": "只见腮上通红，自羡压倒桃花，却不知病由此萌。",
+   "claim": "只见腮上通红",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-135"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-136",
+   "classification": "explicit",
+   "paragraphLead": "一时方上床睡去，",
+   "excerpt": "一时方上床睡去，犹拿著那帕子思索，不在话下。",
+   "claim": "一时方上床睡去",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-136"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-137",
+   "classification": "explicit",
+   "paragraphLead": "却说袭人来见宝钗，",
+   "excerpt": "却说袭人来见宝钗，谁知宝钗不在园内，往他母亲那里去了，袭人便空手回来。等至二更，宝钗方回来。",
+   "claim": "却说袭人来见宝钗",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-137"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-138",
+   "classification": "explicit",
+   "paragraphLead": "原来宝钗素知薛蟠情性，",
+   "excerpt": "原来宝钗素知薛蟠情性，心中已有一半疑是薛蟠调唆了人来告宝玉的，谁知又听袭人说出来，越发信了。究竟袭人是听焙茗说的，那焙茗也是私心窥度，并未据实，竟认准是他说的。那薛蟠都因素日有这个名声，其实这一次却不是他干的，被人生生的一口咬死是他，有口难…",
+   "claim": "原来宝钗素知薛蟠情性",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-138"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-139",
+   "classification": "explicit",
+   "paragraphLead": "这日正从外头吃了酒回来，",
+   "excerpt": "这日正从外头吃了酒回来，见过母亲，只见宝钗在这里，说了几句闲话，",
+   "claim": "这日正从外头吃了酒回来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-139"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-140",
+   "classification": "explicit",
+   "paragraphLead": "因问：",
+   "excerpt": "因问：「听见宝兄弟吃了亏，是为什么？」",
+   "claim": "因问",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-140"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-141",
+   "classification": "explicit",
+   "paragraphLead": "薛姨妈正为这个不自在，",
+   "excerpt": "薛姨妈正为这个不自在，见他问时，便咬著牙道：",
+   "claim": "薛姨妈正为这个不自在",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-141"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-142",
+   "classification": "explicit",
+   "paragraphLead": "“不知好歹的东西，",
+   "excerpt": "「不知好歹的东西，都是你闹的，你还有脸来问！」",
+   "claim": "不知好歹的东西",
+   "narrativeLayer": "present",
+   "speaker": "xueyima",
+   "appliesTo": [
+    "C34-142"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-143",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠见说，",
+   "excerpt": "薛蟠见说，便怔了，忙问道：",
+   "claim": "薛蟠见说",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-143"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-144",
+   "classification": "explicit",
+   "paragraphLead": "“我何尝闹什么？”",
+   "excerpt": "「我何尝闹什么？」",
+   "claim": "我何尝闹什么",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-144"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-145",
+   "classification": "explicit",
+   "paragraphLead": "薛姨妈道：",
+   "excerpt": "薛姨妈道：「你还装憨呢！人人都知道是你说的，还赖呢。」",
+   "claim": "薛姨妈道",
+   "narrativeLayer": "present",
+   "speaker": "xueyima",
+   "appliesTo": [
+    "C34-145"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-146",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠道：",
+   "excerpt": "薛蟠道：「人人说我杀了人，也就信了罢？」",
+   "claim": "薛蟠道",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-146"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-147",
+   "classification": "explicit",
+   "paragraphLead": "薛姨妈道：",
+   "excerpt": "薛姨妈道：「连你妹妹都知道是你说的，难道他也赖你不成？」",
+   "claim": "薛姨妈道",
+   "narrativeLayer": "present",
+   "speaker": "xueyima",
+   "appliesTo": [
+    "C34-147"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-148",
+   "classification": "explicit",
+   "paragraphLead": "宝钗忙劝道：",
+   "excerpt": "宝钗忙劝道：「妈和哥哥且别叫喊，消消停停的，就有个青红皂白了。」",
+   "claim": "宝钗忙劝道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-148"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-149",
+   "classification": "explicit",
+   "paragraphLead": "因向薛蟠道：",
+   "excerpt": "因向薛蟠道：「是你说的也罢，不是你说的也罢，事情也过去了，不必较证，倒把小事儿弄大了。我只劝你从此以后在外头少去胡闹，少管别人的事。天天一处大家胡逛，你是个不防头的人，过后儿没事就罢了。倘或有事，不是你干的，人人都也疑惑是你干的，不用说别人…",
+   "claim": "因向薛蟠道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-149"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-150",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠本是个心直口快的人，",
+   "excerpt": "薛蟠本是个心直口快的人，一生见不得这样藏头露尾的事，又见宝钗劝他不要逛去，他母亲又说他犯舌，宝玉之打是他治的，早已急的乱跳，赌身发誓的分辩。",
+   "claim": "薛蟠本是个心直口快的人",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-150"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-151",
+   "classification": "explicit",
+   "paragraphLead": "又骂众人：",
+   "excerpt": "又骂众人：「谁这样赃派我？我把那囚攮的牙敲了才罢！分明是为打了宝玉，没的献勤儿，拿我来作幌子。难道宝玉是天王？他父亲打他一顿，一家子定要闹几天。那一回为他不好，姨爹打了他两下子，过后老太太不知怎么知道了，说是珍大哥哥治的，好好的叫了去骂了一…",
+   "claim": "又骂众人",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-151"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-152",
+   "classification": "explicit",
+   "paragraphLead": "一面嚷，",
+   "excerpt": "一面嚷，一面抓起一根门闩来就跑。",
+   "claim": "一面嚷",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-152"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-153",
+   "classification": "explicit",
+   "paragraphLead": "慌的薛姨妈一把抓住，",
+   "excerpt": "慌的薛姨妈一把抓住，骂道：",
+   "claim": "慌的薛姨妈一把抓住",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-153"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-154",
+   "classification": "explicit",
+   "paragraphLead": "“作死的孽障，",
+   "excerpt": "「作死的孽障，你打谁去？你先打我来！」",
+   "claim": "作死的孽障",
+   "narrativeLayer": "present",
+   "speaker": "xueyima",
+   "appliesTo": [
+    "C34-154"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-155",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠急的眼似铜铃一般，",
+   "excerpt": "薛蟠急的眼似铜铃一般，嚷道：",
+   "claim": "薛蟠急的眼似铜铃一般",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-155"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-156",
+   "classification": "explicit",
+   "paragraphLead": "“何苦来！",
+   "excerpt": "「何苦来！又不叫我去，又好好的赖我。将来宝玉活一日，我担一日的口舌，不如大家死了清净。」",
+   "claim": "何苦来",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-156"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-157",
+   "classification": "explicit",
+   "paragraphLead": "宝钗忙也上前劝道：",
+   "excerpt": "宝钗忙也上前劝道：",
+   "claim": "宝钗忙也上前劝道",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-157"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-158",
+   "classification": "explicit",
+   "paragraphLead": "“你忍耐些儿罢。",
+   "excerpt": "「你忍耐些儿罢。妈急的这个样儿，你不说来劝妈，你还反闹的这样。别说是妈，便是旁人来劝你，也为你好，倒把你的性子劝上来了。」",
+   "claim": "你忍耐些儿罢",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-158"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-159",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠道：",
+   "excerpt": "薛蟠道：「这会子又说这话。都是你说的！」",
+   "claim": "薛蟠道",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-159"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-160",
+   "classification": "explicit",
+   "paragraphLead": "宝钗道：",
+   "excerpt": "宝钗道：「你只怨我说，再不怨你顾前不顾后的形景。」",
+   "claim": "宝钗道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-160"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-161",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠道：",
+   "excerpt": "薛蟠道：「你只会怨我顾前不顾后，你怎么不怨宝玉外头招风惹草的那个样子！别说多的，只拿前儿琪官的事比给你们听：那琪官，我们见过十来次的，我并未和他说一句亲热话，怎么前儿他见了，连姓名还不知道，就把汗巾儿给他了？难道这也是我说的不成？」",
+   "claim": "薛蟠道",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-161"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-162",
+   "classification": "explicit",
+   "paragraphLead": "薛姨妈和宝钗急的说道：",
+   "excerpt": "薛姨妈和宝钗急的说道：「还提这个！可不是为这个打他呢。可见是你说的了。」",
+   "claim": "薛姨妈和宝钗急的说道",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-162"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-163",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠道：",
+   "excerpt": "薛蟠道：「真真的气死人了！赖我说的我不恼，我只为一个宝玉闹的这样天翻地覆的。」",
+   "claim": "薛蟠道",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-163"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-164",
+   "classification": "explicit",
+   "paragraphLead": "宝钗道：",
+   "excerpt": "宝钗道：「谁闹了？你先持刀动杖的闹起来，倒说别人闹。」",
+   "claim": "宝钗道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-164"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-165",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠见宝钗说的话句句有理，",
+   "excerpt": "薛蟠见宝钗说的话句句有理，难以驳正，比母亲的话反难回答，因此便要设法拿话堵回他去，就无人敢拦自己的话了，也因正在气头上，未曾想话之轻重，便说道：",
+   "claim": "薛蟠见宝钗说的话句句有理",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-165"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-166",
+   "classification": "explicit",
+   "paragraphLead": "“好妹妹，",
+   "excerpt": "「好妹妹，你不用和我闹，我早知道你的心了。从先妈和我说，你这金要拣有玉的才可正配，你留了心。见宝玉有那劳什骨子，你自然如今行动护著他。」",
+   "claim": "好妹妹",
+   "narrativeLayer": "present",
+   "speaker": "xuepan",
+   "appliesTo": [
+    "C34-166"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-167",
+   "classification": "explicit",
+   "paragraphLead": "话未说了，",
+   "excerpt": "话未说了，把个宝钗气怔了，",
+   "claim": "话未说了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-167"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-168",
+   "classification": "explicit",
+   "paragraphLead": "拉著薛姨妈哭道：",
+   "excerpt": "拉著薛姨妈哭道：「妈妈你听，哥哥说的是什么话！」",
+   "claim": "拉著薛姨妈哭道",
+   "narrativeLayer": "present",
+   "speaker": "baochai",
+   "appliesTo": [
+    "C34-168"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-169",
+   "classification": "explicit",
+   "paragraphLead": "薛蟠见妹妹哭了，",
+   "excerpt": "薛蟠见妹妹哭了，便知自己冒撞了，便赌气走到自己房里安歇不提。",
+   "claim": "薛蟠见妹妹哭了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-169"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-170",
+   "classification": "explicit",
+   "paragraphLead": "这里薛姨妈气的乱战，",
+   "excerpt": "这里薛姨妈气的乱战，一面又劝宝钗道：「你素日知那孽障说话没道理，明儿我叫他给你陪不是。」",
+   "claim": "这里薛姨妈气的乱战",
+   "narrativeLayer": "present",
+   "speaker": "xueyima",
+   "appliesTo": [
+    "C34-170"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-171",
+   "classification": "explicit",
+   "paragraphLead": "宝钗满心委屈气忿，",
+   "excerpt": "宝钗满心委屈气忿，待要怎样，又怕他母亲不安，少不得含泪别了母亲，各自回来，到房里整哭了一夜。",
+   "claim": "宝钗满心委屈气忿",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-171"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-172",
+   "classification": "explicit",
+   "paragraphLead": "次日早起来，",
+   "excerpt": "次日早起来，也无心梳洗，胡乱整理整理，便出来瞧母亲。可巧遇见林黛玉独立在花阴之下，",
+   "claim": "次日早起来",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-172"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-173",
+   "classification": "explicit",
+   "paragraphLead": "问他那里去。",
+   "excerpt": "问他那里去。薛宝钗因说「家去」，口里说著，便只管走。",
+   "claim": "问他那里去",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-173"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-174",
+   "classification": "explicit",
+   "paragraphLead": "黛玉见他无精打采的去了，",
+   "excerpt": "黛玉见他无精打采的去了，又见眼上有哭泣之状，大非往日可比，便在后面笑道：",
+   "claim": "黛玉见他无精打采的去了",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-174"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-175",
+   "classification": "explicit",
+   "paragraphLead": "“姐姐也自保重些儿。",
+   "excerpt": "「姐姐也自保重些儿。就是哭出两缸眼泪来，也医不好棒疮。」",
+   "claim": "姐姐也自保重些儿",
+   "narrativeLayer": "present",
+   "speaker": "daiyu",
+   "appliesTo": [
+    "C34-175"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-176",
+   "classification": "explicit",
+   "paragraphLead": "不知宝钗如何答对，",
+   "excerpt": "不知宝钗如何答对，且听下回分解。",
+   "claim": "不知宝钗如何答对",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-176"
+   ],
+   "designDecision": null,
+   "uncertainty": null
+  },
+  {
+   "id": "C34-D1",
+   "classification": "design",
+   "paragraphLead": "这里宝玉昏昏默默，",
+   "excerpt": null,
+   "claim": "梦中出现的蒋玉菡与金钏儿不登台，按叙述层 dream 呈现",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-035",
+    "C34-036",
+    "C34-037"
+   ],
+   "designDecision": "C34-035 的 source.layer 记为 dream；蒋玉菡（既有资产 `jiang_yuhan`，第 28 回已登台）与金钏儿本回都不 show、不生新图。",
+   "uncertainty": "底本段 3「只见蒋玉菡走了进来，诉说忠顺府拿他之事，又见金钏儿进来哭说为他投井之情。宝玉半梦半醒，都不在意」——是宝玉半梦半醒的梦；金钏儿已于第 32 回投井死去。"
+  },
+  {
+   "id": "C34-D2",
+   "classification": "design",
+   "paragraphLead": "凤姐从前头已进来了，",
+   "excerpt": null,
+   "claim": "周瑞媳妇登台用既有 `zhou_rui`，吴新登媳妇、郑好时媳妇不另造角色",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-052",
+    "C34-053",
+    "C34-054",
+    "C34-055",
+    "C34-056",
+    "C34-057",
+    "C34-058",
+    "C34-059"
+   ],
+   "designDecision": "`zhou_rui` show 于 `yihong` 的 `curtain` 并带入 `outer_room`；另两位归旁白，不为一句过场新造两张脸。",
+   "uncertainty": "底本段 3「周瑞媳妇，吴新登媳妇，郑好时媳妇这几个有年纪常往来的，听见宝玉挨了打，也都进来」——三人同来同去，底本只给周瑞家的写过名字与来历（王夫人陪房）。"
+  },
+  {
+   "id": "C34-D3",
+   "classification": "design",
+   "paragraphLead": "凤姐从前头已进来了，",
+   "excerpt": null,
+   "claim": "「贾母又打发了人来」不登台",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-052",
+    "C34-053",
+    "C34-054",
+    "C34-055",
+    "C34-056",
+    "C34-057",
+    "C34-058",
+    "C34-059"
+   ],
+   "designDecision": "只作叙述，不 show；不为一句过场拉一个 `messenger` 或 `maid` 上场。",
+   "uncertainty": "底本段 3「一时贾母又打发了人来」——一句带过，无台词无动作，打发的是谁也没写。"
+  },
+  {
+   "id": "C34-D4",
+   "classification": "design",
+   "paragraphLead": "宝玉从梦中惊醒，",
+   "excerpt": null,
+   "claim": "黛玉探伤在怡红院里间床前；黛玉一登台，镜头便跟着她",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-038",
+    "C34-039",
+    "C34-040",
+    "C34-041",
+    "C34-042",
+    "C34-043",
+    "C34-044",
+    "C34-045",
+    "C34-046",
+    "C34-047",
+    "C34-048",
+    "C34-049",
+    "C34-050",
+    "C34-051"
+   ],
+   "designDecision": "`daiyu` show 于 `yihong` 的 `kang`（宝玉床前），`baoyu` 在 `baoyu_kang`；`MapScene.target()` 在黛玉可见时以黛玉为取景中心，这一段只留宝玉、黛玉二人，两人相隔一格，镜头跟黛玉时宝玉仍在画面里。",
+   "uncertainty": "底本段 3「宝玉从梦中惊醒，睁眼一看，不是别人，却是林黛玉」；「只见两个眼睛肿的桃儿一般」。"
+  },
+  {
+   "id": "C34-D5",
+   "classification": "design",
+   "paragraphLead": "袭人答应了，",
+   "excerpt": null,
+   "claim": "王夫人使来的婆子用 `guide`（府中婆子群体），不新造角色",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-060",
+    "C34-061",
+    "C34-062",
+    "C34-063"
+   ],
+   "designDecision": "`guide` show 于 `yihong` 的 `yard`，随袭人一径出园门（在 `C34-063` 与袭人同 `hide`）。",
+   "uncertainty": "底本段 4「只见王夫人使个婆子来，口称『太太叫一个跟二爷的人呢』」——无名婆子，只传一句话。"
+  },
+  {
+   "id": "C34-D6",
+   "classification": "design",
+   "paragraphLead": "王夫人正坐在凉榻上摇著芭蕉扇子，",
+   "excerpt": null,
+   "claim": "取香露的彩云用既有 `caiyun`（王夫人房中丫鬟）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-064",
+    "C34-065",
+    "C34-066",
+    "C34-067",
+    "C34-068",
+    "C34-069",
+    "C34-070",
+    "C34-071",
+    "C34-072",
+    "C34-073",
+    "C34-074",
+    "C34-075",
+    "C34-076",
+    "C34-077"
+   ],
+   "designDecision": "`caiyun` show 于 `wang` 的 `tea_seat`；彩云是王夫人房中丫鬟，第 23 回已随王夫人出场，不新造角色。",
+   "uncertainty": "底本段 4「说著就唤彩云来，『把前儿的那几瓶香露拿了来』」「彩云听说，去了半日，果然拿了两瓶来，付与袭人」。"
+  },
+  {
+   "id": "C34-D7",
+   "classification": "design",
+   "paragraphLead": "袭人见王夫人这般悲感，",
+   "excerpt": null,
+   "claim": "「正触了金钏儿之事」只是王夫人心里触动，金钏儿不复活、不另开回忆层",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-091",
+    "C34-092",
+    "C34-093",
+    "C34-094",
+    "C34-095",
+    "C34-096",
+    "C34-097",
+    "C34-098",
+    "C34-099",
+    "C34-100"
+   ],
+   "designDecision": "不 show、不切回忆场景，只用王夫人的 `rest` 效果与 Node 文本交代。",
+   "uncertainty": "底本段 6「王夫人听了这话，如雷轰电掣的一般，正触了金钏儿之事，心内越发感爱袭人不尽」。"
+  },
+  {
+   "id": "C34-D8",
+   "classification": "design",
+   "paragraphLead": "袭人连连答应著去了。",
+   "excerpt": null,
+   "claim": "袭人从王夫人上房回到怡红院，宝玉在床上试香露",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-101",
+    "C34-102",
+    "C34-103"
+   ],
+   "designDecision": "场景由 `wang` 切回 `yihong`：`baoyu` 在 `baoyu_kang`、`xiren` 在 `xiren_kang`。",
+   "uncertainty": "底本段 6「袭人连连答应著去了。回来正值宝玉睡醒，袭人回明香露之事。宝玉喜不自禁，即令调来尝试，果然香妙非常」。"
+  },
+  {
+   "id": "C34-D9",
+   "classification": "design",
+   "paragraphLead": "晴雯听了，",
+   "excerpt": null,
+   "claim": "春纤没有独立 cast，以一个 `maid` 泛称",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-113",
+    "C34-114",
+    "C34-115",
+    "C34-116",
+    "C34-117",
+    "C34-118",
+    "C34-119",
+    "C34-120",
+    "C34-121",
+    "C34-122",
+    "C34-123",
+    "C34-124"
+   ],
+   "designDecision": "用既有 `maid`（cast 的「通报丫鬟」，府中侍女群体）show 于 `xiaoxiang` 的 `window_out`；不为一句台词新造角色与美术，也不冒充紫鹃（`zijun` 另有其人）。",
+   "uncertainty": "底本段 8「只见春纤正在栏杆上晾手帕子，见他进来，忙摆手儿，说：『睡下了』」——春纤是黛玉房中丫鬟，全回只有这一句。"
+  },
+  {
+   "id": "C34-D10",
+   "classification": "design",
+   "paragraphLead": "这里林黛玉体贴出手帕子的意思来，",
+   "excerpt": null,
+   "claim": "题帕三绝按维基诗节各自成节点，「其二」「其三」是起头小标",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-125",
+    "C34-126",
+    "C34-127",
+    "C34-128",
+    "C34-129",
+    "C34-130",
+    "C34-131",
+    "C34-132",
+    "C34-133",
+    "C34-134",
+    "C34-135",
+    "C34-136"
+   ],
+   "designDecision": "三段诗与两个小标各自成节点（C34-129–C34-133），正文逐字照录底本（问号、句号照底本）；「其二」「其三」两节点只有两字，是原文的起头小标，不另加字。",
+   "uncertainty": "底本段 10–14「眼空蓄泪泪空垂，暗洒闲抛却为谁？尺幅鲛鮹劳解赠，叫人焉得不伤悲！」「其二」「抛珠滚玉只偷潸，镇日无心镇日闲，枕上袖边难拂拭，任他点点与斑斑。」「其三」「彩线难收面上珠，湘江旧迹已模糊，窗前亦有千竿竹，不识香痕渍也无？」"
+  },
+  {
+   "id": "C34-D11",
+   "classification": "design",
+   "paragraphLead": "这里林黛玉体贴出手帕子的意思来，",
+   "excerpt": null,
+   "claim": "黛玉令掌灯、向案上研墨题帕，题毕照镜，再上床睡去",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-125",
+    "C34-126",
+    "C34-127",
+    "C34-128",
+    "C34-129",
+    "C34-130",
+    "C34-131",
+    "C34-132",
+    "C34-133",
+    "C34-134",
+    "C34-135",
+    "C34-136"
+   ],
+   "designDecision": "`daiyu` 在 `xiaoxiang` 图内由 `bed` 走到 `desk_place` 题写，再回 `bed`；镜台在图上无独立锚点，归入同一室内，只用叙述与文本交代。",
+   "uncertainty": "底本段 9「令掌灯……便向案上研墨蘸笔，便向那两块旧帕子上走笔写道」；段 15「走至镜台揭起锦袱一照」「一时方上床睡去，犹拿著那帕子思索」。"
+  },
+  {
+   "id": "C34-D12",
+   "classification": "design",
+   "paragraphLead": "却说袭人来见宝钗，",
+   "excerpt": null,
+   "claim": "袭人往宝钗处扑空不登台，场景直接设在梨香院薛姨妈处",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-137",
+    "C34-138",
+    "C34-139",
+    "C34-140",
+    "C34-141",
+    "C34-142",
+    "C34-143",
+    "C34-144",
+    "C34-145",
+    "C34-146",
+    "C34-147"
+   ],
+   "designDecision": "`c7_lixiang` 开场只 show `xueyima`（`xueyima`）与 `baochai`（自 `entry` 回来）；袭人这一段不 show，只作叙述，不把她放到与梨香院同框的错位上。",
+   "uncertainty": "底本段 16「却说袭人来见宝钗，谁知宝钗不在园内，往他母亲那里去了，袭人便空手回来。等至二更，宝钗方回来」——袭人不在梨香院，也没与薛家人照面。"
+  },
+  {
+   "id": "C34-D13",
+   "classification": "design",
+   "paragraphLead": "却说袭人来见宝钗，",
+   "excerpt": null,
+   "claim": "薛家母女处沿用第 7/8/20 回的 `c7_lixiang`（梨香院 · 薛姨妈处）",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-137",
+    "C34-138",
+    "C34-139",
+    "C34-140",
+    "C34-141",
+    "C34-142",
+    "C34-143",
+    "C34-144",
+    "C34-145",
+    "C34-146",
+    "C34-147"
+   ],
+   "designDecision": "场景用 `c7_lixiang`：薛姨妈 `xueyima`、宝钗 `baochai`、薛蟠 `room`，院落 `yard`、院门 `entry` 供进出。",
+   "uncertainty": "底本段 16「往他母亲那里去了」「见过母亲，只见宝钗在这里」；第 7/8/20 回梨香院用同一张图。"
+  },
+  {
+   "id": "C34-D14",
+   "classification": "design",
+   "paragraphLead": "却说袭人来见宝钗，",
+   "excerpt": null,
+   "claim": "薛蟠抓门闩就跑动作用 `anger` 效果与文本交代，不动图内位置",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-137",
+    "C34-138",
+    "C34-139",
+    "C34-140",
+    "C34-141",
+    "C34-142",
+    "C34-143",
+    "C34-144",
+    "C34-145",
+    "C34-146",
+    "C34-147"
+   ],
+   "designDecision": "`xuepan` 留在 `room`，不给门闩造景物、不让他 move；薛蟠、薛姨妈的怒气用 `anger` 效果；直到 C34-169「赌气走到自己房里」才 move 出正房并 `hide`。",
+   "uncertainty": "底本段 16「一面嚷，一面抓起一根门闩来就跑。慌的薛姨妈一把抓住」——一把就抓住了，薛蟠没出屋。"
+  },
+  {
+   "id": "C34-D15",
+   "classification": "design",
+   "paragraphLead": "宝钗忙也上前劝道：",
+   "excerpt": null,
+   "claim": "宝钗「少不得含泪别了母亲，各自回来」沿走廊出院门回房",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-157",
+    "C34-158",
+    "C34-159",
+    "C34-160",
+    "C34-161",
+    "C34-162",
+    "C34-163",
+    "C34-164",
+    "C34-165",
+    "C34-166",
+    "C34-167",
+    "C34-168",
+    "C34-169",
+    "C34-170",
+    "C34-171"
+   ],
+   "designDecision": "`baochai` 从 `baochai` 经 `room>yard>entry` 出梨香院并 `hide`；`FOCUS_OVERRIDE` 把 C34-171 的取景钉在 `room`，免得镜头跟着她走、把留在屋里的薛姨妈甩出画面。",
+   "uncertainty": "底本段 17「宝钗满心委屈气忿，待要怎样，又怕他母亲不安，少不得含泪别了母亲，各自回来，到房里整哭了一夜」。"
+  },
+  {
+   "id": "C34-D16",
+   "classification": "design",
+   "paragraphLead": "次日早起来，",
+   "excerpt": null,
+   "claim": "次日「花阴之下」设在潇湘馆外，不是梨香院门口",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-172",
+    "C34-173",
+    "C34-174",
+    "C34-175",
+    "C34-176"
+   ],
+   "designDecision": "底本未明言花阴在何处，按黛玉所居归到 `xiaoxiang`：`daiyu` 在 `gate`（竹影花阴之下），`baochai` 自 `window_out` 走来问话，说完便走；黛玉开口时宝钗已走在前面一回身。",
+   "uncertainty": "底本段 17「次日早起来，也无心梳洗，胡乱整理整理，便出来瞧母亲。可巧遇见林黛玉独立在花阴之下，问他那里去」。"
+  },
+  {
+   "id": "C34-D17",
+   "classification": "design",
+   "paragraphLead": "这里林黛玉体贴出手帕子的意思来，",
+   "excerpt": null,
+   "claim": "「却不知病由此萌」只作叙述，不另加效果",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-125",
+    "C34-126",
+    "C34-127",
+    "C34-128",
+    "C34-129",
+    "C34-130",
+    "C34-131",
+    "C34-132",
+    "C34-133",
+    "C34-134",
+    "C34-135",
+    "C34-136"
+   ],
+   "designDecision": "只作叙述，不另加 effect，也不给立绘换病容（项目暂无独立病容差分）。",
+   "uncertainty": "底本段 15「只见腮上通红，自羡压倒桃花，却不知病由此萌」。"
+  },
+  {
+   "id": "C34-D18",
+   "classification": "design",
+   "paragraphLead": "宝钗忙劝道：",
+   "excerpt": null,
+   "claim": "薛蟠口中的人物——琪官、宝玉、姨爹、珍大哥哥——只被提及，不登台",
+   "narrativeLayer": "present",
+   "speaker": null,
+   "appliesTo": [
+    "C34-148",
+    "C34-149",
+    "C34-150",
+    "C34-151",
+    "C34-152",
+    "C34-153",
+    "C34-154",
+    "C34-155",
+    "C34-156"
+   ],
+   "designDecision": "均不 show：琪官已有 `jiang_yuhan` 资产（第 28 回），本回在梦里出现亦不登台；贾政、贾珍、贾琏本回都不出场；金钏儿、焙茗（鹅）等只被提及。",
+   "uncertainty": "底本段 16「只拿前儿琪官的事比给你们听」「那一回为他不好，姨爹打了他两下子，过后老太太不知怎么知道了，说是珍大哥哥治的」。"
+  }
+ ]
+}
