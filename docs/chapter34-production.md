@@ -191,7 +191,7 @@
 - [x] `tests/chapter34.mjs` 定向验收（20 段 176 节点逐段推进、零出画、在场名单、逐字底本、目录搜索「题帕」、封底）
 - [x] 舞台目检：`artifacts/c34-*-stage.png`（画布位图导出）并逐项记录
 - [x] 部署至 `stone-direct.yan.pub` 并线上验收（`test:online` / `:leaves` / `:album` / `:ledger` / `:batch5` / `verify-album-title.mjs`）
-- [ ] `git push` 与记忆更新
+- [x] `git push` 与记忆更新
 
 ### 验收实跑记录（2027-01-02，最终数据）
 
@@ -207,6 +207,7 @@
 - `tests/browser-smoke.mjs` → `Passed: all 354 nodes, 58 maps, complete history, chapter 1–4 selection, cross-scene save/reload, offscreen reveal, natural movement, pause, settings, atlas, stable map area, minimum readable sprites/labels, zoom hit targets, overview browsing, paused estate travel, controls visible at 1440×900 / 1280×720 / 390×844, corrupt-save recovery.`（18 分 04 秒）
 - **部署**：`rsync -az --delete dist/ lighthouse:/www/wwwroot/stone.new/` → `rm -rf stone.prev && mv stone stone.prev && mv stone.new stone && chown -R www:www stone`；回环 `curl -sk -H 'Host: stone-direct.yan.pub' https://127.0.0.1/` 返 **200**；`stone/index.html` 与四个 JS/CSS 的 md5 与本地 `dist/` 逐个一致（`6b5a6d08…` / `30c649e3…` / `e5573d1d…` / `e461b943…` / `6feff703…` / `6a2b65fa…`）。
 - **线上**：`test:online` / `test:online:leaves` / `:album` / `:ledger` / `:batch5` 全通过；`TEST_URL=https://stone-direct.yan.pub node tests/verify-album-title.mjs` → `面板标题: 前三十四回 · 人物图鉴`、`图鉴人数: 105 （含龄官）`。
+- **提交**：`202001d` 第34回上线（13 个文件，+9021 行）；已 `git push origin main`（`bd675bb..202001d`）。
 
 ### 舞台目检记录（2027-01-02，最终截图）
 
